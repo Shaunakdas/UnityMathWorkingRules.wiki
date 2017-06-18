@@ -1,5 +1,4 @@
-Welcome to the UnityMathWorkingRules wiki!
-## Parsing HTML to create BaseElement Objects
+
 ### BaseElement
 * prefabName[string] - Name of Element Prefab present in LocationManager
 * Parent[BaseElement] - Reference to Parent BaseElement of current Element
