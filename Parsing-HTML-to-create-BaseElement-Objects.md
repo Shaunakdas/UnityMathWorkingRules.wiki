@@ -2,6 +2,7 @@
 ### BaseElement
 * prefabName[string] - Name of Element Prefab present in LocationManager
 * Parent[BaseElement] - Reference to Parent BaseElement of current Element
+* parseChildNode(HtmlNode) - Parse Element HTMLNode to generate Child Elements
 
 ### Paragraph
 #### Attributes
@@ -12,7 +13,6 @@
 * LineList[List<Line>] - List of child Line elements
 #### Methods
 * Paragraph(HTMLNode) - Constructor based on HTMLNode
-* parseParagraph(HTMLNode) - Parse Paragraph HTMLNode to generate Line List
 * populateCellTargetText() - Populate TargetText of DropZoneCell based on DragSource of same Id
 
 ### Line
@@ -22,7 +22,6 @@
 * RowList[List<Row>]
 #### Methods
 * Line(HTMLNode) -  Constructor based on HTMLNode
-* parseLine(HTMLNode) - Parse Line HTMLNode to generate Row List
 * getLineType()
 * getLocationType(type[string]) - Based on Location HTML attribute value, set LocationType 
 
@@ -35,7 +34,6 @@
 * Row(HTMLNode)
 * getAlignType() - based on paragraph's align type, sets row' align type
 * getRowType(type[string])
-* parseRow(HTMLNode) - Parse Row HTMLNode to generate Cell List
 * initDragSourceCellList(HTMLNode) - Initiates DragSource Cells through different contructor and based on start and end values
 
 ### Cell
