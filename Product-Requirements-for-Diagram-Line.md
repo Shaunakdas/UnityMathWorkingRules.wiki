@@ -7,6 +7,21 @@
 * 0.3 Vector2 : StartLocation
 * 0.4 int : id
 
+###  Label
+> Attributes
+* 1.1 String : Label title (default: '')
+* 1.2 Float[-180,180] : Label display angle (default: 0)
+* 1.3 Vector2 : Location (default:(0,0)
+
+> HTML Attribute
+* label
+* label_angle
+* pos
+
+> Ref HTML Attribute
+* label_attr = label_angle;label_x;point_y;label
+* short_label_attr = label
+
 
 ###  Point
 > Attributes
@@ -20,7 +35,7 @@
 * pos
 
 > Ref HTML Attribute
-* point_attr = point_x;point_y;point_label
+* point_attr = label_angle;point_x;point_y;point_label
 * short_point_attr = point_label
 
 
@@ -44,7 +59,7 @@
 * short_line_seg_attr = angle;point_attr(start);short_point_attr(end)
 
 
-### Line
+### Line : LineSegment
 > Attributes:-
 * 3.1 int : Point Count(default:0)
 * 3.2 List<Point> : Point List (point_index;short_point_attr)
@@ -134,9 +149,28 @@
 * angle_attr = point_attr(common);left_angle;point_attr(left);right_angle;point_attr(right)
 * short_angle_attr = point_attr(common);left_angle;short_point_attr(left);right_angle;short_point_attr(right)
 
-### Angle Display
+### Angle Marker
 > Attributes:-
-* 
+* 8.1 Point : ref point
+* 8.2 int : Order from x-axis
+* 8.3 int : marker_count
 
 > HTML Attributes:-
-* 
+* ref_point_attr
+* order
+* marker_count
+
+> Ref HTML Attribute
+* short_angle_marker_attr = marker_count;order;ref_point_attr
+
+### Line Segment Marker
+> Attributes:-
+* 9.1 int : line_segment_id
+* 9.2 int : marker_count
+
+> HTML attribute:-
+* line_segment_id
+* marker_count 
+
+> Ref HTML Attribute:-
+* short_angle_marker_attr = line_segment_id;marker_count
