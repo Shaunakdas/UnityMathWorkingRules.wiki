@@ -5,12 +5,13 @@
 * 0.1 String : Title
 * 0.2 Vector2 : Size
 * 0.3 Vector2 : StartLocation
+* 0.4 int : id
 
 
 ###  Point
 > Attributes
 * 1.1 String : Label title (default: '')
-* 1.2 Float[0-360] : Label display angle (default: 0)
+* 1.2 Float[-180,180] : Label display angle (default: -90)
 * 1.3 Vector2 : Location (default:(0,0)
 
 > HTML Attribute
@@ -47,7 +48,7 @@
 > Attributes:-
 * 3.1 int : Point Count(default:0)
 * 3.2 List<Point> : Point List (point_index;short_point_attr)
-* 3.3 float : Angle with x-axis(default:0)
+* 3.3 float[-180,180] : Angle with x-axis(default:0)
 * 3.4 String : Label(default:'')
 
 > HTML Attribute
@@ -79,7 +80,7 @@
 ### Ray
 > Attributes:-
 * 5.1 Point : Start point(default:'',(0,0))
-* 5.2 float : Angle
+* 5.2 float[-180,180] : Angle
 * 5.3 int : Point Count
 * 5.4 List<Point> : Point List (point_index;short_point_attr)
 
@@ -99,7 +100,7 @@
 * 6.1 Point : Common Endpoint(default:'',(0,0))
 * 6.2 Ray : Left Ray (start_point: common_endpoint, point_count: 1, point_list: (point_index;short_point_attr), angle: 0)
 * 6.3 Ray : Right Ray (start_point: common_endpoint, point_count: 1, point_list: (point_index;short_point_attr), angle: 0)
-* 6.4 float[0-360] : Angle
+* 6.4 float[-180,180] : Angle
 
 > HTML Attribute
 * common_point_attr
@@ -108,21 +109,34 @@
 * angle
 
 > Ref HTML Attribute
+* opp_ray_attr = point_attr(common);point_attr(left);point_attr(right)
 * short_opp_ray_attr = angle;point_attr(common);short_point_attr(left);short_point_attr(right)
 
 ### Angle
 > Attributes:-
 * 7.1 Point : Common Endpoint(default:'',(0,0))
-* 7.2 float[0-360] : Left Angle
+* 7.2 float[-180,180] : Left Angle
 * 7.3 Ray : Left Ray (start_point: common_endpoint, point_count: 1, point_list: (1;left_point_attr) , angle: left_angle)
-* 7.4 float[0-360] : Right Angle
+* 7.4 float[-180,180] : Right Angle
 * 7.5 Ray : Right Ray (start_point: common_endpoint, point_count: 1, point_list: (2;left_point_attr), angle: right_angle)
 
 > HTML Attribute
 * common_point_attr
 * left_angle
 * left_point_attr
-* right_ray
+* right_angle
+* right_point_attr
+* angle_arc_display
+* angle_degree_display
+* angle_tag
 
 > Ref HTML Attribute
-* short_opp_ray_attr = angle;common_point_attr;short_ray_attr(left);short_ray_attr(right)
+* angle_attr = point_attr(common);left_angle;point_attr(left);right_angle;point_attr(right)
+* short_angle_attr = point_attr(common);left_angle;short_point_attr(left);right_angle;short_point_attr(right)
+
+### Angle Display
+> Attributes:-
+* 
+
+> HTML Attributes:-
+* 
