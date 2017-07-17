@@ -1,36 +1,128 @@
-List of Elements    
-1. Point
-Attributes:-
-* 1.1 Label title (default: not needed)
-* 1.2 Label display angle[0-360] (default: 0)
+## List of Elements   
 
-***
-2.Line segment
-Attributes:-
-* 2.1 (x,y) of start point(default:(-1,0))
-* 2.2 (x,y) of end point(default:(1,0))
-* 2.3 Label of start point (default: not needed)
-* 2.4 Label of end point (default: not needed) 
-* 2.5 Angle with x-axis(default:0)
-
-***
-3. Line
-Attributes :-
-* 3.1 Point Count(default:0)
-* 3.2 point_index;point_x;point_;point_label
-* 3.3 Angle with x-axis(default:0)
-* 3.4 Label(default:'')
-
-***
-4. Intersecting Lines
-*4.1 List of lines with common intersection point
-
-***
-5. Ray
-* 5.1 Start point(default:'',(0,0))
-* 5.2 Label
-* 5.3 Angle
-* 5.4 Point Count
-* 5.5 point_index;point_x;point_y;point_label
+### DiagramElement
+* Attributes:-  
+* 0.1 String : Title
+* 0.2 Vector2 : Size
+* 0.3 Vector2 : StartLocation
 
 
+###  Point
+> Attributes
+* 1.1 String : Label title (default: '')
+* 1.2 Float[0-360] : Label display angle (default: 0)
+* 1.3 Vector2 : Location (default:(0,0)
+
+> HTML Attribute
+* label
+* label_angle
+* pos
+
+> Ref HTML Attribute
+* point_attr = point_x;point_y;point_label
+* short_point_attr = point_label
+
+
+### Line segment
+> Attributes:-
+* 2.1 Vector2 : (x,y) of start point(default:(-1,0))
+* 2.2 Vector2 : (x,y) of end point(default:(1,0))
+* 2.3 String : Label of start point (default: '')
+* 2.4 String : Label of end point (default: '') 
+* 2.5 Float : Angle with x-axis(default:0)
+
+> HTML Attribute
+* start_pos
+* end_pos
+* start_label
+* end_label
+* angle
+
+> Ref HTML Attribute
+* line_seg_attr = point_attr(start);point_attr(end)
+* short_line_seg_attr = angle;point_attr(start);short_point_attr(end)
+
+
+### Line
+> Attributes:-
+* 3.1 int : Point Count(default:0)
+* 3.2 List<Point> : Point List (point_index;short_point_attr)
+* 3.3 float : Angle with x-axis(default:0)
+* 3.4 String : Label(default:'')
+
+> HTML Attribute
+* point_count
+* point_list
+* angle
+* label
+
+> Ref HTML Attribute
+* line_attr = label;point_count;point_index(i);point_attr(i)
+* short_line_attr = angle;label;point_count;point_index(i);short_point_attr(i)
+
+
+### Intersecting Lines
+> Attributes:-
+* 4.1 common_point
+* 4.2 List<Line> : List of lines with common intersection point
+
+> HTML Attribute
+* common_point
+* line_list
+
+> Ref HTML Attribute
+* intersect_line_attr = point_attr(common_point);line_index(i);line_attr(i)
+* short_intersect_line_attr = point_attr(common_point);line_index(i);short_line_attr(i)
+
+
+
+### Ray
+> Attributes:-
+* 5.1 Point : Start point(default:'',(0,0))
+* 5.2 float : Angle
+* 5.3 int : Point Count
+* 5.4 List<Point> : Point List (point_index;short_point_attr)
+
+> HTML Attribute
+* start_point_attr
+* angle
+* point_count
+* point_list
+
+> Ref HTML Attribute
+* ray_attr = point_attr(start);point_count;point_index(i);point_attr(i)
+* short_ray_attr = angle;point_attr(start);point_count;point_index(i);short_point_attr(i)
+
+
+### Opposite Rays 
+> Attributes:-
+* 6.1 Point : Common Endpoint(default:'',(0,0))
+* 6.2 Ray : Left Ray (start_point: common_endpoint, point_count: 1, point_list: (point_index;short_point_attr), angle: 0)
+* 6.3 Ray : Right Ray (start_point: common_endpoint, point_count: 1, point_list: (point_index;short_point_attr), angle: 0)
+* 6.4 float[0-360] : Angle
+
+> HTML Attribute
+* common_point_attr
+* left_label
+* right_label
+* angle
+
+> Ref HTML Attribute
+* short_opp_ray_attr = angle;point_attr(common);short_point_attr(left);short_point_attr(right)
+
+### Angle
+> Attributes:-
+* 7.1 Point : Common Endpoint(default:'',(0,0))
+* 7.2 float[0-360] : Left Angle
+* 7.3 Ray : Left Ray (start_point: common_endpoint, point_count: 1, point_list: (1;left_point_attr) , angle: left_angle)
+* 7.4 float[0-360] : Right Angle
+* 7.5 Ray : Right Ray (start_point: common_endpoint, point_count: 1, point_list: (2;left_point_attr), angle: right_angle)
+
+> HTML Attribute
+* common_point_attr
+* left_angle
+* left_point_attr
+* right_ray
+
+> Ref HTML Attribute
+* short_opp_ray_attr = angle;common_point_attr;short_ray_attr(left);short_ray_attr(right)
