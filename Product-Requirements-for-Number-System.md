@@ -6,6 +6,10 @@
 * 0.2 prefabName : string
 * 0.3 Parent : BaseElement
 * 0.4 ElementGO : GameObject
+* 0.4 InteractionType : Interaction{Mixed,Drag,Drop,Select,Display,Default}
+
+> HTML Attribute
+* interaction : {mixed,drag,drop,select,display,default}
 
 ###  Paragraph : BaseElement
 > Attributes
@@ -14,7 +18,7 @@
 * 1.3 ParagraphCorrect : CorrectType {SingleCorrect,MultipleCorrect}
 * 1.4 tableCol : int
 * 1.5 LineList : List<Line>
-* 1.6 postSubmiText : string
+* 1.6 postSubmitText : string
 
 > HTML Attribute
 * type {comprehension,question_step}
@@ -59,7 +63,6 @@
 * 1.7 eliminate : bool (Default: false)
 * 1.8 correctionCount : int (Default: 1)
 
-
 > HTML Attribute
 * start
 * end
@@ -73,9 +76,11 @@
 ####  PrimeDivisionLine : Line
 > Attributes
 * 1.1 TargetInt : int
+* 1.2 QuotientDisplay : bool
 
 > HTML Attribute
 * target
+* quotientDisplay
 
 ####  NumberLineDropLine : Line
 > Attributes
@@ -104,6 +109,7 @@
 * 1.1 Type : CellType {Text,DropZone,DropZoneRow,SelectableButton,SelectableSign,DragSource,FractionTable, ExponentTable,NumberLineLabel,NumberLineLabelAnswer}
 * 1.2 CellId : string
 * 1.3 CellTag : string
+* 1.4 CellSeq : int(Default:0)
 * 1.4 DisplayText : string
 * 1.2 CellList : List<Cell>
 
@@ -111,12 +117,20 @@
 * type {drag_source_line,horizontal_scroll}
 * id
 * tag
+* seq
 * innerHtml
 
 
 ####  SelectableButtonCell : Cell
 > Attributes
 * 1.1 correctFlag : bool
+
+> HTML Attribute
+* answer 
+
+####  DragSourceCell : Cell
+> Attributes
+* 1.1 SourceType : SeriesType{Integer,Prime}
 
 > HTML Attribute
 * answer 
