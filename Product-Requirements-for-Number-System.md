@@ -53,8 +53,11 @@
 * 1.1 start : int (Default: 0)
 * 1.2 end : int (Default: 1)
 * 1.3 count : int (Default : end-start)
-* 1.3 sortOrder : Sort{Increasing,Decreasing,Random} (Default: Increasing)
-* 1.4 
+* 1.4 sortOrder : Sort{Increasing,Decreasing,Random} (Default: Increasing)
+* 1.5 correctItemType : ItemType{Prime,Multiple} (Default: Prime)
+* 1.6 correctTarget : List<int>
+* 1.7 eliminate : bool (Default: false)
+* 1.8 correctionCount : int (Default: 1)
 
 
 > HTML Attribute
@@ -62,7 +65,10 @@
 * end
 * count
 * sortOrder : {inc,dec,rand}
-*
+* correctItemType : {prime,multiple}
+* correctTarget
+* eliminate
+* correctionCount
 
 ####  PrimeDivisionLine : Line
 > Attributes
