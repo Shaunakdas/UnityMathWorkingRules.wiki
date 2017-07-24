@@ -6,6 +6,7 @@
 * 6 Estimation
 * 7 Name Recall
 * 8 Syntax
+* 9 True Color
 
 # QuestionStep Entry Animation
 * QuestionCounter Location(Bottom->Top), Size(->80% of FullScreen), Text Alpha(0->1)
@@ -26,12 +27,14 @@
 * 2 Blast Circular, Camera boble
 * 3 Location (->Top->Bottom->Mid)X3, Colour(->Green)
 * 4 Depth(+10), Size(->Screen Size) 
+* 9 Tick Mark on Top Size(0.5->1)
 
 # Incorrect Animation
 * 1 Size (->Big), Colour(->Red)
 * 2 Location (->Left->Right->Mid)X3 , Timer decreased by zooming into decrease sector of circle
 * 7 Duplicate Sprite of same size Size(-> 1.2X), Colour Red, Cross(Center on Top)
 * 8 Text cutthrough
+* 9 Cross Mark on Top Size(0.5->1)
 
 # Correction Animation
 * 1 Wait(2 sec)
