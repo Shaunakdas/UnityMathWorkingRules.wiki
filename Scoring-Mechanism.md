@@ -1,4 +1,4 @@
 * **Max Score per working rule**: Every topic is to be mapped to Kumon Level. Let's say topic's Kumon level is Level 6 then the max score of the working rule will be 6000.
 * **Score per action**: In a single working rule, the user will be awarded score per every correct answer. 6X4 = _ _. The user will get a score for dragging both 2 and 4 and then the user will get the correct score. If the user only gets one of the 2 options correct. The user gets half of the score.
-* 1 In a single working rule, the user will be awarded score per every correct answer. 6X4 = _ _. The user will get a score for dragging both 2 and 4 and then the user will get the correct score. 
-* 2 As difficulty levels increase in a working rule, only question-steps in the working rule which are calculation-heavy will have more weight-age.
+1. In a single working rule, the user will be awarded score per every correct answer. 6X4 = _ _. The user will get a score for dragging both 2 and 4 and then the user will get the correct score. 
+2. As difficulty levels increase in a working rule, only question-steps in the working rule which are calculation-heavy will have more weight-age.
