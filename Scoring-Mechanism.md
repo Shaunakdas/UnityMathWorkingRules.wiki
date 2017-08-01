@@ -1,6 +1,13 @@
 ## Max Score per working rule: 
 Every topic is to be mapped to Kumon Level. Let's say topic's Kumon level is Level 6 then the max score of the working rule will be 6000.
 
+## Time Calculations
+### Ideal time
+Will be calculated based on first 10 intelligent user attempts. For every question, minimum of the time range we will take as value.
+
+### Maximum Time
+Will be calculated based on first 10 good user attempt. For every question. maximum of the time range we will take as this value
+
 ## Max Score per action: 
 In a single working rule, the user will be awarded score per every correct answer. 6X4 = _ _. The user will get a score for dragging both 2 and 4 and then the user will get the correct score. If the user only gets one of the 2 options correct. The user gets half of the score.
 1. In a single working rule, the user will be awarded score per every correct answer. 6X4 = _ _. The user will get a score for dragging both 2 and 4 and then the user will get the correct score. 
@@ -20,8 +27,12 @@ score calculated based on following variables
 - 4c-4d: 4a-(4a/3) score
 - 4d+:0 score {system fills the answer automatically.}
 
+
 ## Rule Star Calculation:
 After each attempt of working rule game, the user will be provided stars out of 3 stars. This will be calculated based on user score. (User score/maximum score) in the following range
 - 0-50:1
 - 50-80:2
 - 80+:3
+
+## Next Difficulty Level 
+Based on this number of stars, next difficulty level is decided.
