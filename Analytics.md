@@ -22,3 +22,11 @@ Entity: API
 
 ### AnalyticsObject
 (Entity_id,Entity_type, Event_Type, Time)
+
+# Setup
+## Setting of analytics id
+## UserAction static class
+## Adding User Action into AnalyticsTracker Class.
+## Question Class, Option Class 
+## Adding Question List To Line, Option List to Question
+## 
