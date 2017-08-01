@@ -1,23 +1,11 @@
 Types of Actions
-1. User Actions
-### Start
-- RuleStart
-- BodyStart
-### Proceed
-### Pause
-### Submit
-### End
-- BodyEnd
-- ParagraphEnd
-### PartialAnswer
-- UserPartialAnswer
-- ForcedPartialAnswer
-### CompleteAnswer
-- UserCompleteAnswer
-- ForcedCompletedAnswer
-
-2. System Actions
-### API Call Request
-### API Call Response
-
-3. Timers 
+1. Event,Entity.
+Event: StartRequest,Start,Visible,VisibilityEnd,EndRequest,End
+Entity: Body,Paragraph,Line
+Event: Activated,Attempted,CorrectAnswered,IncorrectAnswered,Corrected,Deactivated
+Entity: Question,Option,
+Event: Pause,Error,Crashed,Exited,Restarted
+Entity: Question
+Event: RequestStart,ResponseReceived,ResponseFailed,ResponseTimeout
+Entity: API
+Analytics Object : (Entity_id,Entity_type, Event_Type, Time)
