@@ -1,1 +1,6 @@
-## Setting up Animation 
+# Animation Component
+
+ActivateAnim()
+
+DeactivateAnim()
+
