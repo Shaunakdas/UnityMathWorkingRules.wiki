@@ -11,6 +11,7 @@ AttemptState{Unseen,Seen,Activated,Attempted,Checked,Corrected,Deactivated}
 - List<OptionChecker> ChildTargetList
 
 2. **TargetItemChecker(QuestionChecker) : TargetOptionChecker {Item}**
+- void addToMasterLine(){ getMasterLine().QuestionList.Add(this);}
 
 ## Drop Zone
 1. DropZoneItemChecker(DropZoneOptionChecker) : TargetOptionChecker{Option}
