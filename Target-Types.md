@@ -2,16 +2,22 @@
 TargetType{Option,Item,Holder,HolderParent}
 AttemptState{Unseen,Seen,Activated,Attempted,Checked,Corrected,Deactivated}
 ## Base Element
-- TargetOptionChecker(OptionChecker)
-- TargetItemChecker(QuestionChecker) : TargetOptionChecker {Item}
+1. **TargetOptionChecker(OptionChecker)**
+- AttemptState
+- EventDelegate nextEvent;
+- BaseElement ContainerElement;
+- GameObject TimerAnimGO = null;
+- TargetType{Option,Item(Question),Holder,HolderParent}
+
+2. **TargetItemChecker(QuestionChecker) : TargetOptionChecker {Item}**
 ## Drop Zone
-- DropZoneItemChecker(DropZoneOptionChecker) : TargetOptionChecker{Option}
-- DropZoneQuestionChecker : TargetItemChecker{Question}
-- DropZoneHolder : TargetItemChecker{Holder}
-- DropZoneHolderParent : TargetItemChecker{HolderParent}
+1. DropZoneItemChecker(DropZoneOptionChecker) : TargetOptionChecker{Option}
+2. DropZoneQuestionChecker : TargetItemChecker{Question}
+3. DropZoneHolder : TargetItemChecker{Holder}
+4. DropZoneHolderParent : TargetItemChecker{HolderParent}
 ## Select Button
-- SelBtnItemChecker(SelBtnOptionChecker) : TargetOptionChecker{Option}
-- SelBtnHolder(SelBtnQuestionChecker) : TargetItemChecker{Question}
+1. SelBtnItemChecker(SelBtnOptionChecker) : TargetOptionChecker{Option}
+2. SelBtnHolder(SelBtnQuestionChecker) : TargetItemChecker{Question}
 
 ## Usage
 - Line : TargetItemChecker{Item}
