@@ -31,19 +31,27 @@ Entity: API
 Element(row_node){ analyticsId = HTMLAttr(row_node,analytics_id);}
 
 setAnalyticsId(){if (analyticsId !=null){analyticsId = getSiblingIndex();}}
-
+## TargetEntity class
+- Type
+- Id
+- List<TargetEntity> ChildEntityList 
 ## AnalyticsEvent class
 - Event ActionEvent
 - Entity TriggerEntity
 - int TriggerEntityId
 - Time
 ## UserAction static class
+- TargetEntity MasterEntity
 - List<AnalyticsEvent> EventList;
-- void addUserEvent(Entity,int Entity_analytics_id,Event,Time){ 
+- void addUserEvent(TargetEntity,int TargetEntity_analytics_id,Event,Time){ 
 AnalyticsTracker.addEvent(*same);
 EventList.Add( new AnalyticsEvent(*same));
 }
 ## Adding User Action into AnalyticsTracker Class
-## Question Class, Option Class 
-## Adding Question List To Line, Option List to Question
-## 
+## Paragraph
+- after setChildParagraphRef,setAnalyticsId,
+- getTargetEntityTree()
+## Line
+- List<QuestionChecker> QuestionList
+## Adding getParagraphRef(BaseElement),getMasterLineRef(BaseElement),getMasterRowRef(BaseElement),
+## Adding EntityTree to UserAction Class
