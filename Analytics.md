@@ -39,7 +39,10 @@ setAnalyticsId(){if (analyticsId !=null){analyticsId = getSiblingIndex();}}
 - Time
 ## UserAction static class
 - List<AnalyticsEvent> EventList;
-- void addUserEvent(Entity,int Entity_analytics_id,Event,Time){ AnalyticsTracker.addEvent(*same);EventList.Add( new AnalyticsEvent(*same));}
+- void addUserEvent(Entity,int Entity_analytics_id,Event,Time){ 
+AnalyticsTracker.addEvent(*same);
+EventList.Add( new AnalyticsEvent(*same));
+}
 ## Adding User Action into AnalyticsTracker Class
 ## Question Class, Option Class 
 ## Adding Question List To Line, Option List to Question
