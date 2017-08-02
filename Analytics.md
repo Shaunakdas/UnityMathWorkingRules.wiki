@@ -32,10 +32,14 @@ Element(row_node){ analyticsId = HTMLAttr(row_node,analytics_id);}
 
 setAnalyticsId(){if (analyticsId !=null){analyticsId = getSiblingIndex();}}
 
-## UserAction static class
+## AnalyticsEvent class
 - Event ActionEvent
-- Entity ActionEntity
-- void addUserEvent(Entity,int Entity_analytics_id,Event,Time){ AnalyticsTracker.addEvent(same);}
+- Entity TriggerEntity
+- int TriggerEntityId
+- Time
+## UserAction static class
+- List<AnalyticsEvent> EventList;
+- void addUserEvent(Entity,int Entity_analytics_id,Event,Time){ AnalyticsTracker.addEvent(*same);EventList.Add( new AnalyticsEvent(*same));}
 ## Adding User Action into AnalyticsTracker Class
 ## Question Class, Option Class 
 ## Adding Question List To Line, Option List to Question
