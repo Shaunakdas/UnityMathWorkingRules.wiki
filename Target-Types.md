@@ -8,8 +8,10 @@ AttemptState{Unseen,Seen,Activated,Attempted,Checked,Corrected,Deactivated}
 - BaseElement ContainerElement;
 - GameObject TimerAnimGO = null;
 - TargetType{Option,Item(Question),Holder,HolderParent}
+- List<OptionChecker> ChildTargetList
 
 2. **TargetItemChecker(QuestionChecker) : TargetOptionChecker {Item}**
+
 ## Drop Zone
 1. DropZoneItemChecker(DropZoneOptionChecker) : TargetOptionChecker{Option}
 2. DropZoneQuestionChecker : TargetItemChecker{Question}
