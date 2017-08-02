@@ -1,7 +1,7 @@
 # Press Event
 ## Stopping Timers
-List<UITween> ActiveTimer;
-ActiveTimer.foreach(Timer.Pause)
+List<UITween> ActiveTimers;
+GO.GetComponentInChildren<UITween>().foreach{if(!Timer.active){ActiveTimers.Add(Timer);Timer.Pause;}}
 ### Animation Timer
 ### Question Timer
 ### Analytics Timer
