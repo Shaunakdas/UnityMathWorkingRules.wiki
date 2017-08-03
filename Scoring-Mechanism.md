@@ -1,9 +1,27 @@
 ## Max Score per working rule: 
 Every topic is to be mapped to Kumon Level. Let's say topic's Kumon level is Level 6 then the max score of the working rule will be 6000.
 
+### Code
+- Source: HTML Attribute of Body "maxTotalScore"
+- Store: ScoreCalculator.MaxTotalScore
+- Setter/Getter: ScoreManager
+
 ## Time Calculations
+### Grace Time
+Will be provided by Backend for DragDrop
+
+#### Code
+- Source: HTML Attribute of Body "dragGraceTime"
+- Store: ScoreCalculator.DragGraceTime
+- Setter/Getter: ScoreManager
+
 ### Ideal time
 Will be calculated based on first 10 intelligent user attempts. For every question, minimum of the time range we will take as value.
+
+### Code
+- Source: HTML Attribute of Body
+- Store: ScoreCalculator.MaxTotalScore
+- Setter/Getter: ScoreManager
 
 ### Maximum Time
 Will be calculated based on first 10 good user attempt. For every question. maximum of the time range we will take as this value
@@ -36,3 +54,8 @@ After each attempt of working rule game, the user will be provided stars out of 
 
 ## Next Difficulty Level 
 Based on this number of stars, next difficulty level is decided.
+
+
+
+# Coding Changes
+## Score Calculation
