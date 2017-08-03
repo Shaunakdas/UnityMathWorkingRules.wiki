@@ -19,13 +19,13 @@ Will be provided by Backend for DragDrop
 Will be calculated based on first 10 intelligent user attempts. For every question, minimum of the time range we will take as value.
 
 #### Code
-1. Ideal time per Question
+1. **Ideal time per Question**
 - Source: HTML Attribute(idealQuesTime) {Array/Avg}
 - Store: ScoreSettings??.idealQuesTime
 - Setter: BaseElement
 - Getter: QuestionChecker
 
-2. Ideal time per Option
+2. **Ideal time per Option**
 - Source: HTML Attribute(idealOptionTime){Array/Avg}
 - Store: ScoreSettings??.idealOptionTime
 - Setter: BaseElement
@@ -35,13 +35,13 @@ Will be calculated based on first 10 intelligent user attempts. For every questi
 Will be calculated based on first 10 good user attempt. For every question. maximum of the time range we will take as this value
 
 #### Code
-1. Maximum time per Question
+1. **Maximum time per Question**
 - Source: HTML Attribute(maxQuesTime){Array/Avg}
 - Store: ScoreSettings??.maxQuesTime
 - Setter: BaseElement
 - Getter: QuestionChecker
 
-2. Maximum time per Option
+2. **Maximum time per Option**
 - Source: HTML Attribute(maxOptionTime){Array/Avg}
 - Store: ScoreSettings??.maxOptionTime
 - Setter: BaseElement
@@ -68,25 +68,46 @@ score calculated based on following variables
 
 
 ### Code
-1. Max Score per Paragraph
+1. **Max Score per Paragraph**
 - Formula: maxTotalScore/ParaList.Count, minTotalScore/ParaList.Count
 - Source: 
 - Store: ScoreSettings??.MaxParaScore,MinParaScore
 - Setter/Getter: ??
-2. Score Weightage Per Question
+2. **Score Weightage Per Question**
 - Source: HTML Attribute(scoreWeightage=1){Array/Avg}
 - Store: ScoreSettings??.ScoreWeightage
 - Setter: Element
 - Getter: ??
-3. Max Score per Question
+3. **Max Score per Question**
 - Formula: MaxParaScore/(Sum of Score Weightages of all questions)
 - Source: 
 - Store: ScoreSettings??.MaxQuesScore,MinQuesScore
 - Setter/Getter: ??
-4. Max Score per Option
+4. **Max Score per Option**
 - Formula: MaxQuesScore/ChildList.Count,MinQuesScore/QuestionList.Count
 - Source: 
 - Store: ScoreSettings??.MaxOptionScore,MinOptionScore
+- Setter/Getter: ??
+5. **Time Taken Per Option**
+- Variables:startTimestamp,attemptTimestamp
+- Store: OptionChecker.AttemptTime
+- Setter/Getter: ??
+6. **Time Taken Per Question**
+- Variables:startTimestamp??,attemptTimestamp??
+- Store: QuestionChecker.AttemptTime
+- Setter/Getter: ??
+7. **Incorrect Answer**
+- Submit: ScoreDisplayManager.updateLives()
+8. **Timeout**
+- Variables:startTimestamp,startTimestamp+maxQuesTime; Check at each Update()
+8. **Correct Answer: AttemptScore(Option)**
+- Formula: ScoreCalculator.correctScoreFormula(AttemptTime,maxOptionTime,minOptionTime,maxOptionScore, minOptionScore)
+- Store: OptionChecker.AttemptScore
+- Setter/Getter: ??
+9. **Correct Answer: AttemptScore(Question)**
+- Formula: ??At the end of question, add AttemptScore of all ChildList
+- Submit: ScoreDisplayManager.updateScore()
+- Store: QuestionChecker.AttemptScore
 - Setter/Getter: ??
 
 ## Rule Star Calculation:
