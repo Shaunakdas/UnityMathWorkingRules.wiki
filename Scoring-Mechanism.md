@@ -130,5 +130,12 @@ Based on this number of stars, next difficulty level is decided.
 - Setter/Getter: ScoreManager
 
 
-# Coding Changes
-## Score Calculation
+# Questions
+- Where to store Ideal/Max Question/Option Time? Where all it can be provided, Line,Cell??
+- Where to store MaxParaScore. Who will Manage it.
+- Where to store ScoreWeightage. 
+- Where to store MaxQuesScore/MaxOptionScore? Who will Manage it?
+- How to manage correct timer of DropZoneRow and SelectableButton?
+- How to manage AttemptTime per option and per question?
+- Where to store question attempt Results?
+
