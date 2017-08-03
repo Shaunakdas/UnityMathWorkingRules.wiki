@@ -20,14 +20,14 @@ Will be calculated based on first 10 intelligent user attempts. For every questi
 
 #### Code
 1. Ideal time per Question
-- Source: HTML Attribute(idealQuesTime,maxQuesTime)
-- Store: ScoreSettings??.idealQuesTime,maxQuesTime
+- Source: HTML Attribute(idealQuesTime) {Array/Avg}
+- Store: ScoreSettings??.idealQuesTime
 - Setter: BaseElement
 - Getter: QuestionChecker
 
 2. Ideal time per Option
-- Source: HTML Attribute(idealOptionTime,maxOptionTime)
-- Store: ScoreSettings??.idealOptionTime,maxOptionTime
+- Source: HTML Attribute(idealOptionTime){Array/Avg}
+- Store: ScoreSettings??.idealOptionTime
 - Setter: BaseElement
 - Getter: OptionChecker
 
@@ -35,14 +35,14 @@ Will be calculated based on first 10 intelligent user attempts. For every questi
 Will be calculated based on first 10 good user attempt. For every question. maximum of the time range we will take as this value
 
 #### Code
-1. Ideal time per Question
-- Source: HTML Attribute(maxQuesTime)
+1. Maximum time per Question
+- Source: HTML Attribute(maxQuesTime){Array/Avg}
 - Store: ScoreSettings??.maxQuesTime
 - Setter: BaseElement
 - Getter: QuestionChecker
 
-2. Ideal time per Option
-- Source: HTML Attribute(maxOptionTime)
+2. Maximum time per Option
+- Source: HTML Attribute(maxOptionTime){Array/Avg}
 - Store: ScoreSettings??.maxOptionTime
 - Setter: BaseElement
 - Getter: OptionChecker
@@ -52,6 +52,7 @@ In a single working rule, the user will be awarded score per every correct answe
 2. As difficulty levels increase in a working rule, only question-steps in the working rule which are calculation heavy will have more weightage(1.5).
 3. **Max Score Per Action**: max_score_action. 
 (No. of Calc-light actions)(max_score_action) + (No. of Calc-heavy actions)(1.5)(max_score_action) = max_score_rule 
+
 
 ### Action Score variables: 
 score calculated based on following variables
@@ -65,6 +66,18 @@ score calculated based on following variables
 - 4c-4d: 4a-(4a/3) score
 - 4d+:0 score {system fills the answer automatically.}
 
+
+### Code
+1. Max Score per Paragraph
+- Formula??: 
+- Source: HTML Attribute of Body (maxParaScore,minParaScore)
+- Store: ScoreSettings??.MaxTotalScore,MinParaScore
+- Setter/Getter: ??
+2. Max Score per Paragraph
+- Formula??: 
+- Source: HTML Attribute of Body (maxParaScore,minParaScore)
+- Store: ScoreSettings??.MaxTotalScore,MinParaScore
+- Setter/Getter: ??
 
 ## Rule Star Calculation:
 After each attempt of working rule game, the user will be provided stars out of 3 stars. This will be calculated based on user score. (User score/maximum score) in the following range
