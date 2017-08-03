@@ -69,14 +69,24 @@ score calculated based on following variables
 
 ### Code
 1. Max Score per Paragraph
-- Formula??: 
-- Source: HTML Attribute of Body (maxParaScore,minParaScore)
-- Store: ScoreSettings??.MaxTotalScore,MinParaScore
+- Formula: maxTotalScore/ParaList.Count, minTotalScore/ParaList.Count
+- Source: 
+- Store: ScoreSettings??.MaxParaScore,MinParaScore
 - Setter/Getter: ??
-2. Max Score per Paragraph
-- Formula??: 
-- Source: HTML Attribute of Body (maxParaScore,minParaScore)
-- Store: ScoreSettings??.MaxTotalScore,MinParaScore
+2. Score Weightage Per Question
+- Source: HTML Attribute(scoreWeightage=1){Array/Avg}
+- Store: ScoreSettings??.ScoreWeightage
+- Setter: Element
+- Getter: ??
+3. Max Score per Question
+- Formula: MaxParaScore/(Sum of Score Weightages of all questions)
+- Source: 
+- Store: ScoreSettings??.MaxQuesScore,MinQuesScore
+- Setter/Getter: ??
+4. Max Score per Option
+- Formula: MaxQuesScore/ChildList.Count,MinQuesScore/QuestionList.Count
+- Source: 
+- Store: ScoreSettings??.MaxOptionScore,MinOptionScore
 - Setter/Getter: ??
 
 ## Rule Star Calculation:
