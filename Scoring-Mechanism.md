@@ -116,9 +116,18 @@ After each attempt of working rule game, the user will be provided stars out of 
 - 50-80:2
 - 80+:3
 
+### Code
+- Store: ScoreDisplayManager.resultStar
+- Setter/Getter: ScoreManager
+
 ## Next Difficulty Level 
 Based on this number of stars, next difficulty level is decided.
 
+### Code
+- Variables: currentDifficultyLevel
+- Source: HTML Attribute(difficultyLevel)
+- Store: ScoreDisplayManager.nextDifficultyLevel
+- Setter/Getter: ScoreManager
 
 
 # Coding Changes
