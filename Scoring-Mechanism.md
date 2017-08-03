@@ -18,14 +18,34 @@ Will be provided by Backend for DragDrop
 ### Ideal time
 Will be calculated based on first 10 intelligent user attempts. For every question, minimum of the time range we will take as value.
 
-### Code
-- Source: HTML Attribute of Body
-- Store: ScoreCalculator.MaxTotalScore
-- Setter/Getter: ScoreManager
+#### Code
+1. Ideal time per Question
+- Source: HTML Attribute(idealQuesTime,maxQuesTime)
+- Store: ScoreSettings??.idealQuesTime,maxQuesTime
+- Setter: BaseElement
+- Getter: QuestionChecker
+
+2. Ideal time per Option
+- Source: HTML Attribute(idealOptionTime,maxOptionTime)
+- Store: ScoreSettings??.idealOptionTime,maxOptionTime
+- Setter: BaseElement
+- Getter: OptionChecker
 
 ### Maximum Time
 Will be calculated based on first 10 good user attempt. For every question. maximum of the time range we will take as this value
 
+#### Code
+1. Ideal time per Question
+- Source: HTML Attribute(maxQuesTime)
+- Store: ScoreSettings??.maxQuesTime
+- Setter: BaseElement
+- Getter: QuestionChecker
+
+2. Ideal time per Option
+- Source: HTML Attribute(maxOptionTime)
+- Store: ScoreSettings??.maxOptionTime
+- Setter: BaseElement
+- Getter: OptionChecker
 ## Max Score per action: 
 In a single working rule, the user will be awarded score per every correct answer. 6X4 = _ _. The user will get a score for dragging both 2 and 4 and then the user will get the correct score. If the user only gets one of the 2 options correct. The user gets half of the score.
 1. In a single working rule, the user will be awarded score per every correct answer. 6X4 = _ _. The user will get a score for dragging both 2 and 4 and then the user will get the correct score. 
