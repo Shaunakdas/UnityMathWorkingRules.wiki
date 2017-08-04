@@ -4,7 +4,8 @@ Every topic is to be mapped to Kumon Level. Let's say topic's Kumon level is Lev
 ### Code
 - Source: HTML Attribute of Body "maxTotalScore"
 - Store: ScoreCalculator.MaxTotalScore,Body.ScoreTracker.maxItemScore
-- Setter/Getter: ScoreManager
+- Setter: Body.ScoreTracker(After parseChildNode)
+- Getter: ScoreManager,Body.ScoreTracker
 
 ## Time Calculations
 ### Grace Time
@@ -72,7 +73,7 @@ score calculated based on following variables
 - Formula: maxTotalScore/ParaList.Count, minTotalScore/ParaList.Count
 - Source: 
 - Store: Paragraph.ScoreTracker.MaxParaScore,MinParaScore
-- Setter: ??
+- Setter: Paragraph(setupScoreRefs())
 - Getter: Paragraph.ScoreTracker
 2. **Score Weightage Per Question**
 - Source: HTML Attribute(scoreWeightage=1){Array/Avg}
@@ -80,16 +81,16 @@ score calculated based on following variables
 - Setter: Cell/Line
 - Getter: QuestionChecker
 3. **Max Score per Question**
-- Formula: MaxParaScore/(Sum of Score Weightages of all questions)
+- Formula: (ScoreWeightage)*MaxParaScore/(Sum of Score Weightages of all questions)
 - Source: 
 - Store: QuestionChecker.ScoreTracker.MaxQuesScore,MinQuesScore
-- Setter: ??
+- Setter: QuestionChecker(seupScoreRefs())
 - Getter: QuestionChecker
 4. **Max Score per Option**
 - Formula: MaxQuesScore/ChildList.Count,MinQuesScore/QuestionList.Count
 - Source: 
 - Store: OptionChecker.ScoreTracker.MaxOptionScore,MinOptionScore
-- Setter: ??
+- Setter: OptionChecker(seupScoreRefs())
 - Getter: OptionChecker
 5. **Time Taken Per Option**
 - Variables:OptionChecker.ScoreTracker.startTimestamp,attemptTimestamp
