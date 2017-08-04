@@ -95,12 +95,12 @@ score calculated based on following variables
 5. **Time Taken Per Option**
 - Variables:OptionChecker.ScoreTracker.startTimestamp,attemptTimestamp
 - Store: OptionChecker.ScoreTracker.AttemptTime
-- Setter: ??
+- Setter: QuestionChecker.activateAnim() sets startTimeStamp. Every Attempted Option sets attemptTimestamp anmd calls QuestionChecker.optionAttempted() and check whether it should continue or not. Every deactivated option calls QuestionChecker.optionDeactivated() and hence resets startTimestamp of all unattempted options.
 - Getter: OptionChecker
 6. **Time Taken Per Question**
 - Variables:startTimestamp??,attemptTimestamp??
 - Store: QuestionChecker.ScoreTracker.AttemptTime
-- Setter: ??
+- Setter: at deactivation, add attemptTime of Attempted Option in ChildList
 - Getter: QuestionChecker
 7. **Incorrect Answer**
 - Submit: ScoreDisplayManager.updateLives()
@@ -109,10 +109,10 @@ score calculated based on following variables
 8. **Correct Answer: AttemptScore(Option)**
 - Formula: ScoreCalculator.correctScoreFormula(AttemptTime,maxOptionTime,minOptionTime,maxOptionScore, minOptionScore)
 - Store: OptionChecker.ScoreTracker.AttemptScore
-- Setter: ??
+- Setter: At every attempt, change the state and calculate score based on ScoreCalculator Formula.
 - Getter: OptionChecker
 9. **Correct Answer: AttemptScore(Question)**
-- Formula: ??At the end of question, add AttemptScore of all ChildList
+- Formula: Check for LastAttempt() and add call ScoreManager to increase score which is sum of AttemptScore of all attempted ChildList
 - Submit: ScoreDisplayManager.updateScore()
 - Store: QuestionChecker.ScoreTracker.AttemptScore
 - Setter: QuestionChecker.ScoreTracker (calls ScoreCalculator)
@@ -138,9 +138,4 @@ Based on this number of stars, next difficulty level is decided.
 - Store: ScoreDisplayManager.nextDifficultyLevel
 - Setter/Getter: ScoreManager
 
-
-# Questions
-- How to manage correct timer of DropZoneRow and SelectableButton?
-- How to manage AttemptTime per option and per question?
-- Where to store question attempt Results?
 
