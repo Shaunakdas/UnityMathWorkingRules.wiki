@@ -1,13 +1,22 @@
 ## Drop Zone
 ### Default Drop Zone
 #### DropZoneRowCell
-* generateDropZoneHolderGO(parentGO,TargetTextList,idPResent) - Generates DropZoneHolder GameObjects and sets TargetTextList of DropZoneholder component
+* generateElementGO(ParentGO) - calls generateDropZoneHolderGO
+* generateDropZoneHolderGO(parentGO,TargetTextList,idPResent) - Inits DropZoneHolder GameObjects and sets TargetTextList of DropZoneholder component
 * initDropZoneTableItem(parentGO,idPresent) - Sets attributes of DropZoneItemChecker component
 * addDropZoneHolder(parentGO, dropZoneHolderGO) - Adds DropZoneHolderParent component to DropZoneHolder PArent GameObject if multiple DropZoneHolder are present
+* void generateDropZoneQuestionList
+* int dropZoneIdOptionLength
+* int dropZoneValueOptionLength
+* initDropZoneHolder
+* initDropZoneQuestion
+* initDropZoneOption
 
-#### DropZoneItemChecker
+#### DropZoneOptionChecker
 * checkDropZoneItem(text) - called by CustomDragDropItem Script.
 * compositeText(text) - creates composite text by adding sibling text 
+
+#### DropZoneQuestionChecker
 
 #### DropZoneHolder
 * checkDropZoneItem(text) - called by DropZoneItemChecker.checkDropZoneItem Script.
