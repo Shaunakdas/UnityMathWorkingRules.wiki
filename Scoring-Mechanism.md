@@ -115,9 +115,10 @@ score calculated based on following variables
 - Formula: ??At the end of question, add AttemptScore of all ChildList
 - Submit: ScoreDisplayManager.updateScore()
 - Store: QuestionChecker.ScoreTracker.AttemptScore
-- Setter: ??
+- Setter: QuestionChecker.ScoreTracker (calls ScoreCalculator)
 - Getter: QuestionChecker
-
+10. **Question Attempt List**
+- Store: Body.QuestionScoreList
 ## Rule Star Calculation:
 After each attempt of working rule game, the user will be provided stars out of 3 stars. This will be calculated based on user score. (User score/maximum score) in the following range
 - 0-50:1
