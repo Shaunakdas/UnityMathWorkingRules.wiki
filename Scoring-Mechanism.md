@@ -98,7 +98,7 @@ score calculated based on following variables
 - Setter: QuestionChecker.activateAnim() sets startTimeStamp. Every Attempted Option sets attemptTimestamp anmd calls QuestionChecker.optionAttempted() and check whether it should continue or not. Every deactivated option calls QuestionChecker.optionDeactivated() and hence resets startTimestamp of all unattempted options.
 - Getter: OptionChecker
 6. **Time Taken Per Question**
-- Variables:startTimestamp??,attemptTimestamp??
+- Variables:startTimestamp(set at ActivateAnim),attemptTimestamp(set at deactivateAnim)
 - Store: QuestionChecker.ScoreTracker.AttemptTime
 - Setter: at deactivation, add attemptTime of Attempted Option in ChildList
 - Getter: QuestionChecker
