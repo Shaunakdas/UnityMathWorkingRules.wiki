@@ -27,7 +27,7 @@ Will be calculated based on first 10 intelligent user attempts. For every questi
 - Getter: QuestionChecker
 
 2. **Ideal time per Option**
-- Source: HTML Attribute(idealOptionTime){Array/Avg}
+- Source: idealQuesTime/ChildList.Count
 - Store: OptionChecker.ScoreTracker.idealOptionTime
 - Setter: Cell/Line
 - Getter: OptionChecker
@@ -43,7 +43,7 @@ Will be calculated based on first 10 good user attempt. For every question. maxi
 - Getter: QuestionChecker
 
 2. **Maximum time per Option**
-- Source: HTML Attribute(maxOptionTime){Array/Avg}
+- Source: maxQuesTime/ChildList.Count
 - Store: OptionChecker.ScoreTracker.maxOptionTime
 - Setter: Cell/Line
 - Getter: OptionChecker
