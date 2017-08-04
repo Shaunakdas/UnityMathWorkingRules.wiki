@@ -3,7 +3,7 @@ Every topic is to be mapped to Kumon Level. Let's say topic's Kumon level is Lev
 
 ### Code
 - Source: HTML Attribute of Body "maxTotalScore"
-- Store: ScoreCalculator.MaxTotalScore
+- Store: ScoreCalculator.MaxTotalScore,Body.ScoreTracker.maxItemScore
 - Setter/Getter: ScoreManager
 
 ## Time Calculations
@@ -21,14 +21,14 @@ Will be calculated based on first 10 intelligent user attempts. For every questi
 #### Code
 1. **Ideal time per Question**
 - Source: HTML Attribute(idealQuesTime) {Array/Avg}
-- Store: ScoreSettings??.idealQuesTime
-- Setter: BaseElement
+- Store: QuestionChecker.ScoreTracker.idealQuesTime
+- Setter: Cell/Line
 - Getter: QuestionChecker
 
 2. **Ideal time per Option**
 - Source: HTML Attribute(idealOptionTime){Array/Avg}
-- Store: ScoreSettings??.idealOptionTime
-- Setter: BaseElement
+- Store: OptionChecker.ScoreTracker.idealOptionTime
+- Setter: Cell/Line
 - Getter: OptionChecker
 
 ### Maximum Time
@@ -37,14 +37,14 @@ Will be calculated based on first 10 good user attempt. For every question. maxi
 #### Code
 1. **Maximum time per Question**
 - Source: HTML Attribute(maxQuesTime){Array/Avg}
-- Store: ScoreSettings??.maxQuesTime
-- Setter: BaseElement
+- Store: QuestionChecker.ScoreTracker.maxQuesTime
+- Setter: Cell/Line
 - Getter: QuestionChecker
 
 2. **Maximum time per Option**
 - Source: HTML Attribute(maxOptionTime){Array/Avg}
-- Store: ScoreSettings??.maxOptionTime
-- Setter: BaseElement
+- Store: OptionChecker.ScoreTracker.maxOptionTime
+- Setter: Cell/Line
 - Getter: OptionChecker
 ## Max Score per action: 
 In a single working rule, the user will be awarded score per every correct answer. 6X4 = _ _. The user will get a score for dragging both 2 and 4 and then the user will get the correct score. If the user only gets one of the 2 options correct. The user gets half of the score.
@@ -71,44 +71,51 @@ score calculated based on following variables
 1. **Max Score per Paragraph**
 - Formula: maxTotalScore/ParaList.Count, minTotalScore/ParaList.Count
 - Source: 
-- Store: ScoreSettings??.MaxParaScore,MinParaScore
-- Setter/Getter: ??
+- Store: Paragraph.ScoreTracker.MaxParaScore,MinParaScore
+- Setter: ??
+- Getter: Paragraph.ScoreTracker
 2. **Score Weightage Per Question**
 - Source: HTML Attribute(scoreWeightage=1){Array/Avg}
-- Store: ScoreSettings??.ScoreWeightage
-- Setter: Element
-- Getter: ??
+- Store: QuestionChecker.ScoreTracker.ScoreWeightage
+- Setter: Cell/Line
+- Getter: QuestionChecker
 3. **Max Score per Question**
 - Formula: MaxParaScore/(Sum of Score Weightages of all questions)
 - Source: 
-- Store: ScoreSettings??.MaxQuesScore,MinQuesScore
-- Setter/Getter: ??
+- Store: QuestionChecker.ScoreTracker.MaxQuesScore,MinQuesScore
+- Setter: ??
+- Getter: QuestionChecker
 4. **Max Score per Option**
 - Formula: MaxQuesScore/ChildList.Count,MinQuesScore/QuestionList.Count
 - Source: 
-- Store: ScoreSettings??.MaxOptionScore,MinOptionScore
-- Setter/Getter: ??
+- Store: OptionChecker.ScoreTracker.MaxOptionScore,MinOptionScore
+- Setter: ??
+- Getter: OptionChecker
 5. **Time Taken Per Option**
-- Variables:startTimestamp,attemptTimestamp
-- Store: OptionChecker.AttemptTime
-- Setter/Getter: ??
+- Variables:OptionChecker.ScoreTracker.startTimestamp,attemptTimestamp
+- Store: OptionChecker.ScoreTracker.AttemptTime
+- Setter: ??
+- Getter: OptionChecker
 6. **Time Taken Per Question**
 - Variables:startTimestamp??,attemptTimestamp??
-- Store: QuestionChecker.AttemptTime
-- Setter/Getter: ??
+- Store: QuestionChecker.ScoreTracker.AttemptTime
+- Setter: ??
+- Getter: QuestionChecker
 7. **Incorrect Answer**
 - Submit: ScoreDisplayManager.updateLives()
 8. **Timeout**
 - Variables:startTimestamp,startTimestamp+maxQuesTime; Check at each Update()
 8. **Correct Answer: AttemptScore(Option)**
 - Formula: ScoreCalculator.correctScoreFormula(AttemptTime,maxOptionTime,minOptionTime,maxOptionScore, minOptionScore)
-- Store: OptionChecker.AttemptScore
-- Setter/Getter: ??
+- Store: OptionChecker.ScoreTracker.AttemptScore
+- Setter: ??
+- Getter: OptionChecker
 9. **Correct Answer: AttemptScore(Question)**
 - Formula: ??At the end of question, add AttemptScore of all ChildList
 - Submit: ScoreDisplayManager.updateScore()
-- Store: QuestionChecker.AttemptScore
-- Setter/Getter: ??
+- Store: QuestionChecker.ScoreTracker.AttemptScore
+- Setter: ??
+- Getter: QuestionChecker
 
 ## Rule Star Calculation:
 After each attempt of working rule game, the user will be provided stars out of 3 stars. This will be calculated based on user score. (User score/maximum score) in the following range
