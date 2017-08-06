@@ -119,23 +119,22 @@ score calculated based on following variables
 - Getter: QuestionChecker
 10. **Question Attempt List**
 - Store: Body.QuestionScoreList
-## Rule Star Calculation:
+
+## **Rule Star Calculation**:
 After each attempt of working rule game, the user will be provided stars out of 3 stars. This will be calculated based on user score. (User score/maximum score) in the following range
 - 0-50:1
 - 50-80:2
 - 80+:3
 
 ### Code
-- Store: ScoreDisplayManager.resultStar
-- Setter/Getter: ScoreManager
+- Store: ScoreTracker.attemptStar
+- Setter/Getter: Body.postEntityOps()
 
 ## Next Difficulty Level 
 Based on this number of stars, next difficulty level is decided.
 
 ### Code
-- Variables: currentDifficultyLevel
-- Source: HTML Attribute(difficultyLevel)
-- Store: ScoreDisplayManager.nextDifficultyLevel
-- Setter/Getter: ScoreManager
-
-
+- Variables: ScoreTracker.currDiffLevel,nextDiffLevel
+- Source: HTML Attribute(currDiffLevel)
+- Store: Body.ScoreTracker.currDiffLevel
+- Setter/Getter: Body.postEntityOps()
