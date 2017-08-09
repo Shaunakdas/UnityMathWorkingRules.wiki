@@ -87,8 +87,8 @@
 * line_list
 
 > Ref HTML Attribute
-* intersectLineAttr = point_attr(common_point);lineIndex(i);line_attr(i)
-* shortIntersectLineAttr = point_attr(common_point);lineIndex(i);shortLineAttr(i)
+* intersectLineAttr = pointAttr(commonPoint);lineIndex(i);line_attr(i)
+* shortIntersectLineAttr = pointAttr(commonPoint);lineIndex(i);shortLineAttr(i)
 
 
 
@@ -113,8 +113,8 @@
 ### Opposite Rays 
 > Attributes:-
 * 6.1 Point : Common Endpoint(default:'',(0,0))
-* 6.2 Ray : Left Ray (start_point: common_endpoint, point_count: 1, point_list: (point_index;short_point_attr), angle: 0)
-* 6.3 Ray : Right Ray (start_point: common_endpoint, point_count: 1, point_list: (point_index;short_point_attr), angle: 0)
+* 6.2 Ray : Left Ray (startPoint: commonEndpoint, pointCount: 1, pointList: (pointIndex;shortPointAttr), angle: 0)
+* 6.3 Ray : Right Ray (startPoint: commonEndpoint, pointCount: 1, pointList: (pointIndex;shortPointAttr), angle: 0)
 * 6.4 float[-180,180] : Angle
 
 > HTML Attribute
@@ -131,23 +131,23 @@
 > Attributes:-
 * 7.1 Point : Common Endpoint(default:'',(0,0))
 * 7.2 float[-180,180] : Left Angle
-* 7.3 Ray : Left Ray (start_point: common_endpoint, point_count: 1, point_list: (1;left_point_attr) , angle: left_angle)
+* 7.3 Ray : Left Ray (startPoint: commonEndpoint, pointCount: 1, pointList: (1;leftPointAttr) , angle: leftAngle)
 * 7.4 float[-180,180] : Right Angle
-* 7.5 Ray : Right Ray (start_point: common_endpoint, point_count: 1, point_list: (2;left_point_attr), angle: right_angle)
+* 7.5 Ray : Right Ray (startPoint: commonEndpoint, pointCount: 1, pointList: (2;leftPointAttr), angle: rightAngle)
 
 > HTML Attribute
-* common_point_attr
-* left_angle
-* left_point_attr
-* right_angle
-* right_point_attr
-* angle_arc_display
-* angle_degree_display
-* angle_tag
+* commonPointAttr
+* leftAngle
+* leftPointAttr
+* rightAngle
+* rightPointAttr
+* angleArcDisplay
+* angleDegreeDisplay
+* angleTag
 
 > Ref HTML Attribute
-* angle_attr = point_attr(common);left_angle;point_attr(left);right_angle;point_attr(right)
-* short_angle_attr = point_attr(common);left_angle;short_point_attr(left);right_angle;short_point_attr(right)
+* angleAttr = pointAttr(common);leftAngle;pointAttr(left);rightAngle;pointAttr(right)
+* shortAngleAttr = pointAttr(common);leftAngle;shortPointAttr(left);rightAngle;shortPointAttr(right)
 
 ### Angle Marker
 > Attributes:-
@@ -156,21 +156,21 @@
 * 8.3 int : marker_count
 
 > HTML Attributes:-
-* ref_point_attr
+* refPointAttr
 * order
-* marker_count
+* markerCount
 
 > Ref HTML Attribute
-* short_angle_marker_attr = marker_count;order;ref_point_attr
+* shortAngleMarkerAttr = markerCount;order;refPointAttr
 
 ### Line Segment Marker
 > Attributes:-
-* 9.1 int : line_segment_id
-* 9.2 int : marker_count
+* 9.1 int : lineSegmentId
+* 9.2 int : markerCount
 
 > HTML attribute:-
-* line_segment_id
-* marker_count 
+* lineSegmentId
+* markerCount 
 
 > Ref HTML Attribute:-
-* short_angle_marker_attr = line_segment_id;marker_count
+* shortAngleMarkerAttr = lineSegmentId;markerCount
