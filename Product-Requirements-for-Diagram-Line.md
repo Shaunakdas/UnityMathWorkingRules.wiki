@@ -15,12 +15,12 @@
 
 > HTML Attribute
 * label
-* label_angle
+* labelAngle
 * pos
 
 > Ref HTML Attribute
-* label_attr = label_angle;label_x;point_y;label
-* short_label_attr = label
+* labelAttr = labelAngle;labelX;pointY;label
+* shortLabelAttr = label
 
 
 ###  Point
@@ -31,12 +31,12 @@
 
 > HTML Attribute
 * label
-* label_angle
+* labelAngle
 * pos
 
 > Ref HTML Attribute
-* point_attr = label_angle;point_x;point_y;point_label
-* short_point_attr = point_label
+* pointAttr = labelAngle;pointX;pointY;pointLabel
+* shortPointAttr = pointLabel
 
 
 ### Line segment
@@ -48,21 +48,21 @@
 * 2.5 Float : Angle with x-axis(default:0)
 
 > HTML Attribute
-* start_pos
-* end_pos
-* start_label
-* end_label
+* startPos
+* endPos
+* startLabel
+* endLabel
 * angle
 
 > Ref HTML Attribute
-* line_seg_attr = point_attr(start);point_attr(end)
-* short_line_seg_attr = angle;point_attr(start);short_point_attr(end)
+* lineSegAttr = pointAttr(start);pointAttr(end)
+* shortLineSegAttr = angle;pointAttr(start);shortPointAttr(end)
 
 
 ### Line : LineSegment
 > Attributes:-
 * 3.1 int : Point Count(default:0)
-* 3.2 List<Point> : Point List (point_index;short_point_attr)
+* 3.2 List<Point> : Point List (pointIndex;shortPointAttr)
 * 3.3 float[-180,180] : Angle with x-axis(default:0)
 * 3.4 String : Label(default:'')
 
@@ -73,8 +73,8 @@
 * label
 
 > Ref HTML Attribute
-* line_attr = label;point_count;point_index(i);point_attr(i)
-* short_line_attr = angle;label;point_count;point_index(i);short_point_attr(i)
+* lineAttr = label;pointCount;pointIndex(i);pointAttr(i)
+* shortLineAttr = angle;label;pointCount;pointIndex(i);shortPointAttr(i)
 
 
 ### Intersecting Lines
@@ -87,8 +87,8 @@
 * line_list
 
 > Ref HTML Attribute
-* intersect_line_attr = point_attr(common_point);line_index(i);line_attr(i)
-* short_intersect_line_attr = point_attr(common_point);line_index(i);short_line_attr(i)
+* intersectLineAttr = point_attr(common_point);lineIndex(i);line_attr(i)
+* shortIntersectLineAttr = point_attr(common_point);lineIndex(i);shortLineAttr(i)
 
 
 
@@ -97,17 +97,17 @@
 * 5.1 Point : Start point(default:'',(0,0))
 * 5.2 float[-180,180] : Angle
 * 5.3 int : Point Count
-* 5.4 List<Point> : Point List (point_index;short_point_attr)
+* 5.4 List<Point> : Point List (pointIndex;shortPointAttr)
 
 > HTML Attribute
-* start_point_attr
+* startPointAttr
 * angle
-* point_count
-* point_list
+* pointCount
+* pointList
 
 > Ref HTML Attribute
-* ray_attr = point_attr(start);point_count;point_index(i);point_attr(i)
-* short_ray_attr = angle;point_attr(start);point_count;point_index(i);short_point_attr(i)
+* rayAttr = pointAttr(start);pointCount;pointIndex(i);pointAttr(i)
+* shortRayAttr = angle;pointAttr(start);pointCount;pointIndex(i);shortPointAttr(i)
 
 
 ### Opposite Rays 
@@ -118,14 +118,14 @@
 * 6.4 float[-180,180] : Angle
 
 > HTML Attribute
-* common_point_attr
-* left_label
-* right_label
+* commonPointAttr
+* leftLabel
+* rightLabel
 * angle
 
 > Ref HTML Attribute
-* opp_ray_attr = point_attr(common);point_attr(left);point_attr(right)
-* short_opp_ray_attr = angle;point_attr(common);short_point_attr(left);short_point_attr(right)
+* oppRayAttr = pointAttr(common);pointAttr(left);pointAttr(right)
+* shortOppRayAttr = angle;pointAttr(common);shortPointAttr(left);shortPointAttr(right)
 
 ### Angle
 > Attributes:-
