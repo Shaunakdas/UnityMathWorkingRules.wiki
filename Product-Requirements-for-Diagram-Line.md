@@ -174,3 +174,18 @@
 
 > Ref HTML Attribute:-
 * shortAngleMarkerAttr = lineSegmentId;markerCount
+
+
+
+
+## Pending
+### DragDrop Attribute
+1. Zoomable
+* Pinch to zoom
+2. Rotatable
+* Two finger touch rotation
+3. Draggable 
+4. Droppable
+* exact match
+
+### Construction Tool
