@@ -7,6 +7,7 @@ This wiki is divided into following parts:-
 ### Creation of Element Game Object
 * Element GO [Creation](https://github.com/Shaunakdas/UnityMathWorkingRules/wiki/Generation-of-Element-GameObjects)
 ### Setting up of Correct Check
+* Target [Types](https://github.com/Shaunakdas/UnityMathWorkingRules/wiki/Target-Types)
 * Correct/Incorrect [Check](https://github.com/Shaunakdas/UnityMathWorkingRules/wiki/Setting-up-of-Correct-Incorrect-check)
 ### Object Animation 
 * Animation [Trigger](https://github.com/Shaunakdas/UnityMathWorkingRules/wiki/Animation)
@@ -15,3 +16,4 @@ This wiki is divided into following parts:-
 ### Scoring Structure
 * Scoring [Mechanism](https://github.com/Shaunakdas/UnityMathWorkingRules/wiki/Scoring-Mechanism)
 * Analytics [Structure](https://github.com/Shaunakdas/UnityMathWorkingRules/wiki/Analytics)
+* Pausing [Structure](https://github.com/Shaunakdas/UnityMathWorkingRules/wiki/Pause-Mechanism)
