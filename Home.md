@@ -17,3 +17,6 @@ This wiki is divided into following parts:-
 * Scoring [Mechanism](https://github.com/Shaunakdas/UnityMathWorkingRules/wiki/Scoring-Mechanism)
 * Analytics [Structure](https://github.com/Shaunakdas/UnityMathWorkingRules/wiki/Analytics)
 * Pausing [Structure](https://github.com/Shaunakdas/UnityMathWorkingRules/wiki/Pause-Mechanism)
+
+### Extras
+* Unity C# [Tips and Tricks](https://github.com/Shaunakdas/UnityMathWorkingRules/wiki/Unity-C%23-Tip-and-Tricks)
