@@ -1,0 +1,1 @@
+* Dont play with Scaling Style of UI Root. Drag Drop is configured to work with **Flexible** only. 
