@@ -100,14 +100,26 @@
 * Based on correc/incorrect answer Animation is triggered
 
 ### Animation
-* Correct Anim:-
+* **Correct Anim**:-
 1. Trigger `base.correctAnim()`
 2. Triggers `DropZoneQuestionChecker.notifyManager()`
 > Checks for unactivated DropZoneOptionChecker. If none is left and triggering option was correctly answered, Add all `option.scoreTracker.attemptScore`, then trigger `scoreTracker.notifyManager (ContainerElem.ParagraphRef, _result)`
 3. Triggers correct animation
 
-* Incorrect Anim:-
+* **Incorrect Anim**:-
 1. Trigger `base.incorrectAnim()`
 2. Triggers `DropZoneQuestionChecker.notifyManager()`
 > Trigger `scoreTracker.notifyManager (ContainerElem.ParagraphRef, _result)`
-3. Triggers incorrect animation
+3. Triggers incorrect animation with nextEvent set as `correctionAnim()`
+
+* **Correction Anim**
+1. Trigger `base.correctionAnim ()`
+2. Trigger `DropZoneQuestionChecker.correctionAnim()`
+> Go through list of all Pending Activated Options, trigger autoCorrectionAnim with nextEvent as next Pending Activated Option autoCorrectionAnim()
+
+* **AutoCorrection Anim**
+1. Trigger `base.correctionAnim()`
+2. Trigger `DropZoneQuestionChecker.autoCorrectionAnim(this)` which will trigger `DropZoneHolder.autoCorrectionAnim(this)`
+> Find correct Drag Item(DragSourceCell) through findCorrectDragItem(option,question)
+
+> Drag Correct DragSourceCell to dropZoneHolder using DragSourceCell.dragToDropZone
