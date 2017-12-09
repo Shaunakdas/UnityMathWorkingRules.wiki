@@ -7,10 +7,9 @@ This wiki is divided into following parts:-
 ### Creation of Element Game Object
 * Element GO [Creation](https://github.com/Shaunakdas/UnityMathWorkingRules/wiki/Generation-of-Element-GameObjects)
 ### Setting up of Correct Check
-* Target [Types](https://github.com/Shaunakdas/UnityMathWorkingRules/wiki/Target-Types)
+* Question Attempt [Lifecycle](https://github.com/Shaunakdas/UnityMathWorkingRules/wiki/Question-Attempt-Lifecycle)
 * Correct/Incorrect [Check](https://github.com/Shaunakdas/UnityMathWorkingRules/wiki/Setting-up-of-Correct-Incorrect-check)
-### Object Animation 
-* Question Attempt [Lifecycle](https://github.com/Shaunakdas/UnityMathWorkingRules/wiki/Question-Attempt-Lifecycle) 
+### Object Animation  
 * Animation [Trigger](https://github.com/Shaunakdas/UnityMathWorkingRules/wiki/Animation)
 * Correction [Mechanism](https://github.com/Shaunakdas/UnityMathWorkingRules/wiki/CorrectionAnimation)
 
