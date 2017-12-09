@@ -10,4 +10,5 @@
 3. Set ``QuestionChecker.optionAttemptTracker`` to current ``OptionChecker``
 * Set ``userInputFlag`` based on User Selection
 * Trigger ``SelBtnQuestionChecker.optionSelected()``
-1. If only 1 option is supposed to be correct, 
+1. If only 1 option is supposed to be correct, trigger ``checkChildCorrect ()``. Else after user selects all multiple options, user will click ``submitBtnGO`` which will trigger ``checkChildCorrect ()``.
+2. ``checkChildCorrect ()`` triggers correctionAnim
