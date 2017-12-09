@@ -72,5 +72,11 @@
 * filledText `text content of dropped cell`
 * attempted
 ### DropZoneQuestionChecker : QuestionChecker
-* correctCount
-* depth (to display submit button in case of Multiple Correct)
+### DropZoneHolder : QuestionChecker
+#### Fields
+* idCheck `To be checked by id or number`
+* multipleHolderCheck ``
+* (GameObject) holderListParentGO
+* (List<string>) TargetTextList `Answer Text List`
+* (int) TargetPending `how many questions pending`
+### DropZoneHolderParent : QuestionChecker 
