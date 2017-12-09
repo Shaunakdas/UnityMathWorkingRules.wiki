@@ -1,3 +1,12 @@
+# Generic Classes:-
+## OptionChecker : MonoBehaviour
+### Variables
+* AttemptState `{Unseen,Seen,Activated,Attempted,Checked,Corrected,Deactivated}`
+* TargetType `{Option,Question,Holder,HolderParent}`
+* Animation Variables
+1. 
+## QuestionChecker : OptionChecker
+
 # Select Button
 * SelBtnOptionChecker : OptionChecker
 * SelBtnQuestionChecker : QuestionChecker
