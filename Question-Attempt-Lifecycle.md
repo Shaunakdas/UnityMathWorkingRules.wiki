@@ -57,3 +57,20 @@
 ### Score Calculation
 * **Method** : `QuestionChecker.notifyManager`
 * If Correctly answered, add all `option.scoreTracker.attemptScore` to calculate `self.scoreTracker.attemptScore`. Trigger `scoreTracker.notifyManager(ParagraphRef, _result)`
+
+
+# Drag Drop 
+## Structure:-
+* DropZoneHolderParent - For Number Line, where we can drop in multiple DropZoneHolder
+* DropZoneHolder - For question with array of correct answers like [1,12,135]
+* DropZoneQuestionChecker - For Single number answer like 1 or 12 or 134
+* DropZoneOptionChecker - For Single DropZone(digit) of answer.
+### DropZoneOptionChecker : OptionChecker
+#### Fields
+* (BaseElement) element
+* idCheck `To be checked by id or number`
+* filledText `text content of dropped cell`
+* attempted
+### DropZoneQuestionChecker : QuestionChecker
+* correctCount
+* depth (to display submit button in case of Multiple Correct)
