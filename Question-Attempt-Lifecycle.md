@@ -17,5 +17,18 @@
 ### Animation  
 * **Method** : ``SelBtnQuestionChecker.correctionAnim()`` 
 * check whether correction is needed and based on that all animation of ``SelBtnOptionChecker``s will be triggered.
-* Through ``base.correctionAnim()``, modify ``base.ItemAttemptState`` to ``Corrected``
-* 
+1. Through ``base.correctionAnim()``, modify ``base.ItemAttemptState`` to ``Corrected``
+2. _For each_ ``SelBtnOptionChecker`` in ``SelBtnQuestionChecker.ChildList``
+> option.attemptEvent()
+
+> For Last option, set nextEvent as SelBtnQuestionChecker.nextEvent
+
+> based on option.userInputFlag and option.corectFlag, decide which animation is needed.
+
+> Calculate quesCorrect Flag based on each optionCorrect Flag
+
+3. Based on `quesCorrect` flag, create `ScoreManager.Result` and assign that to `notifyManager()`
+
+### Score Calculation
+* **Method** : `QuestionChecker.notifyManager`
+* If Correctly answered, add all `option.scoreTracker.attemptScore` to calculate `self.scoreTracker.attemptScore`. Trigger `scoreTracker.notifyManager(ParagraphRef, _result)`
