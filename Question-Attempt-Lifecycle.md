@@ -1,19 +1,20 @@
 # Generic Classes:-
 ## OptionChecker : MonoBehaviour
-### Variables
+### Fields
 * `AttemptState`: `{Unseen,Seen,Activated,Attempted,Checked,Corrected,Deactivated}`
 * `TargetType`: `{Option,Question,Holder,HolderParent}`
-* Animation Variables
+* **Animation Variables**
 1. (EventDelegate)`nextEvent`
 2. (GameObject)`TimerAnimGO`
-* Reference Variables
+* **Reference Variables**
 1. AnalyticsId
 2. siblingIndex
 3. ContainerElem
 4. (OptionChecker) ParentChecker
 5. (List<OptionChecker>) ChildList
-* Score Variables
+* **Score Variables**
 1. (ScoreTracker) scoreTracker
+
 ## QuestionChecker : OptionChecker
 
 # Select Button
