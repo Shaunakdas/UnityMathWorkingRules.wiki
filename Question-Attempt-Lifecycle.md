@@ -14,6 +14,11 @@
 5. (List<OptionChecker>) ChildList
 * **Score Variables**
 1. (ScoreTracker) scoreTracker
+### Methods
+* ``attemptEvent()`` :-
+1. Modify ``base.ItemAttemptState`` to ``Attempted``
+2. Calculate ``base.ScoreTracker`` variables : ``attemptTimestamp``, ``attemptTime``
+3. Set ``QuestionChecker.optionAttemptTracker`` to current ``OptionChecker``
 
 ## QuestionChecker : OptionChecker
 
@@ -30,10 +35,7 @@
 ## After Trigger
 ### Trigger Point
 * **Method** : ``SelBtnOptionChecker.changeInputFlag()``
-* ``base.attemptEvent()`` :-
-1. Modify ``base.ItemAttemptState`` to ``Attempted``
-2. Calculate ``base.ScoreTracker`` variables : ``attemptTimestamp``, ``attemptTime``
-3. Set ``QuestionChecker.optionAttemptTracker`` to current ``OptionChecker``
+* ``OptionChecker.attemptEvent()``
 * Set ``userInputFlag`` based on User Selection
 * Trigger ``SelBtnQuestionChecker.optionSelected()``
 1. If only 1 option is supposed to be correct, trigger ``checkChildCorrect ()``. Else after user selects all multiple options, user will click ``submitBtnGO`` which will trigger ``checkChildCorrect ()``.
@@ -65,13 +67,16 @@
 * DropZoneHolder - For question with array of correct answers like [1,12,135]
 * DropZoneQuestionChecker - For Single number answer like 1 or 12 or 134
 * DropZoneOptionChecker - For Single DropZone(digit) of answer.
+
 ### DropZoneOptionChecker : OptionChecker
 #### Fields
 * (BaseElement) element
 * idCheck `To be checked by id or number`
 * filledText `text content of dropped cell`
 * attempted
+
 ### DropZoneQuestionChecker : QuestionChecker
+
 ### DropZoneHolder : QuestionChecker
 #### Fields
 * idCheck `To be checked by id or number`
@@ -79,4 +84,16 @@
 * (GameObject) holderListParentGO
 * (List<string>) TargetTextList `Answer Text List`
 * (int) TargetPending `how many questions pending`
+
 ### DropZoneHolderParent : QuestionChecker 
+#### Fields
+* (List<GameObject>) dropZoneHolderList `Drop Zone Holder List`
+
+## After Trigger
+### Trigger Point
+* **Method** : `DropZoneOptionChecker.checkDropZoneItem`
+* ``OptionChecker.attemptEvent()``
+* Set ``attempted`` to true, `filledText` based on `dragSourceCell` content
+* Check if answer is correct by triggering `DropZoneQuestionChecker.checkDropZoneItem()`
+1. If only 1 option is supposed to be correct, trigger ``checkChildCorrect ()``. Else after user selects all multiple options, user will click ``submitBtnGO`` which will trigger ``checkChildCorrect ()``.
+2. ``checkChildCorrect ()`` triggers ``SelBtnQuestionChecker.correctionAnim()``
