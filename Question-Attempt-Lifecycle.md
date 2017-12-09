@@ -3,7 +3,8 @@
 * SelBtnQuestionChecker : QuestionChecker
 
 ## After Trigger
-### Trigger Point : ``SelBtnOptionChecker.changeInputFlag()`` 
+### Trigger Point
+* **Method** : ``SelBtnOptionChecker.changeInputFlag()``
 * ``base.attemptEvent()`` :-
 1. Modify ``base.ItemAttemptState`` to ``Attempted``
 2. Calculate ``base.ScoreTracker`` variables : ``attemptTimestamp``, ``attemptTime``
@@ -13,5 +14,7 @@
 1. If only 1 option is supposed to be correct, trigger ``checkChildCorrect ()``. Else after user selects all multiple options, user will click ``submitBtnGO`` which will trigger ``checkChildCorrect ()``.
 2. ``checkChildCorrect ()`` triggers ``SelBtnQuestionChecker.correctionAnim()``
 
-### Animation : ``SelBtnQuestionChecker.correctionAnim()`` 
-* check whether correction is need and based on that all animation of ``SelBtnOptionChecker`` will be triggered
+### Animation  
+* **Method** : ``SelBtnQuestionChecker.correctionAnim()`` 
+* check whether correction is needed and based on that all animation of ``SelBtnOptionChecker``s will be triggered.
+* 
