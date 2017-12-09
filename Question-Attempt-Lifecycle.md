@@ -17,4 +17,5 @@
 ### Animation  
 * **Method** : ``SelBtnQuestionChecker.correctionAnim()`` 
 * check whether correction is needed and based on that all animation of ``SelBtnOptionChecker``s will be triggered.
+* Through ``base.correctionAnim()``, modify ``base.ItemAttemptState`` to ``Corrected``
 * 
