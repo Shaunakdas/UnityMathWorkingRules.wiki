@@ -92,8 +92,14 @@
 ## After Trigger
 ### Trigger Point
 * **Method** : `DropZoneOptionChecker.checkDropZoneItem`
+* Check if the drop zone has already been attempted (in the event of corrction, we dont want to recheck the corrected item again)
 * ``OptionChecker.attemptEvent()``
 * Set ``attempted`` to true, `filledText` based on `dragSourceCell` content
-* Check if answer is correct by triggering `DropZoneQuestionChecker.checkDropZoneItem()`
-1. If only 1 option is supposed to be correct, trigger ``checkChildCorrect ()``. Else after user selects all multiple options, user will click ``submitBtnGO`` which will trigger ``checkChildCorrect ()``.
-2. ``checkChildCorrect ()`` triggers ``SelBtnQuestionChecker.correctionAnim()``
+* Check if answer is correct by triggering `DropZoneQuestionChecker.checkDropZoneItem()` which in turn triggers `DropZoneHolder.checkDropZoneItem(currentDropZoneQuestionChecker)`. Contents of the method:-
+1. Complex logic of calculating correct answer.
+* Based on correc/incorrect answer Animation is triggered
+
+### Animation
+* Correct Anim:-
+1. Triggers `DropZoneQuestionChecker.notifyManager()`
+> Checks for unactivated DropZoneOptionChecker
