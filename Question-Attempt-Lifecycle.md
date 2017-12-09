@@ -101,5 +101,13 @@
 
 ### Animation
 * Correct Anim:-
-1. Triggers `DropZoneQuestionChecker.notifyManager()`
-> Checks for unactivated DropZoneOptionChecker
+1. Trigger `base.correctAnim()`
+2. Triggers `DropZoneQuestionChecker.notifyManager()`
+> Checks for unactivated DropZoneOptionChecker. If none is left and triggering option was correctly answered, Add all `option.scoreTracker.attemptScore`, then trigger `scoreTracker.notifyManager (ContainerElem.ParagraphRef, _result)`
+3. Triggers correct animation
+
+* Incorrect Anim:-
+1. Trigger `base.incorrectAnim()`
+2. Triggers `DropZoneQuestionChecker.notifyManager()`
+> Trigger `scoreTracker.notifyManager (ContainerElem.ParagraphRef, _result)`
+3. Triggers incorrect animation
