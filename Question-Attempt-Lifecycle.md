@@ -18,8 +18,14 @@
 ## QuestionChecker : OptionChecker
 
 # Select Button
-* SelBtnOptionChecker : OptionChecker
-* SelBtnQuestionChecker : QuestionChecker
+### SelBtnOptionChecker : OptionChecker
+#### Fields
+* correctFlag
+* userInputFlag
+* DisplayText
+### SelBtnQuestionChecker : QuestionChecker
+* correctCount
+* depth (to display submit button in case of Multiple Correct)
 
 ## After Trigger
 ### Trigger Point
