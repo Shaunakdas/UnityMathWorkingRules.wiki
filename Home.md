@@ -27,3 +27,11 @@ This wiki is divided into following parts:-
 ### How to add background
 ### How to add particle animation
 
+## Lifecycle:-
+1. HTML  Parsing and Creation of C# objects
+2. Generate Element GameObjects
+3. Setup Trigger
+4. Setup Analytics Id
+5. Setup Score Values
+4. Post Trigger Correct/Incorrect Check
+5. Animation
