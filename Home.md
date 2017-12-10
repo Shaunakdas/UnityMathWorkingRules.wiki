@@ -29,7 +29,7 @@ This wiki is divided into following parts:-
 
 ## Lifecycle:-
 1. HTML  Parsing and Creation of C# objects
-2. Generate Element GameObjects
+2. Generate Element GameObjects and setting PragraphRef of all child elements
 3. Setup Trigger
 4. Setup Analytics Id
 5. Setup Score Values
