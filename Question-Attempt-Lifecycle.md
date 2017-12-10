@@ -31,7 +31,16 @@
 ### SelBtnQuestionChecker : QuestionChecker
 * correctCount
 * depth (to display submit button in case of Multiple Correct)
-
+## Pre Trigger
+### Setup Trigger
+* **Method** : ``SelectableButtonCell.updateSelectBtnGO()``
+* resize button to fit with table
+* Bind **Button click** with checkbox and ``SelBtnOptionChecker.changeInputFlag()``
+### Add OptionChecker to QuestionChecker
+* **Method** : ``SelectableButtonCell.updateItemChecker()``
+* Adding SelBtnQuesChecker script to parent TableLine
+* SelBtn: set fields and reference variables of current option
+* SelBtn: set fields and reference variables of current question
 ## After Trigger
 ### Trigger Point
 * **Method** : ``SelBtnOptionChecker.changeInputFlag()``
