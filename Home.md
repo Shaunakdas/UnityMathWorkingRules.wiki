@@ -9,6 +9,8 @@ This wiki is divided into following parts:-
 ### Setting up of Correct Check
 * Question Attempt [Lifecycle](https://github.com/Shaunakdas/UnityMathWorkingRules/wiki/Question-Attempt-Lifecycle)
 * Correct/Incorrect [Check](https://github.com/Shaunakdas/UnityMathWorkingRules/wiki/Setting-up-of-Correct-Incorrect-check)
+* Post Game [Process]()
+
 ### Object Animation  
 * Animation [Trigger](https://github.com/Shaunakdas/UnityMathWorkingRules/wiki/Animation)
 * Correction [Mechanism](https://github.com/Shaunakdas/UnityMathWorkingRules/wiki/CorrectionAnimation)
