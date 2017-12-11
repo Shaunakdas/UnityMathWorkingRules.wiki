@@ -11,7 +11,7 @@
 #### Methods
 * `initialize(*args)` : Initiailize scoreOutput object with all score fields
 * `string outputString()` : Convert object into JSON and stringify it.
-* `string setOutputPrefs()` : set `GameResult` to outputString() and `ShowResult` to 1
+* `setOutputPrefs()` : set `GameResult` to outputString() and `ShowResult` to 1
 
 ### `SharedPrefOrganizer.cs`
 #### Methods
