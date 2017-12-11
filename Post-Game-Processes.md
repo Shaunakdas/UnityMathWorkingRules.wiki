@@ -14,5 +14,7 @@
 > Calculate `attemptStar` as function of `attemptScore` and `maxScore`
 * `postDiffLevelCalc()`
 > Calculate `nextDiffLevel` as function of `attemptStar` and current Difficulty Level
-* TODO `setSharedPrefs()`
-> Set Shared Prefs using `ScoreTracker.setSharedPrefs()` which uses `GameOutput.setSharedPrefs(*args)`
+* `ScoreTracker.setSharedPrefs()`
+> triggers `GameOutput.setSharedPrefs(*args)` with ScoreTracker fields
+* `AndroidOrganizer.callMethod ("Call");`
+> Exit Unity by calling method "Call" in `UnityActivity`;
