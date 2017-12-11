@@ -14,6 +14,6 @@
 > Calculate `attemptStar` as function of `attemptScore` and `maxScore`
 * `postDiffLevelCalc()`
 > Calculate `nextDiffLevel` as function of `attemptStar` and current Difficulty Level
-* Create PostSubmitTable and set its `PostSubmitText` based on HTMl input
-* Trigger `ComprehensionBody.postEntityOps()` based on button click
-* Based on whether there is a next Paragraph or not, set `PostSubmitText` as "Working Rule is finished"
+
+#### TODO
+* Set Shared Prefs using `GameOutput.setSharedPrefs(*args)` after `postDiffLevelCalc()`
