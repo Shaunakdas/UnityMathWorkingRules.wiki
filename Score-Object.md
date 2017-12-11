@@ -13,7 +13,7 @@
 * `string outputString()` : Convert object into JSON and stringify it.
 * `string setOutputPrefs()` : set `GameResult` to outputString() and `ShowResult` to 1
 
-### SharedPrefOrganizer
-### Methods
+### `SharedPrefOrganizer.cs`
+#### Methods
 * `void setSharedPrefs(key,value)`
 * `string getSharedPrefs(key)`
