@@ -14,8 +14,5 @@
 > Calculate `attemptStar` as function of `attemptScore` and `maxScore`
 * `postDiffLevelCalc()`
 > Calculate `nextDiffLevel` as function of `attemptStar` and current Difficulty Level
-* `setSharedPrefs()`
+* TODO `setSharedPrefs()`
 > Set Shared Prefs using `ScoreTracker.setSharedPrefs()` which uses `GameOutput.setSharedPrefs(*args)`
-
-#### TODO
-* Set Shared Prefs using `GameOutput.setSharedPrefs(*args)` after `postDiffLevelCalc()`
