@@ -114,7 +114,7 @@ _**First Level Testing**_: Check whether UI is created perfectly or not
 public class SelBtnOptionChecker : OptionChecker {
 }
 ```
-* This inherits inputTrigger() method, which will be triggered whenever User interaction with Option is over. This triggers whole post Option processes.
+* This inherits `inputTrigger()` method, which will be triggered whenever User interaction with Option is over. This triggers whole post Option processes.
 ```
 public void changeInputFlag(){
   attemptEvent ();
@@ -122,7 +122,35 @@ public void changeInputFlag(){
   (ParentChecker as SelBtnQuestionChecker).optionSelected ();
 }
 ```
-* **Element.generateElementGO()** sets values for OptionChecker
+* **`Element.generateElementGO()`** triggers `setCheckers()` method which initiates OptionChecker and QuestionChecker classes
+> Attach OptionChecker to current ElementGO
+```
+SelBtnOptionChecker option= _elementGO.GetComponent<SelBtnOptionChecker> ();
+```
+> Attach QuestionChecker to relevant parent GO
+```
+if (line.ElementGO.GetComponent<SelBtnQuestionChecker>() == null)
+  line.ElementGO.AddComponent<SelBtnQuestionChecker>();
+SelBtnQuestionChecker question = line.ElementGO.GetComponent<SelBtnQuestionChecker> ();
+```
+> Sets values of Fields/triggers method for OptionChecker
+```
+option.correctFlag = _correctBool;
+```
+> Sets values of Fields/triggers method for QuestionChecker
+```
+question.addSelectBtn (_elementGO, _correctBool);
+```
+> Sets reference variables of OptionChecker
+```
+option.addParentChecker(question); option.ContainerElem = this;
+```
+> Sets reference variables of QuestionChecker
+```
+question.ContainerElem = line;
+//Add question to QuestionList of Line
+question.addToMasterLine (line);
+```
 ### Activate Animation
 ### Option Trigger
 ### Correction Animation
