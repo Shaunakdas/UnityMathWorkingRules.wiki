@@ -136,6 +136,7 @@ public void addToMasterLine(){
   addToList (this, BasicGOOperation.getMasterLineRef(ContainerElem).QuestionList);
 }
 ```
+* This inherits `optionSelected()` method which is triggered from option from `inputTrigger()`
 #### **`Element.generateElementGO()`** triggers 
 * **`setCheckers()`** method which initiates OptionChecker and QuestionChecker classes
 > Attach OptionChecker to current ElementGO
