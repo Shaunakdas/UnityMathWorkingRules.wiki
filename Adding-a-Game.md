@@ -5,6 +5,7 @@
 * Cell
 
 ## CheckList for New Game Testing:-
+### Pre UI
 * **HTML Structure**
 > Add each Attribute in `AttributeManager`
 ```
@@ -68,6 +69,8 @@ override public void parseChildNode(HtmlNode para_node){
 ```
 * **`parseChildNode(HtmlNode)`** method in each script[initializes each child nodes]
 > Generally `base.parseChildNode(HtmlNode)` handles it well.
-* UI
-* Activate Animation
-* 
+### UI
+### Correct/Incorrect Checkers
+### Activate Animation
+### Option Trigger
+### Correction Animation
