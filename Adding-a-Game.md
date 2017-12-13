@@ -174,6 +174,12 @@ public void changeInputFlag(){
 public class SelBtnQuestionChecker : QuestionChecker {
 }
 ```
+* On **`Awake()`** method, set `TargetType` and `AnimationManager`
+```
+void Awake(){
+	ItemTargetType=TargetType.Question;
+}
+```
 * This inherits `addToMasterLine()` method, which will be triggered whenever User interaction with Option is over. This triggers whole post Option processes.
 ```
 public void addToMasterLine(){
