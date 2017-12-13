@@ -114,6 +114,32 @@ _**First Level Testing**_: Check whether UI is created perfectly or not
 public class SelBtnOptionChecker : OptionChecker {
 }
 ```
+> Inherited Fields
+```
+public enum AttemptState{Unseen,Seen,Activated,Attempted,Checked,Corrected,Deactivated}
+//Target Text
+AttemptState _itemAttemptState= AttemptState.Unseen;
+public AttemptState ItemAttemptState{ 
+	get { return _itemAttemptState; }
+	set { _itemAttemptState = value; scoreTracker.state = value; }
+}
+public enum TargetType{Option,Question,Holder,HolderParent}
+public TargetType ItemTargetType=TargetType.Option;
+
+//Animation Variables
+public EventDelegate nextEvent;
+public GameObject TimerAnimGO = null;
+
+//Reference Variables
+public int AnalyticsId = 0;
+public int siblingIndex=-1;
+public BaseElement ContainerElem;
+public OptionChecker ParentChecker;
+public List<OptionChecker> ChildList = new List<OptionChecker>();
+
+//Score Variables
+public ScoreTracker scoreTracker = new ScoreTracker();
+```
 * This inherits `inputTrigger()` method, which will be triggered whenever User interaction with Option is over. This triggers whole post Option processes.
 ```
 public void changeInputFlag(){
