@@ -13,6 +13,18 @@ public TableLine(HtmlNode line_node):base(line_node){
   ..
 }
 ```
+> Set all field related to HTML attributes
+```
+HtmlAttribute attr_col = line_node.Attributes [AttributeManager.ATTR_COL_COUNT];
+if (attr_col != null) {
+  ColumnCount = int.Parse (attr_col.Value);
+}
+```
+> Calculate all fields (based on HTML attrbite) needed for generating GameObject for this element
+```
+TargetInt = int.Parse(line_node.Attributes [AttributeManager.ATTR_TARGET].Value);
+prefabName = LocationManager.NAME_TABLE_LINE;
+```
 * Adding new Element to `BaseType` 
 ```
 //Line.cs
