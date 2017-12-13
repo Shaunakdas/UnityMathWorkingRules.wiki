@@ -8,8 +8,12 @@
 * **HTML Structure**
 > Add each Attribute in `AttributeManager`
 ```
-//Combination Line 
-public const string ATTR_OUTPUT_VISIBLE="outputVisible";
+//Scripts/ResourceManager.AttributeManager.cs
+public class AttributeManager  {
+  ..
+  //Combination Line 
+  public const string ATTR_OUTPUT_VISIBLE="outputVisible";
+}
 ```
 * **BaseElement Scripts for each new Element**:[including fields for each HTML Attribute]
 ```
