@@ -54,7 +54,6 @@ public enum LineType {..,PostSubmitText,..}
 * **Adding a block to switch statement of `BaseType.Parent`**.
 ```
 //Scripts/Elements/Paragraph.cs
-//Paragraph.parseChildNode()
 override public void parseChildNode(HtmlNode para_node){
   ..
   case "text": 
