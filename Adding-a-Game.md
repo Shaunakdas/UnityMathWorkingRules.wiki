@@ -108,7 +108,7 @@ _**First Level Testing**_: Check whether UI is created perfectly or not
 
 ### Correct/Incorrect Checkers
 #### OptionChecker
-* This class inherits `OptionChecker`, which will be attached to every option
+* This class **inherits `OptionChecker`**, which will be attached to every option
 ```
 //Scripts/Components/SelectButton/SelBtnOptionChecker.cs
 public class SelBtnOptionChecker : OptionChecker {
@@ -143,7 +143,7 @@ public ScoreTracker scoreTracker = new ScoreTracker();
 //AnimationManager
 AnimationManager animManager;
 ```
-* On `Awake()` method, set `TargetType` and `AnimationManager`
+* On **`Awake()`** method, set `TargetType` and `AnimationManager`
 ```
 void Awake(){
 	ItemTargetType=TargetType.Option;
@@ -152,14 +152,14 @@ void Awake(){
 	animManager = gameObject.GetComponent<AnimationManager> ();
 }
 ```
-* On `Start()` method, initiate Field Default Values
+* On **`Start()`** method, initiate Field Default Values
 ```
 void Start () {
 	idCheck = false;
 	attempted = false;
 }
 ```
-* This inherits `inputTrigger()` method, which will be triggered whenever User interaction with Option is over. This triggers whole post Option processes.
+* This inherits **`inputTrigger()`** method, which will be triggered whenever User interaction with Option is over. This triggers whole post Option processes.
 ```
 public void changeInputFlag(){
   attemptEvent ();
