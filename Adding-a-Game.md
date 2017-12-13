@@ -107,6 +107,21 @@ _**First Level Testing**_: Check whether UI is created perfectly or not
 ***
 
 ### Correct/Incorrect Checkers
+#### OptionChecker
+* This class inherits OptionChecker, which will be attached to every option
+```
+//Scripts/Components/SelectButton/SelBtnOptionChecker.cs
+public class SelBtnOptionChecker : OptionChecker {
+}
+```
+* This inherits inputTrigger() method, which will be triggered whenever User interaction with Option is over. This triggers whole post Option processes.
+```
+public void changeInputFlag(){
+  attemptEvent ();
+  userInputFlag = !userInputFlag;
+  (ParentChecker as SelBtnQuestionChecker).optionSelected ();
+}
+```
 ### Activate Animation
 ### Option Trigger
 ### Correction Animation
