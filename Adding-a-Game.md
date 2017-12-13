@@ -44,7 +44,7 @@ public PrimeDivisionLine(HtmlNode line_node):base(line_node){
   primeDivision = new PrimeDivision (TargetInt);
 }
 ```
-* **Adding new Element to `BaseType` **
+* **Adding new Element to `BaseType`**
 ```
 //Line.cs
 public enum LineType {..,PostSubmitText,..}
