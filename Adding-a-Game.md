@@ -139,6 +139,9 @@ public List<OptionChecker> ChildList = new List<OptionChecker>();
 
 //Score Variables
 public ScoreTracker scoreTracker = new ScoreTracker();
+
+//AnimationManager
+AnimationManager animManager;
 ```
 * This inherits `inputTrigger()` method, which will be triggered whenever User interaction with Option is over. This triggers whole post Option processes.
 ```
