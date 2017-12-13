@@ -148,6 +148,15 @@ public void changeInputFlag(){
   (ParentChecker as SelBtnQuestionChecker).optionSelected ();
 }
 ```
+* On `Awake()` method, set `TargetType` and `AnimationManager`
+```
+void Awake(){
+	ItemTargetType=TargetType.Option;
+	if (gameObject.GetComponent<AnimationManager> () == null)
+		gameObject.AddComponent<AnimationManager> ();
+	animManager = gameObject.GetComponent<AnimationManager> ();
+}
+```
 #### QuestionChecker
 * This class inherits `QuestionChecker`, which will be attached to every question
 ```
