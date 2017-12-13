@@ -5,9 +5,20 @@
 * Cell
 
 ## CheckList for New Game Testing:-
-* HTML Structure
-* List of Elements, their `BaseElement` scripts[including fields for each HTML Attribute]
-* Constructor in BaseElement with HTML Node attribute
+* **HTML Structure**
+> Add each Attribute in `AttributeManager`
+```
+//Combination Line 
+public const string ATTR_OUTPUT_VISIBLE="outputVisible";
+```
+* **BaseElement Scripts for each new Element**:[including fields for each HTML Attribute]
+```
+public class TableLine : Line {
+  public int TargetInt{get; set;}
+  ..
+}
+```
+* **Constructor Methods** in BaseElement with HTML Node attribute
 ```
 public TableLine(HtmlNode line_node):base(line_node){
   ..
