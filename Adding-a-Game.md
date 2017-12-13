@@ -44,12 +44,12 @@ public PrimeDivisionLine(HtmlNode line_node):base(line_node){
   primeDivision = new PrimeDivision (TargetInt);
 }
 ```
-* Adding new Element to `BaseType` 
+* **Adding new Element to `BaseType` **
 ```
 //Line.cs
 public enum LineType {..,PostSubmitText,..}
 ```
-* Adding a block to switch statement of `BaseType.Parent`.
+* **Adding a block to switch statement of `BaseType.Parent`**.
 ```
 //Paragraph.parseChildNode()
 ..
