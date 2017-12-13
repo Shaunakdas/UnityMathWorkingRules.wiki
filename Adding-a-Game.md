@@ -24,6 +24,22 @@ public class TableLine : Line {
   ..
 }
 ```
+> Inherited Fields
+```
+public Paragraph ParagraphRef;
+public string prefabName{get; set;}
+public HtmlNode htmlNode;
+//Parent BaseElement
+public BaseElement Parent{get; set;}
+public BaseElement CurrentChild{get; set;}
+/// <summary>
+/// Type of interaction in current element
+/// </summary>
+public enum Interaction{Drag,Drop,Select,Mixed,Display,Default};
+public Interaction InteractionType = Interaction.Display;
+
+public ScoreTracker scoreTracker = new ScoreTracker();
+```
 * **Constructor Methods** in BaseElement with HTML Node attribute
 ```
 //Scripts/Elements/LineTypes/TableLine.cs
