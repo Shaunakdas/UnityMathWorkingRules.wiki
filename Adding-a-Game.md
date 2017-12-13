@@ -70,6 +70,20 @@ override public void parseChildNode(HtmlNode para_node){
 * **`parseChildNode(HtmlNode)`** method in each script[initializes each child nodes]
 > Generally `base.parseChildNode(HtmlNode)` handles it well.
 ### UI
+* generateElementGO(ParentGO) : Generates the Element GameObject
+1. Instantiate Gameobject based on `prefabName` set in Constructor
+2. initGoProp(ElementGO)
+3. each child, generateElementGO(ElementGO)
+```
+foreach (Row row in RowList) {
+  row.generateElementGO (lineGO);
+}
+```
+4. updateGoProp(ElementGO)
+* initGoProp() : Initiates the GameObject Default properties based on its corresponding class attribute
+> Setup whole Gameobject based on its fields
+* updateGoProp() :  Updates the GameObject properties based on its child values
+> Based on its siblings and children elements, resize and set table column sizes
 ### Correct/Incorrect Checkers
 ### Activate Animation
 ### Option Trigger
