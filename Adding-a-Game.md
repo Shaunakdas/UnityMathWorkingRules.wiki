@@ -108,7 +108,7 @@ _**First Level Testing**_: Check whether UI is created perfectly or not
 
 ### Correct/Incorrect Checkers
 #### OptionChecker
-* This class inherits OptionChecker, which will be attached to every option
+* This class inherits `OptionChecker`, which will be attached to every option
 ```
 //Scripts/Components/SelectButton/SelBtnOptionChecker.cs
 public class SelBtnOptionChecker : OptionChecker {
@@ -122,7 +122,22 @@ public void changeInputFlag(){
   (ParentChecker as SelBtnQuestionChecker).optionSelected ();
 }
 ```
-* **`Element.generateElementGO()`** triggers `setCheckers()` method which initiates OptionChecker and QuestionChecker classes
+#### QuestionChecker
+* This class inherits `QuestionChecker`, which will be attached to every question
+```
+//Scripts/Components/SelectButton/SelBtnQuestionChecker.cs
+public class SelBtnQuestionChecker : QuestionChecker {
+}
+```
+* This inherits `addToMasterLine()` method, which will be triggered whenever User interaction with Option is over. This triggers whole post Option processes.
+```
+public void addToMasterLine(){
+  addToContainerElemList (ContainerElem);
+  addToList (this, BasicGOOperation.getMasterLineRef(ContainerElem).QuestionList);
+}
+```
+#### **`Element.generateElementGO()`** triggers 
+* **`setCheckers()`** method which initiates OptionChecker and QuestionChecker classes
 > Attach OptionChecker to current ElementGO
 ```
 SelBtnOptionChecker option= _elementGO.GetComponent<SelBtnOptionChecker> ();
