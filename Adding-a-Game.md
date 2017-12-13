@@ -122,6 +122,7 @@ public void changeInputFlag(){
   (ParentChecker as SelBtnQuestionChecker).optionSelected ();
 }
 ```
+* **Element.generateElementGO()** sets values for OptionChecker
 ### Activate Animation
 ### Option Trigger
 ### Correction Animation
