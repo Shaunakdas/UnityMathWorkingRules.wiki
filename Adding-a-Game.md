@@ -36,6 +36,14 @@ if (attr_col != null) {
 TargetInt = int.Parse(line_node.Attributes [AttributeManager.ATTR_TARGET].Value);
 prefabName = LocationManager.NAME_TABLE_LINE;
 ```
+> Initialize all classes needed with this Element
+```
+PrimeDivision primeDivision;
+public PrimeDivisionLine(HtmlNode line_node):base(line_node){
+  ..
+  primeDivision = new PrimeDivision (TargetInt);
+}
+```
 * Adding new Element to `BaseType` 
 ```
 //Line.cs
