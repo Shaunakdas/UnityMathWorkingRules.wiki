@@ -66,7 +66,7 @@ override public void parseChildNode(HtmlNode para_node){
 ..
 }
 ```
-* `parseChildNode(HtmlNode)` method in each script[initializes each child nodes]
+* **`parseChildNode(HtmlNode)`** method in each script[initializes each child nodes]
 > Generally `base.parseChildNode(HtmlNode)` handles it well.
 * UI
 * Activate Animation
