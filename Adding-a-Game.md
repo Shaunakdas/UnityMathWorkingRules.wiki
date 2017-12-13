@@ -100,6 +100,12 @@ foreach (Row row in RowList) {
 > Setup whole Gameobject based on its fields
 * updateGoProp() :  Updates the GameObject properties based on its child values
 > Based on its siblings and children elements, resize and set table column sizes
+
+
+***
+_**First Level Testing**_: Check whether UI is created perfectly or not
+***
+
 ### Correct/Incorrect Checkers
 ### Activate Animation
 ### Option Trigger
