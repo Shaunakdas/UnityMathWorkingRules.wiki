@@ -1,5 +1,11 @@
 # Animation Component
-
+* After all the objects are created, all the elements are hidden and displayed with animation. Thats why following is the order:-
+```
+if (ParagraphStep == Paragraph.StepType.QuestionStep) {
+	hideElementGO ();
+	displayElementGO ();
+}
+```
 ### Paragraph
 
     override public void hideElementGO(){
