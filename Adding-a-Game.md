@@ -13,6 +13,7 @@ public const string ATTR_OUTPUT_VISIBLE="outputVisible";
 ```
 * **BaseElement Scripts for each new Element**:[including fields for each HTML Attribute]
 ```
+//Scripts/Elements/LineTypes/TableLine.cs
 public class TableLine : Line {
   public int TargetInt{get; set;}
   ..
@@ -20,6 +21,7 @@ public class TableLine : Line {
 ```
 * **Constructor Methods** in BaseElement with HTML Node attribute
 ```
+//Scripts/Elements/LineTypes/TableLine.cs
 public TableLine(HtmlNode line_node):base(line_node){
   ..
 }
@@ -46,17 +48,20 @@ public PrimeDivisionLine(HtmlNode line_node):base(line_node){
 ```
 * **Adding new Element to `BaseType`**
 ```
-//Line.cs
+//Scripts/Elements/Line.cs
 public enum LineType {..,PostSubmitText,..}
 ```
 * **Adding a block to switch statement of `BaseType.Parent`**.
 ```
+//Scripts/Elements/Paragraph.cs
 //Paragraph.parseChildNode()
+override public void parseChildNode(HtmlNode para_node){
+  ..
+  case "text": 
+    newLine = new TextLine (line_node);
+  break;
 ..
-case "text": 
-  newLine = new TextLine (line_node);
-break;
-..
+}
 ```
 * `parseChildNode(HtmlNode)` method in each script[initializes each child nodes]
 > Generally `base.parseChildNode(HtmlNode)` handles it well.
