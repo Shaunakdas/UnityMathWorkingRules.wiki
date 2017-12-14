@@ -24,6 +24,7 @@ This wiki is divided into following parts:-
 * Unity C# [Tips and Tricks](https://github.com/Shaunakdas/UnityMathWorkingRules/wiki/Unity-C%23-Tip-and-Tricks)
 
 ## Questions:-
+* [How to Add a Game](https://github.com/Shaunakdas/UnityMathWorkingRules/wiki/Adding-a-Game)
 ### How to add an animation
 ### How to add audio on user event
 ### How to add background
