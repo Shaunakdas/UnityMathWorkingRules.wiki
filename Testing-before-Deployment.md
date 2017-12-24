@@ -32,7 +32,10 @@ if ((inputStandard != -1)&&(inputChapter != -1)){
 } else {
   GetFileStructure();
   folder = "web_ui_math/screenplays/";
-
+  //For each folder: folder+standard_i
+    //For each file chapter_j
+      // For each questionHtml
+        questionArr += questionHtml
 }
 ```
 1. In `HTMLParserTest.cs`, refer to 
