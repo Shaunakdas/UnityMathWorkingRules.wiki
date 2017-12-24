@@ -3,10 +3,38 @@
 * File to get question text from files or from UserPreferences if android
 #### Fields
 * importMode ImportSettings{File,Android,Trial}
-
+* int standardCount
+* int[] chapterCountArray
+* int inputStandard =-1
+* int inputChapter =-1
 #### Methods
+* int GetStandardsCount()
+> Go through `web_ui_math/screenplays/` and get count of standard folders. Set standardCount if not already set.
+* int[] GetChapterCountArray()
+> Go through each `web_ui_math/screenplays/standard_<i>/` and get Array of Chapter Counts. Set chapterCountArray if not already set
 * GetFileStructure()
-> Go through `web_ui_math/screenplays/` and make a list of files
+```
+GetStandardsCount()
+GetChapterCountArray()
+```
+* setUserInput()
+> Set inputStandard and inputChapter by user
+* getQuestionArray()
+```
+setUserInput();
+string[] questionArr;
+if ((inputStandard != -1)&&(inputChapter != -1)){
+  file = "web_ui_math/screenplays/standard_"+inputStandard+"/chapter_"+inputChapter+".html";
+} else if (inputStandard != -1){
+  folder = "web_ui_math/screenplays/standard_"+inputStandard+"/";
+  //Go through the folder, make an array of chapter files
+  //Go through each chapter files, add all html to questionArr
+} else {
+  GetFileStructure();
+  folder = "web_ui_math/screenplays/";
+
+}
+```
 1. In `HTMLParserTest.cs`, refer to 
 1. Once Game is finished, check what is the mode is active. 
 2. If 'Testing' mode is open, then open `web_ui_math/screenplays/`
