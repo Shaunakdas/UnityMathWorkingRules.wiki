@@ -40,7 +40,16 @@ if ((inputStandard != -1)&&(inputChapter != -1)){
 }
 ```
 * string getNextQuestion()
-> 
+```
+if (questionArr.count == 0){
+  getQuestionArray();
+  return questionArr[0];
+} else {
+  questionArrIndex ++;
+  return questionArr[questionArrIndex];
+}
+```
+> increment questionArrIndex and return questionArr[questionArrIndex]
 1. In `HTMLParserTest.cs`, refer to 
 1. Once Game is finished, check what is the mode is active. 
 2. If 'Testing' mode is open, then open `web_ui_math/screenplays/`
