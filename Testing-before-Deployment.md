@@ -3,8 +3,8 @@
 * File to get question text from files or from UserPreferences if android
 #### Fields
 * importMode ImportSettings{File,Android,Trial}
-* int standardCount
-* int[] chapterCountArray
+* _int standardCount_
+* _int[] chapterCountArray_
 * int inputStandard =-1
 * int inputChapter =-1
 * string[] questionArr
@@ -20,7 +20,7 @@ GetStandardsCount()
 GetChapterCountArray()
 ```
 * setUserInput()
-> Set inputStandard and inputChapter by user
+> Set importMode, inputStandard and inputChapter by user
 * getQuestionArray()
 ```
 setUserInput();
@@ -41,16 +41,19 @@ if ((inputStandard != -1)&&(inputChapter != -1)){
 ```
 * string getNextQuestion()
 ```
-if (questionArr.count == 0){
-  getQuestionArray();
+if (importMode == ImportSettings.File){
+  if (questionArr.count == 0){
+    getQuestionArray();
   return questionArr[0];
+  } else {
+    questionArrIndex ++;
+    return questionArr[questionArrIndex];
+  }
 } else {
-  questionArrIndex ++;
-  return questionArr[questionArrIndex];
+  //Check for Android or editor and hence set default QuestionText
 }
 ```
-> increment questionArrIndex and return questionArr[questionArrIndex]
-1. In `HTMLParserTest.cs`, refer to 
-1. Once Game is finished, check what is the mode is active. 
-2. If 'Testing' mode is open, then open `web_ui_math/screenplays/`
-> Check for 'Testing' mode for all the following code
+### `HTMLParserTest.cs` reference 
+* string question_text = QuestionImporter.getNextQuestion();
+### On Game Completion 
+> Reload scene and start Question
