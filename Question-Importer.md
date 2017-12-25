@@ -57,7 +57,11 @@ if (importMode == ImportSettings.File){
 * string question_text = QuestionImporter.getNextQuestion();
 ### On Game Completion 
 > Reload scene and start Question
-
+```
+string text = QuestionImporter.getNextQuestion();
+var html = new HtmlDocument ();
+html.LoadHtml (@text);
+```
 
 ```
 using System.Collections;
