@@ -16,3 +16,10 @@
 texComponent.width = Mathf.Min ((int)(scale_x * sizeMultiplier * (m_Count + spaceCount + 1)), Screen.width - 30);
 ```
 3. Reposition the parent after it is done.
+## After TexDraw Element draw is finsihed
+### Intro:
+* After draw of whole transform of TexDraw, repositioning the parent to correct the table structure.
+### Process: 
+> Alpha Animation triggers TexDraw ``ModifyMesh`` in each frame during the animation is ongoing.Thats why we need to set a flag which will tell TexDraw that the animation has finished.
+1. ``AlphaAnim`` method in ``displayElementGOAnim`` checks if the current transform is a TexDraw, then triggers ``triggerReposition``which sets repositionTrigger to true
+2. ModifyMesh is called after the complete draw of 1 texdraw transform is finished.
