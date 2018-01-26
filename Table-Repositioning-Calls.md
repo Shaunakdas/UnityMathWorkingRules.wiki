@@ -1,0 +1,10 @@
+### After every Texdraw width increase
+## *Process*: 
+1. TexDraw first sets its text with the whole string
+2. ``TexLength : TEXPerCharacterBase`` calls ``OnBeforeSubtitution``, which sets count and approx. count to 0 to start counting total visible characters.
+2. Then it takes each character and calls ``Subtitute`` method, which increases counter and calls following method ``resizeTexCell``:-
+> Based on its current fontSize and screen size, modifies the font size.
+
+> Extends the width with each increment in counter.
+
+> If the text has ``\\n``, it adds ``TEXSupNewLine`` component(which add a new line to Tex) and stops extending the width by stop incrementing the counter.
