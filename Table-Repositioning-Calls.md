@@ -8,3 +8,6 @@
 > Extends the width with each increment in counter.
 
 > If the text has ``\\n``, it adds ``TEXSupNewLine`` component(which add a new line to Tex) and stops extending the width by stop incrementing the counter.
+
+> Count Spaces and add it to counter. Based on it, calculate the max of screen width and itself and set it to that. 
+3. Reposition the parent after it is done.
