@@ -1,4 +1,6 @@
 ## After every Texdraw width increase
+### Intro:
+* After draw of each new character in TexDraw, repositioning the parent so that there is no lag in repositioning
 ### Process: 
 1. TexDraw first sets its text with the whole string
 2. ``TexLength : TEXPerCharacterBase`` calls ``OnBeforeSubtitution``, which sets count and approx. count to 0 to start counting total visible characters.
