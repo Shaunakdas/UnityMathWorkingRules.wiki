@@ -1,5 +1,5 @@
-### After every Texdraw width increase
-## *Process*: 
+## After every Texdraw width increase
+### *Process*: 
 1. TexDraw first sets its text with the whole string
 2. ``TexLength : TEXPerCharacterBase`` calls ``OnBeforeSubtitution``, which sets count and approx. count to 0 to start counting total visible characters.
 2. Then it takes each character and calls ``Subtitute`` method, which increases counter and calls following method ``resizeTexCell``:-
