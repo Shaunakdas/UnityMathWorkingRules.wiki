@@ -217,48 +217,102 @@
 
 ### Angle
 > Attributes:-
-* 7.1 Point : Common Endpoint(default:'',(0,0))
-* 7.2 float[-180,180] : Left Angle
-* 7.3 Ray : Left Ray (startPoint: commonEndpoint, pointCount: 1, pointList: (1;leftPointAttr) , angle: leftAngle)
-* 7.4 float[-180,180] : Right Angle
-* 7.5 Ray : Right Ray (startPoint: commonEndpoint, pointCount: 1, pointList: (2;leftPointAttr), angle: rightAngle)
+* 7.1 Point : CommonPoint : Common Endpoint(default:'',(0,0))
+* 7.3 Ray : LeftRay : Left Ray (startPoint: commonEndpoint, pointCount: 1, pointList: (1;leftPointAttr) , angle: leftAngle)
+* 7.5 Ray : RightRay : Right Ray (startPoint: commonEndpoint, pointCount: 1, pointList: (2;leftPointAttr), angle: rightAngle)
 
 > HTML Attribute
-* commonPointAttr
-* leftAngle
-* leftPointAttr
-* rightAngle
-* rightPointAttr
-* angleArcDisplay
-* angleDegreeDisplay
-* angleTag
+* commonPoint
+* leftRay
+* rightRay
+
+> Structure
+```
+<angle>
+  <commonPoint></commonPoint>
+  <leftRay></leftRay>
+  <rightRay></rightRay>
+</angle>
+```
 
 > Ref HTML Attribute
 * angleAttr = pointAttr(common);leftAngle;pointAttr(left);rightAngle;pointAttr(right)
 * shortAngleAttr = pointAttr(common);leftAngle;shortPointAttr(left);rightAngle;shortPointAttr(right)
 
-### Angle Marker
+### Arc
 > Attributes:-
-* 8.1 Point : ref point
-* 8.2 int : Order from x-axis
-* 8.3 int : marker_count
+* 8.1 Point : CentrePoint: ref point
+* 8.2 Float[-180,180] : StartAngle : Start Angle
+* 8.2 Float[-180,180] : EndAngle : End Angle
+* 8.3 Float : Radius : radius of arc
 
 > HTML Attributes:-
-* refPointAttr
-* order
+* centrePoint
+* startAngle
+* endAngle
+* radius
+
+> Structure
+```
+<angle>
+  <centrePoint></centrePoint>
+  <startAngle></startAngle>
+  <endAngle></endAngle>
+  <radius></radius>
+</angle>
+```
+
+### Angle Marker : Arc
+> Attributes:-
+* 8.1 int : MarkerCount : Marker Count
+* 8.2 Radius- Default Value: 1.0f
+
+> HTML Attributes:-
+* centrePoint
+* startAngle
+* endAngle
+* radius
 * markerCount
+
+> Structure
+```
+<angleMarker>
+  <arcList>
+    <arc></arc>
+  </arcList>
+</angleMarker>
+```
+```
+<angleMarker>
+  <markerCount></markerCount>
+</angleMarker>
+```
 
 > Ref HTML Attribute
 * shortAngleMarkerAttr = markerCount;order;refPointAttr
 
-### Line Segment Marker
+### Line Segment Marker 
 > Attributes:-
-* 9.1 int : lineSegmentId
-* 9.2 int : markerCount
+* 9.1 int : MarkerCount
+* 9.2 int : LineSegmentList : List of Line Segments
 
 > HTML attribute:-
-* lineSegmentId
-* markerCount 
+* lineSegmentList
+* markerCount
+
+> Structure
+```
+<lineSegmentMarker>
+  <lineSegmentList>
+    <lineSegment></lineSegment>
+  </lineSegmentList>
+</lineSegmentMarker>
+```
+```
+<lineSegmentMarker>
+  <markerCount></markerCount>
+</lineSegmentMarker>
+```
 
 > Ref HTML Attribute:-
 * shortAngleMarkerAttr = lineSegmentId;markerCount
