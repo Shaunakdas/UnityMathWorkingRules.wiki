@@ -15,3 +15,49 @@
   </pointList>
 </polygon>
 ```
+
+### Triangle : Polygon
+
+### Quadrilateral : Polygon
+
+### Sector : Arc
+> Attributes:-
+* 8.1 LineSegment : JoiningLineSegment: 1 Line segment
+
+> Structure:-
+```
+<sector>
+  <centrePoint></centrePoint>
+  <startAngle></startAngle>
+  <endAngle></endAngle>
+  <radius></radius>
+</sector>
+```
+
+### Segment : Arc
+> Attributes:-
+* 8.1 List<LineSegment> : LineSegmentList: 2 Line segments
+
+> Structure:-
+```
+<segment>
+  <centrePoint></centrePoint>
+  <startAngle></startAngle>
+  <endAngle></endAngle>
+  <radius></radius>
+</segment>
+```
+
+### Circle : Arc
+> Attributes:-
+* 8.1 Float[-180,180] : StartAngle : 0f
+* 8.1 Float[-180,180] : EndAngle : -180f
+
+> Structure:-
+```
+<circle>
+  <centrePoint></centrePoint>
+  <radius></radius>
+</circle>
+```
+
