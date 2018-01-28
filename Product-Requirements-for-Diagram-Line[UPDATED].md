@@ -1,0 +1,241 @@
+## List of Elements   
+
+### DiagramElement
+* Attributes:-  
+* 0.1 String : Title
+* 0.2 Vector2 : Size
+* 0.3 Vector2 : StartLocation
+* 0.4 int : id
+
+### Common Child Elements
+* \*List : ChildList
+#### Location
+> Attributes
+* 1 Vector2 : Location (default:(0,0))
+> Structure
+```
+<location>
+  <x></x>
+  <y></y>
+  <z></z>
+</location>
+```
+###  Label
+> Attributes
+* 1.1 String : ~~Label~~ Title (default: '')
+* 1.2 Vector2 : Location (default:(0,0))
+* 1.3a Float[-180,180] : DisplayAngle (default: 0)
+* 1.3b Float : Radius (default: 0)
+
+> Child Elements
+* title
+* location
+* displayAngle
+* radius
+
+> Structure
+```
+<label>
+  <title></title>
+ location></location>
+</label>
+```
+```
+<label>
+  <title></title>
+  <displayAngle></displayAngle>
+  <radius></radius>
+</label>
+```
+> Ref HTML Attribute
+* labelAttr = displayAngle;radius;label
+* labelAttr = labelX;labelY;label
+* shortLabelAttr = label
+
+
+###  Point
+> Attributes
+* 1.1 Label : Title (default: '',(0,-1),-90,1)
+* 1.2 Vector2 : Location (default:(0,0)
+
+> HTML Attribute
+* label
+* location
+
+> Ref HTML Attribute
+* pointAttr = labelAngle;pointX;pointY;pointLabel
+* shortPointAttr = pointLabel
+
+> Structure
+```
+<point>
+  <label></label>
+  <location></location>
+</point>
+```
+
+### Line segment
+> Attributes:-
+* 2.1 Point : StartLocation : (x,y) of start point(default:'',(1,0))
+* 2.2 Point : EndLocation : (x,y) of end point(default:'',(-1,0))
+* 2.3a Float : AngleX : Angle with x-axis(default:0)
+* 2.3b Float : Length : Length of line segment(default:2)
+* 2.4 Label : Title : Display Title
+
+> HTML Attribute
+* startLocation
+* endLocation
+* angleX
+* length
+
+> Structure
+```
+<lineSegment>
+  <startLocation></startLocation>
+  <endLocation></endLocation>
+  <label></label>
+</lineSegment>
+```
+```
+<lineSegment>
+  <startLocation></startLocation>
+  <angleX></angleX>
+  <length></length>
+  <label></label>
+</lineSegment>
+```
+> Ref HTML Attribute
+* lineSegAttr = pointAttr(start);pointAttr(end)
+* shortLineSegAttr = angle;pointAttr(start);shortPointAttr(end)
+
+
+### Line : LineSegment
+> Attributes:-
+* 3.1 int : Point Count(default:0)
+* 3.2 List<Point> : Point List (pointIndex;shortPointAttr)
+* 3.3 float[-180,180] : Angle with x-axis(default:0)
+* 3.4 String : Label(default:'')
+
+> HTML Attribute
+* point_count
+* point_list
+* angle
+* label
+
+> Ref HTML Attribute
+* lineAttr = label;pointCount;pointIndex(i);pointAttr(i)
+* shortLineAttr = angle;label;pointCount;pointIndex(i);shortPointAttr(i)
+
+
+### Intersecting Lines
+> Attributes:-
+* 4.1 common_point
+* 4.2 List<Line> : List of lines with common intersection point
+
+> HTML Attribute
+* common_point
+* line_list
+
+> Ref HTML Attribute
+* intersectLineAttr = pointAttr(commonPoint);lineIndex(i);line_attr(i)
+* shortIntersectLineAttr = pointAttr(commonPoint);lineIndex(i);shortLineAttr(i)
+
+
+
+### Ray
+> Attributes:-
+* 5.1 Point : Start point(default:'',(0,0))
+* 5.2 float[-180,180] : Angle
+* 5.3 int : Point Count
+* 5.4 List<Point> : Point List (pointIndex;shortPointAttr)
+
+> HTML Attribute
+* startPointAttr
+* angle
+* pointCount
+* pointList
+
+> Ref HTML Attribute
+* rayAttr = pointAttr(start);pointCount;pointIndex(i);pointAttr(i)
+* shortRayAttr = angle;pointAttr(start);pointCount;pointIndex(i);shortPointAttr(i)
+
+
+### Opposite Rays 
+> Attributes:-
+* 6.1 Point : Common Endpoint(default:'',(0,0))
+* 6.2 Ray : Left Ray (startPoint: commonEndpoint, pointCount: 1, pointList: (pointIndex;shortPointAttr), angle: 0)
+* 6.3 Ray : Right Ray (startPoint: commonEndpoint, pointCount: 1, pointList: (pointIndex;shortPointAttr), angle: 0)
+* 6.4 float[-180,180] : Angle
+
+> HTML Attribute
+* commonPointAttr
+* leftLabel
+* rightLabel
+* angle
+
+> Ref HTML Attribute
+* oppRayAttr = pointAttr(common);pointAttr(left);pointAttr(right)
+* shortOppRayAttr = angle;pointAttr(common);shortPointAttr(left);shortPointAttr(right)
+
+### Angle
+> Attributes:-
+* 7.1 Point : Common Endpoint(default:'',(0,0))
+* 7.2 float[-180,180] : Left Angle
+* 7.3 Ray : Left Ray (startPoint: commonEndpoint, pointCount: 1, pointList: (1;leftPointAttr) , angle: leftAngle)
+* 7.4 float[-180,180] : Right Angle
+* 7.5 Ray : Right Ray (startPoint: commonEndpoint, pointCount: 1, pointList: (2;leftPointAttr), angle: rightAngle)
+
+> HTML Attribute
+* commonPointAttr
+* leftAngle
+* leftPointAttr
+* rightAngle
+* rightPointAttr
+* angleArcDisplay
+* angleDegreeDisplay
+* angleTag
+
+> Ref HTML Attribute
+* angleAttr = pointAttr(common);leftAngle;pointAttr(left);rightAngle;pointAttr(right)
+* shortAngleAttr = pointAttr(common);leftAngle;shortPointAttr(left);rightAngle;shortPointAttr(right)
+
+### Angle Marker
+> Attributes:-
+* 8.1 Point : ref point
+* 8.2 int : Order from x-axis
+* 8.3 int : marker_count
+
+> HTML Attributes:-
+* refPointAttr
+* order
+* markerCount
+
+> Ref HTML Attribute
+* shortAngleMarkerAttr = markerCount;order;refPointAttr
+
+### Line Segment Marker
+> Attributes:-
+* 9.1 int : lineSegmentId
+* 9.2 int : markerCount
+
+> HTML attribute:-
+* lineSegmentId
+* markerCount 
+
+> Ref HTML Attribute:-
+* shortAngleMarkerAttr = lineSegmentId;markerCount
+
+
+
+
+## Pending
+### DragDrop Attribute
+1. Zoomable
+* Pinch to zoom
+2. Rotatable
+* Two finger touch rotation
+3. Draggable 
+4. Droppable
+* exact match
+
+### Construction Tool
