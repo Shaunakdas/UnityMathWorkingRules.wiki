@@ -15,11 +15,19 @@
 * 1.2 Float[-180,180] : ~~Label~~ DisplayAngle (default: 0)
 * 1.3 Vector2 : Location (default:(0,0)
 
-> HTML Attribute
-* label
-* labelAngle
-* pos
+> Child Elements
+* title
+* displayAngle
+* location
 
+> Structure
+```
+<label>
+  <title></title>
+  <displayAngle></displayAngle>
+  <location></location>
+</label>
+```
 > Ref HTML Attribute
 * labelAttr = labelAngle;labelX;pointY;label
 * shortLabelAttr = label
