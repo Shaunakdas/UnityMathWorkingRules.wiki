@@ -109,18 +109,56 @@
 * shortLineSegAttr = angle;pointAttr(start);shortPointAttr(end)
 
 
-### Line : LineSegment
+### Ray : LineSegment
 > Attributes:-
-* 3.1 int : Point Count(default:0)
-* 3.2 List<Point> : Point List (pointIndex;shortPointAttr)
-* 3.3 float[-180,180] : Angle with x-axis(default:0)
-* 3.4 String : Label(default:'')
+* 5.4 List<Point> : PointList : Point List (pointIndex;shortPointAttr)
 
 > HTML Attribute
-* point_count
-* point_list
-* angle
-* label
+* startLocation
+* endLocation
+* angleX
+* length
+* pointList
+
+> Structure
+```
+<ray>
+  <startLocation></startLocation>
+  <endLocation></endLocation>
+  <label></label>
+  <pointList>
+    <point></point>
+    <point></point>
+  </pointList>
+</ray>
+```
+
+> Ref HTML Attribute
+* rayAttr = pointAttr(start);pointCount;pointIndex(i);pointAttr(i)
+* shortRayAttr = angle;pointAttr(start);pointCount;pointIndex(i);shortPointAttr(i)
+
+### Line : Ray
+> Attributes:-
+
+> HTML Attribute
+* startLocation
+* endLocation
+* angleX
+* length
+* pointList
+
+> Structure
+```
+<line>
+  <startLocation></startLocation>
+  <endLocation></endLocation>
+  <label></label>
+  <pointList>
+    <point></point>
+    <point></point>
+  </pointList>
+</line>
+```
 
 > Ref HTML Attribute
 * lineAttr = label;pointCount;pointIndex(i);pointAttr(i)
@@ -129,49 +167,49 @@
 
 ### Intersecting Lines
 > Attributes:-
-* 4.1 common_point
-* 4.2 List<Line> : List of lines with common intersection point
+* 4.1 Point: CommonPoint
+* 4.2 List<Line> : LineList : List of lines with common intersection point
 
 > HTML Attribute
-* common_point
-* line_list
+* commonPoint
+* lineList
+
+> Structure
+```
+<line>
+  <commonPoint></commonPoint>
+  <lineList>
+    <line></line>
+    <line></line>
+  </lineList>
+</line>
+```
 
 > Ref HTML Attribute
 * intersectLineAttr = pointAttr(commonPoint);lineIndex(i);line_attr(i)
 * shortIntersectLineAttr = pointAttr(commonPoint);lineIndex(i);shortLineAttr(i)
 
 
-
-### Ray
-> Attributes:-
-* 5.1 Point : Start point(default:'',(0,0))
-* 5.2 float[-180,180] : Angle
-* 5.3 int : Point Count
-* 5.4 List<Point> : Point List (pointIndex;shortPointAttr)
-
-> HTML Attribute
-* startPointAttr
-* angle
-* pointCount
-* pointList
-
-> Ref HTML Attribute
-* rayAttr = pointAttr(start);pointCount;pointIndex(i);pointAttr(i)
-* shortRayAttr = angle;pointAttr(start);pointCount;pointIndex(i);shortPointAttr(i)
-
-
 ### Opposite Rays 
 > Attributes:-
-* 6.1 Point : Common Endpoint(default:'',(0,0))
-* 6.2 Ray : Left Ray (startPoint: commonEndpoint, pointCount: 1, pointList: (pointIndex;shortPointAttr), angle: 0)
-* 6.3 Ray : Right Ray (startPoint: commonEndpoint, pointCount: 1, pointList: (pointIndex;shortPointAttr), angle: 0)
-* 6.4 float[-180,180] : Angle
+* 6.1 Point : CommonPoint : Common Endpoint(default:'',(0,0))
+* 6.2 Ray : LeftRay : Left Ray (startPoint: commonEndpoint, pointCount: 1, pointList: (pointIndex;shortPointAttr), angle: 0)
+* 6.3 Ray : RightRay : Right Ray (startPoint: commonEndpoint, pointCount: 1, pointList: (pointIndex;shortPointAttr), angle: 0)
 
 > HTML Attribute
 * commonPointAttr
 * leftLabel
 * rightLabel
 * angle
+
+> Structure
+```
+<opoositeRays>
+  <commonPoint></commonPoint>
+  <leftRay></leftRay>
+  <rightRay></rightRay>
+</opoositeRays>
+```
 
 > Ref HTML Attribute
 * oppRayAttr = pointAttr(common);pointAttr(left);pointAttr(right)
