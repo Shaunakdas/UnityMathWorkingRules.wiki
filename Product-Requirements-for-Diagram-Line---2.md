@@ -54,7 +54,8 @@
 
 ### Segment : Arc
 > Attributes:-
-* 8.1 List<LineSegment> : LineSegmentList: 2 Line segments
+* 8.1 LineSegment : StartLineSegment
+* 8.1 LineSegment : EndLineSegment
 
 > Structure:-
 ```
