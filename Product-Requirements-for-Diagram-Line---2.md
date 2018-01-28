@@ -18,7 +18,25 @@
 
 ### Triangle : Polygon
 
+> Structure
+```
+<triangle>
+  <pointList>
+    <point></point>
+    <point></point>
+  </pointList>
+</triangle>
+```
 ### Quadrilateral : Polygon
+> Structure
+```
+<quadrilateral>
+  <pointList>
+    <point></point>
+    <point></point>
+  </pointList>
+</quadrilateral>
+```
 
 ### Sector : Arc
 > Attributes:-
