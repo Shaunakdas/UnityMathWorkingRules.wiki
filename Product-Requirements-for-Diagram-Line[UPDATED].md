@@ -219,26 +219,6 @@
 * oppRayAttr = pointAttr(common);pointAttr(left);pointAttr(right)
 * shortOppRayAttr = angle;pointAttr(common);shortPointAttr(left);shortPointAttr(right)
 
-### Angle : DiagramElement
-> Attributes:-
-* 7.1 Point : CommonPoint : Common Endpoint(default:'',(0,0))
-* 7.3 Ray : LeftRay : Left Ray (startPoint: commonEndpoint, pointCount: 1, pointList: (1;leftPointAttr) , angle: leftAngle)
-* 7.5 Ray : RightRay : Right Ray (startPoint: commonEndpoint, pointCount: 1, pointList: (2;leftPointAttr), angle: rightAngle)
-
-> HTML Attribute
-* commonPoint
-* leftRay
-* rightRay
-
-> Structure
-```
-<angle>
-  <commonPoint></commonPoint>
-  <leftRay></leftRay>
-  <rightRay></rightRay>
-</angle>
-```
-
 > Ref HTML Attribute
 * angleAttr = pointAttr(common);leftAngle;pointAttr(left);rightAngle;pointAttr(right)
 * shortAngleAttr = pointAttr(common);leftAngle;shortPointAttr(left);rightAngle;shortPointAttr(right)
@@ -294,6 +274,29 @@
 
 > Ref HTML Attribute
 * shortAngleMarkerAttr = markerCount;order;refPointAttr
+
+### Angle : DiagramElement
+> Attributes:-
+* 7.1 Point : CommonPoint : Common Endpoint(default:'',(0,0))
+* 7.2 Ray : LeftRay : Left Ray (startPoint: commonEndpoint, pointCount: 1, pointList: (1;leftPointAttr) , angle: leftAngle)
+* 7.3 Ray : RightRay : Right Ray (startPoint: commonEndpoint, pointCount: 1, pointList: (2;leftPointAttr), angle: rightAngle)
+* 7.4 AngleMarker : Marker
+
+> HTML Attribute
+* commonPoint
+* leftRay
+* rightRay
+* angleMarker
+
+> Structure
+```
+<angle>
+  <commonPoint></commonPoint>
+  <leftRay></leftRay>
+  <rightRay></rightRay>
+  <angleMarker></angleMarker>
+</angle>
+```
 
 ### Line Segment Marker : DiagramElement 
 > Attributes:-
