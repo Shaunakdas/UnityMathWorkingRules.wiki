@@ -1,6 +1,4 @@
 ## List of Elements   
-### Common Child Elements
-* \*List : ChildList
 
 ### DiagramElement
 * Attributes:-  
@@ -9,11 +7,24 @@
 * 0.3 Vector2 : StartLocation
 * 0.4 int : id
 
+### Common Child Elements
+* \*List : ChildList
+#### Location
+> Attributes
+* 1 Vector2 : Location (default:(0,0))
+> Structure
+```
+<location>
+  <x></x>
+  <y></y>
+  <z></z>
+</location>
+```
 ###  Label
 > Attributes
 * 1.1 String : ~~Label~~ Title (default: '')
 * 1.2 Float[-180,180] : ~~Label~~ DisplayAngle (default: 0)
-* 1.3 Vector2 : Location (default:(0,0)
+* 1.3 Vector2 : Location (default:(0,0))
 
 > Child Elements
 * title
@@ -42,7 +53,7 @@
 > HTML Attribute
 * label
 * labelAngle
-* pos
+* location
 
 > Ref HTML Attribute
 * pointAttr = labelAngle;pointX;pointY;pointLabel
