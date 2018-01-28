@@ -78,7 +78,7 @@
 </point>
 ```
 
-### Line segment
+### Line segment : DiagramElement
 > Attributes:-
 * 2.1 Point : StartLocation : (x,y) of start point(default:'',(1,0))
 * 2.2 Point : EndLocation : (x,y) of end point(default:'',(-1,0))
@@ -169,7 +169,7 @@
 * shortLineAttr = angle;label;pointCount;pointIndex(i);shortPointAttr(i)
 
 
-### Intersecting Lines
+### Intersecting Lines : DiagramElement
 > Attributes:-
 * 4.1 Point: CommonPoint
 * 4.2 List<Line> : LineList : List of lines with common intersection point
@@ -219,7 +219,7 @@
 * oppRayAttr = pointAttr(common);pointAttr(left);pointAttr(right)
 * shortOppRayAttr = angle;pointAttr(common);shortPointAttr(left);shortPointAttr(right)
 
-### Angle
+### Angle : DiagramElement
 > Attributes:-
 * 7.1 Point : CommonPoint : Common Endpoint(default:'',(0,0))
 * 7.3 Ray : LeftRay : Left Ray (startPoint: commonEndpoint, pointCount: 1, pointList: (1;leftPointAttr) , angle: leftAngle)
@@ -243,7 +243,7 @@
 * angleAttr = pointAttr(common);leftAngle;pointAttr(left);rightAngle;pointAttr(right)
 * shortAngleAttr = pointAttr(common);leftAngle;shortPointAttr(left);rightAngle;shortPointAttr(right)
 
-### Arc
+### Arc : DiagramElement
 > Attributes:-
 * 8.1 Point : CentrePoint: ref point
 * 8.2 Float[-180,180] : StartAngle : Start Angle
@@ -295,7 +295,7 @@
 > Ref HTML Attribute
 * shortAngleMarkerAttr = markerCount;order;refPointAttr
 
-### Line Segment Marker 
+### Line Segment Marker : DiagramElement 
 > Attributes:-
 * 9.1 int : MarkerCount
 * 9.2 int : LineSegmentList : List of Line Segments
