@@ -1,15 +1,13 @@
-## List of Elements   
-
-### DiagramElement
-* Attributes:-  
-* 0.1 String : Title
-* 0.2 Vector2 : Size
-* 0.3 Vector2 : StartLocation
-* 0.4 int : id
+## List of Elements 
 
 ### Common Child Elements
-* \*List : ChildList
-#### Location
+* \*List : ChildList  
+
+### DiagramAttribute
+* Attributes:-
+* 1 int : id
+
+### Location : DiagramAttribute
 > Attributes
 * 1 Vector2 : Location (default:(0,0))
 > Structure
@@ -20,7 +18,7 @@
   <z></z>
 </location>
 ```
-###  Label
+###  Label : DiagramAttribute
 > Attributes
 * 1.1 String : ~~Label~~ Title (default: '')
 * 1.2 Vector2 : Location (default:(0,0))
@@ -53,14 +51,20 @@
 * shortLabelAttr = label
 
 
-###  Point
+### DiagramElement
+* Attributes:-  
+* 0.1 Label : Title(default:'',(0,0))
+* 0.2 Vector2 : Scale(default:(1,1,1))
+* 0.3 Location : CentreLocation(default:(0,0,0))
+
+###  Point : DiagramElement
 > Attributes
 * 1.1 Label : Title (default: '',(0,-1),-90,1)
-* 1.2 Vector2 : Location (default:(0,0)
+* 1.2 Location : CentreLocation (default:(0,0)
 
 > HTML Attribute
 * label
-* location
+* centreLocation
 
 > Ref HTML Attribute
 * pointAttr = labelAngle;pointX;pointY;pointLabel
