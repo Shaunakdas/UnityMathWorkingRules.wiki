@@ -1,5 +1,6 @@
 ## List of Elements   
-
+### Common Child Elements
+* \*List : ChildList
 ### DiagramElement
 * Attributes:-  
 * 0.1 String : Title
@@ -9,8 +10,8 @@
 
 ###  Label
 > Attributes
-* 1.1 String : Label title (default: '')
-* 1.2 Float[-180,180] : Label display angle (default: 0)
+* 1.1 String : ~~Label~~ Title (default: '')
+* 1.2 Float[-180,180] : ~~Label~~ DisplayAngle (default: 0)
 * 1.3 Vector2 : Location (default:(0,0)
 
 > HTML Attribute
