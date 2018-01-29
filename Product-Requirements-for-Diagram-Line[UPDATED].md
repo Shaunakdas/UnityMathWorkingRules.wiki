@@ -6,6 +6,7 @@
 ### DiagramAttribute
 * Attributes:-
 * 1 int : id
+* 2 bool : display
 
 ### Location : DiagramAttribute
 > Attributes
