@@ -8,6 +8,9 @@
 * 1 int : id
 * 2 bool : display
 
+> Methods:
+* calcFields() : To calculate values of unknown fields using values of known fields 
+
 ### Location : DiagramAttribute
 > Attributes
 * 1 Vector2 : Location (default:(0,0))
@@ -82,11 +85,10 @@
 
 ### Line segment : DiagramElement
 > Attributes:-
-* 2.1 Point : StartLocation : (x,y) of start point(default:'',(1,0))
+* 2.1 Point : **StartLocation** : (x,y) of start point(default:'',(1,0))
 * 2.2 Point : EndLocation : (x,y) of end point(default:'',(-1,0))
 * 2.3a Float : AngleX : Angle with x-axis(default:0)
 * 2.3b Float : Length : Length of line segment(default:2)
-* 2.4 Label : Title : Display Title
 
 > HTML Attribute
 * startLocation
@@ -109,6 +111,11 @@
   <length></length>
   <label></label>
 </lineSegment>
+```
+> Methods:
+* calcFields()
+```
+
 ```
 > Ref HTML Attribute
 * lineSegAttr = pointAttr(start);pointAttr(end)
