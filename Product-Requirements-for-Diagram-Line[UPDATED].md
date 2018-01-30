@@ -122,6 +122,10 @@ calcEndLocation()
 \\if Slope is null
 calcDistance()
 calcSlope()
+\\Calculating DisplayAngles of Point Labels
+calcEndPointLabelAngles()
+\\Calculating Location of Title
+calcLineLabelLocation()
 ```
 * calcEndLocation()
 ```
@@ -135,6 +139,15 @@ Distance = DiagramMethods.calcDistanceBetweenTwoPoints(StartPoint.Location,EndPo
 * calcSlope()
 ```
 AngleX = DiagramMethods.calcLineSlopeWithTwoPoints(StartPoint.Location,EndPoint.Location)
+```
+* calcEndPointLabelAngles()
+```
+StartPoint.Label.DisplayAngle = - AngleX
+EndPoint.Label.DisplayAngle = AngleX
+```
+* calcLineTitleLocation()
+```
+Title.Location = DiagramMethods.calcLineTitleLocation(StartPoint.Location,EndPoint.Location)
 ```
 > Ref HTML Attribute
 * lineSegAttr = pointAttr(start);pointAttr(end)
