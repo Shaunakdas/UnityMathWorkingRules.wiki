@@ -115,7 +115,23 @@
 > Methods:
 * calcFields()
 ```
-
+\\if EndLocation is null
+calcEndLocation();
+\\if Slope is null
+calcDistance()
+calcSlope()
+```
+* calcEndLocation()
+```
+EndLocation = DiagramMethods.calcLinePointWithSlopeDistance(StartLocation,Angle,Distance)
+```
+* calcDistance()
+```
+Distance = DiagramMethods.calcDistanceBetweenTwoPoints(StartLocation,EndLocation)
+```
+* calcSlope()
+```
+AngleX = DiagramMethods.calcLineSlopeWithTwoPoints(StartLocation,EndLocation)
 ```
 > Ref HTML Attribute
 * lineSegAttr = pointAttr(start);pointAttr(end)
@@ -144,6 +160,14 @@
     <point></point>
   </pointList>
 </ray>
+```
+> Methods:
+* calcFields()
+```
+StartLocation = PointList[0].Location
+EndLocation = PointList[-1].Location
+calcDistance()
+calcSlope()
 ```
 
 > Ref HTML Attribute
