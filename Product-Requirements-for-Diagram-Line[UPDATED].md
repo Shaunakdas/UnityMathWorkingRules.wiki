@@ -85,30 +85,32 @@
 
 ### Line segment : DiagramElement
 > Attributes:-
-* 2.1 Point : **StartLocation** : (x,y) of start point(default:'',(1,0))
-* 2.2 Point : EndLocation : (x,y) of end point(default:'',(-1,0))
+* 2.1 Point : **StartPoint** : (x,y) of start point(default:'',(1,0))
+* 2.2 Point : EndPoint : (x,y) of end point(default:'',(-1,0))
 * 2.3a Float : AngleX : Angle with x-axis(default:0)
 * 2.3b Float : Length : Length of line segment(default:2)
 
 > HTML Attribute
-* startLocation
-* endLocation
+* startPoint
+* endPoint
 * angleX
 * length
 
 > Structure
 ```
 <lineSegment>
-  <startLocation></startLocation>
-  <endLocation></endLocation>
+  <startPoint></startPoint>
+  <endPoint></endPoint>
+  <location></location>
   <label></label>
 </lineSegment>
 ```
 ```
 <lineSegment>
-  <startLocation></startLocation>
+  <startPoint></startPoint>
   <angleX></angleX>
   <length></length>
+  <location></location>
   <label></label>
 </lineSegment>
 ```
@@ -116,31 +118,38 @@
 * calcFields()
 ```
 \\if EndLocation is null
-calcEndLocation();
+calcEndLocation()
 \\if Slope is null
 calcDistance()
 calcSlope()
 ```
 * calcEndLocation()
 ```
-EndLocation = DiagramMethods.calcLinePointWithSlopeDistance(StartLocation,Angle,Distance)
+Vector2 EndLocation = DiagramMethods.calcLinePointWithSlopeDistance(StartPoint.Location,Angle,Distance)
+EndPoint = new Point(EndLocation)
 ```
 * calcDistance()
 ```
-Distance = DiagramMethods.calcDistanceBetweenTwoPoints(StartLocation,EndLocation)
+Distance = DiagramMethods.calcDistanceBetweenTwoPoints(StartPoint.Location,EndPoint.Location)
 ```
 * calcSlope()
 ```
-AngleX = DiagramMethods.calcLineSlopeWithTwoPoints(StartLocation,EndLocation)
+AngleX = DiagramMethods.calcLineSlopeWithTwoPoints(StartPoint.Location,EndPoint.Location)
 ```
 > Ref HTML Attribute
 * lineSegAttr = pointAttr(start);pointAttr(end)
 * shortLineSegAttr = angle;pointAttr(start);shortPointAttr(end)
 
 
+### ArrowHead : DiagramElement
+* Attributes:-  
+* 0.1 float : AngleX(default:'',(0,0))
+* 0.2 Point : StartPoint
+
 ### Ray : LineSegment
 > Attributes:-
-* 5.4 List<Point> : PointList : Point List (pointIndex;shortPointAttr)
+* 1.0 List<Point> : PointList : Point List (pointIndex;shortPointAttr)
+* 1.1 ArrowHead : EndArrowHead : Ending Arrow
 
 > HTML Attribute
 * startLocation
@@ -152,8 +161,6 @@ AngleX = DiagramMethods.calcLineSlopeWithTwoPoints(StartLocation,EndLocation)
 > Structure
 ```
 <ray>
-  <startLocation></startLocation>
-  <endLocation></endLocation>
   <label></label>
   <pointList>
     <point></point>
@@ -168,7 +175,13 @@ StartLocation = PointList[0].Location
 EndLocation = PointList[-1].Location
 calcDistance()
 calcSlope()
+calcEndArrowLocation()
 ```
+* calcEndArrowLocation()
+```
+EndArrowHead = DiagramMethods.calcEndArrowLocation(PointList[-1].Location,AngleX)
+```
+
 
 > Ref HTML Attribute
 * rayAttr = pointAttr(start);pointCount;pointIndex(i);pointAttr(i)
@@ -176,6 +189,7 @@ calcSlope()
 
 ### Line : Ray
 > Attributes:-
+* 1.1 ArrowHead : StartArrowHead : Starting Arrow
 
 > HTML Attribute
 * startLocation
@@ -197,6 +211,20 @@ calcSlope()
 </line>
 ```
 
+> Methods:
+* calcFields()
+```
+StartLocation = PointList[0].Location
+EndLocation = PointList[-1].Location
+calcDistance()
+calcSlope()
+calcEndArrowLocation()
+calcStartArrowLocation()
+```
+* calcStartArrowLocation()
+```
+StartArrowHead = DiagramMethods.calcStartArrowLocation(PointList[0].Location,AngleX)
+```
 > Ref HTML Attribute
 * lineAttr = label;pointCount;pointIndex(i);pointAttr(i)
 * shortLineAttr = angle;label;pointCount;pointIndex(i);shortPointAttr(i)
