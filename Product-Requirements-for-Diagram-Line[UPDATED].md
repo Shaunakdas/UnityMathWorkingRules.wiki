@@ -24,13 +24,13 @@
 ```
 ###  Label : DiagramAttribute
 > Attributes
-* 1.1 String : ~~Label~~ Title (default: '')
+* 1.1 String : ~~Label~~ Text (default: '')
 * 1.2 Vector2 : Location (default:(0,0))
 * 1.3a Float[-180,180] : DisplayAngle (default: 0)
 * 1.3b Float : Radius (default: 0)
 
 > Child Elements
-* title
+* text
 * location
 * displayAngle
 * radius
@@ -38,13 +38,13 @@
 > Structure
 ```
 <label>
-  <title></title>
+  <text></text>
  location></location>
 </label>
 ```
 ```
 <label>
-  <title></title>
+  <text></text>
   <displayAngle></displayAngle>
   <radius></radius>
 </label>
@@ -125,7 +125,7 @@ calcSlope()
 \\Calculating DisplayAngles of Point Labels
 calcEndPointLabelAngles()
 \\Calculating Location of Title
-calcLineLabelLocation()
+calcTitleLocation()
 ```
 * calcEndLocation()
 ```
@@ -145,9 +145,9 @@ AngleX = DiagramMethods.calcLineSlopeWithTwoPoints(StartPoint.Location,EndPoint.
 StartPoint.Label.DisplayAngle = - AngleX
 EndPoint.Label.DisplayAngle = AngleX
 ```
-* calcLineTitleLocation()
+* calcTitleLocation()
 ```
-Title.Location = DiagramMethods.calcLineTitleLocation(StartPoint.Location,EndPoint.Location)
+Title.Location = DiagramMethods.calcLineSegmentTitleLocation(StartPoint.Location,EndPoint.Location)
 ```
 > Ref HTML Attribute
 * lineSegAttr = pointAttr(start);pointAttr(end)
@@ -188,10 +188,12 @@ StartLocation = PointList[0].Location
 EndLocation = PointList[-1].Location
 calcDistance()
 calcSlope()
+//Calculating EndArrow Location and AngleX
 calcEndArrowLocation()
 ```
 * calcEndArrowLocation()
 ```
+EndArrowHead.AngleX = AngleX
 EndArrowHead = DiagramMethods.calcEndArrowLocation(PointList[-1].Location,AngleX)
 ```
 
@@ -233,10 +235,17 @@ calcDistance()
 calcSlope()
 calcEndArrowLocation()
 calcStartArrowLocation()
+calcTitleLocation()
 ```
 * calcStartArrowLocation()
 ```
+StartArrowHead.AngleX = AngleX
 StartArrowHead = DiagramMethods.calcStartArrowLocation(PointList[0].Location,AngleX)
+```
+* calcTitleLocation()
+```
+Title.AngleX = AngleX
+Title.Location = DiagramMethods.calcLineTitleLocation(StartPoint.Location,EndPoint.Location,Title.Text)
 ```
 > Ref HTML Attribute
 * lineAttr = label;pointCount;pointIndex(i);pointAttr(i)
