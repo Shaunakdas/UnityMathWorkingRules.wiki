@@ -95,3 +95,6 @@
   <centerPoint></centerPoint>
 </radius>
 ```
+
+
+### Diameter : Radius
