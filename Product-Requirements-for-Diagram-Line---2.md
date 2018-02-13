@@ -80,3 +80,18 @@
 </circle>
 ```
 
+
+### Radius : LineSegment
+> Attributes:-
+* 8.1 float : Radius
+* 8.1 Float[-180,180] : AngleX : 0f
+* 8.3 Point : CentrePoint
+
+> Structure:-
+```
+<radius>
+  <radius></radius>
+  <angleX></angleX>
+  <centerPoint></centerPoint>
+</radius>
+```
