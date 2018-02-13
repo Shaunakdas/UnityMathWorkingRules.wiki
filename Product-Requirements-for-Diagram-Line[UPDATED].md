@@ -39,7 +39,7 @@
 ```
 <label>
   <text></text>
- location></location>
+  <location></location>
 </label>
 ```
 ```
@@ -358,7 +358,7 @@ Title.Location = DiagramMethods.calcLineTitleLocation(StartPoint.Location,EndPoi
 > Ref HTML Attribute
 * shortAngleMarkerAttr = markerCount;order;refPointAttr
 
-### Angle : DiagramElement
+### AngleElement : DiagramElement
 > Attributes:-
 * 7.1 Point : CommonPoint : Common Endpoint(default:'',(0,0))
 * 7.2 Ray : LeftRay : Left Ray (startPoint: commonEndpoint, pointCount: 1, pointList: (1;leftPointAttr) , angle: leftAngle)
@@ -373,14 +373,20 @@ Title.Location = DiagramMethods.calcLineTitleLocation(StartPoint.Location,EndPoi
 
 > Structure
 ```
-<angle>
+<angleElement>
   <commonPoint></commonPoint>
   <leftRay></leftRay>
   <rightRay></rightRay>
   <angleMarker></angleMarker>
-</angle>
+</angleElement>
 ```
 
+> Methods:
+* calcFields()
+```
+leftRay.startLocation = commonEndPoint
+rightRay.startLocation = commonEndPoint
+```
 ### Line Segment Marker : DiagramElement 
 > Attributes:-
 * 9.1 int : MarkerCount
