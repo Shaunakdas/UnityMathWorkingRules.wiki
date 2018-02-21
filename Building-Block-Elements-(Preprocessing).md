@@ -1,3 +1,39 @@
+## Building Blocks
+### PointList : DiagramElement
+> Attributes:-
+* 4.2 List<Point> : PointList : List of Points (Order of Points follow Left-Right,Top-Bottom)
+
+> HTML Attribute
+* PointList
+
+> Input Structure
+```
+<pointList>
+  <point title="A" centerLocation="1,2,3" />
+  <point title="B" centerLocation="2,3" />
+  <point centerLocation="0,1" />
+</pointList>
+```
+
+> Output Structure
+```
+<pointList>
+  <point>
+    <id>1</id>
+    <title>A</title>
+    <centerLocation>1,2,3</centerLocation>
+  </point>
+  <point>
+    <id>2</id>
+    <title>B</title>
+    <centerLocation>2,3</centerLocation>
+  </point>
+  <point>
+    <id>3</id>
+    <centerLocation>0,1</centerLocation>
+  </point>
+</pointList>
+```
 
 ### AngleMarkerList : DiagramElement
 > Attributes:-
@@ -7,6 +43,13 @@
 * AngleMarkerList
 
 > Input Structure
+```
+<angleMarkerList>
+  <angleMarker id="2" title="x" />
+  <angleMarker id="3" title="y" />
+</angleMarkerList>
+```
+> Output Structure
 ```
 <angleMarkerList>
   <angleMarker>
