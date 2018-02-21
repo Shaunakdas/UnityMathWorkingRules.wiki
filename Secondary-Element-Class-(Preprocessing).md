@@ -1,4 +1,15 @@
 ## List of Elements
+## Primary Elements
+* [Point](https://github.com/Shaunakdas/UnityMathWorkingRules/wiki/Primary-Element-Classes-(Preprocessing)#point--diagramelement)
+* [Line Segment](https://github.com/Shaunakdas/UnityMathWorkingRules/wiki/Primary-Element-Classes-(Preprocessing)#line-segment--diagramelement)
+* [ArrowHead](https://github.com/Shaunakdas/UnityMathWorkingRules/wiki/Primary-Element-Classes-(Preprocessing)#arrowhead--diagramelement)
+* [Ray](https://github.com/Shaunakdas/UnityMathWorkingRules/wiki/Primary-Element-Classes-(Preprocessing)#ray--linesegment) ?
+* [Line](https://github.com/Shaunakdas/UnityMathWorkingRules/wiki/Primary-Element-Classes-(Preprocessing)#line--ray) ?
+* [Intersecting Lines](https://github.com/Shaunakdas/UnityMathWorkingRules/wiki/Primary-Element-Classes-(Preprocessing)#intersecting-lines--diagramelement) Secondary
+* [Arc](https://github.com/Shaunakdas/UnityMathWorkingRules/wiki/Primary-Element-Classes-(Preprocessing)#arc--diagramelement)
+* [AngleMarker](https://github.com/Shaunakdas/UnityMathWorkingRules/wiki/Primary-Element-Classes-(Preprocessing)#angle-marker--arc)
+* [AngleElement](https://github.com/Shaunakdas/UnityMathWorkingRules/wiki/Primary-Element-Classes-(Preprocessing)#angleelement--diagramelement)
+* [LineSegment Marker](https://github.com/Shaunakdas/UnityMathWorkingRules/wiki/Primary-Element-Classes-(Preprocessing)#line-segment-marker
 ### Polygon : DiagramElement
 > Attributes:-
 * 8.1 List<Point> : PointList: point list in the correct order
