@@ -4,9 +4,10 @@
 ### Primary Element Classes
 * Examples: ``LineSegment``, ``Arc``, ``AngleMarker``
 * will compose the output elements of user-friendly tags
-* [Documentation]()
+* [Documentation](https://github.com/Shaunakdas/UnityMathWorkingRules/wiki/Primary-Element-Classes-(Preprocessing))
 
 ### Secondary Element Classes
 * Examples: ``Clock``, ``Transversal Lines``
 * will be used by users directly to write questions
-* [Documentation]()
+* Will calculate attributes of primary elements in the output element
+* [Documentation](https://github.com/Shaunakdas/UnityMathWorkingRules/wiki/Secondary-Element-Class-(Preprocessing))
