@@ -10,6 +10,41 @@
 * [AngleMarker](https://github.com/Shaunakdas/UnityMathWorkingRules/wiki/Primary-Element-Classes-(Preprocessing)#angle-marker--arc)
 * [AngleElement](https://github.com/Shaunakdas/UnityMathWorkingRules/wiki/Primary-Element-Classes-(Preprocessing)#angleelement--diagramelement)
 * [LineSegment Marker](https://github.com/Shaunakdas/UnityMathWorkingRules/wiki/Primary-Element-Classes-(Preprocessing)#line-segment-marker)
+
+### Intersecting Lines : DiagramElement
+> Attributes:-
+* 4.1 Point: CommonPoint
+* 4.2 List<Line> : LineList : List of lines with common intersection point
+
+> HTML Attribute
+* commonPoint
+* lineList
+
+> Input Structure
+```
+<intersectingLines>
+  <commonPoint></commonPoint>
+  <lineList>
+    <line></line>
+    <line></line>
+  </lineList>
+</intersectingLines>
+```
+> Output Structure
+```
+<intersectingLines>
+  <commonPoint></commonPoint>
+  <lineList>
+    <line></line>
+    <line></line>
+  </lineList>
+</intersectingLines>
+```
+
+> Ref HTML Attribute
+* intersectLineAttr = pointAttr(commonPoint);lineIndex(i);line_attr(i)
+* shortIntersectLineAttr = pointAttr(commonPoint);lineIndex(i);shortLineAttr(i)
+
 ### Polygon : DiagramElement
 > Attributes:-
 * 8.1 List<Point> : PointList: point list in the correct order
@@ -109,3 +144,9 @@
 
 
 ### Diameter : Radius
+
+
+### Graph : DiagramElement
+### Clock : DiagramElement
+### Direction : DiagramElement
+### Transversal : DiagramElement
