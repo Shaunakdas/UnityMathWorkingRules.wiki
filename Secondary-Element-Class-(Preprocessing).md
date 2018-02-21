@@ -45,6 +45,24 @@
 * intersectLineAttr = pointAttr(commonPoint);lineIndex(i);line_attr(i)
 * shortIntersectLineAttr = pointAttr(commonPoint);lineIndex(i);shortLineAttr(i)
 
+### AngleMarkerList : DiagramElement
+> Attributes:-
+* 4.2 List<AngleMarker> : AngleMarkerList : List of AngleMarkers (Order of markers follow Left-Right,Top-Bottom)
+
+> HTML Attribute
+* AngleMarkerList
+
+> Input Structure
+```
+<angleMarkerList>
+  <angleMarker>
+    <title>x</title>
+  </angleMarker>
+  <angleMarker>
+    <title>y</title>
+  </angleMarker>
+</angleMarkerList>
+```
 ### AngleElement : DiagramElement
 > Attributes:-
 * 7.1 Point : CommonPoint : Common Endpoint(default:'',(0,0))
@@ -186,10 +204,20 @@ rightRay.startLocation = commonEndPoint
 ### Clock : DiagramElement
 ### Direction : DiagramElement
 ### TransversalSet : DiagramElement
+> Attributes:-
+* 8.1 Line : transversalLine
+* 8.1 List<Line> : LineList
+* 8.1 List<AngleMarker> : AngleMarkerList : Id of Angles to be shown with their values
+
+
+> Properties:-
+* lineSetType {parallel, nonParallel, intersecting}
+
 > Structure:-
 ```
 <transversalSet>
   <transversalLine></transversalLine>
-  <lineSet></lineSet>
+  <lineList></lineList>
+  <angleMarkerList></angleMarkerList>
 </transversalSet>
 ```
