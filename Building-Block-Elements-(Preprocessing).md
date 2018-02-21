@@ -1,5 +1,7 @@
 ## Building Blocks
 * Order of Building block PointList -> LineSegmentList -> RayList -> LineList -> ArcList -> AngleMarkerList
+* Every Building block will refer to all the building blocks built before it by id. ``eg. LineList will refer to Points in PointList``
+
 ### PointList : DiagramElement
 > Attributes:-
 * 4.2 List<Point> : PointList : List of Points (Order of Points follow Left-Right,Top-Bottom)
