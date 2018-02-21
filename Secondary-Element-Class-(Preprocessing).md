@@ -45,26 +45,6 @@
 * intersectLineAttr = pointAttr(commonPoint);lineIndex(i);line_attr(i)
 * shortIntersectLineAttr = pointAttr(commonPoint);lineIndex(i);shortLineAttr(i)
 
-### AngleMarkerList : DiagramElement
-> Attributes:-
-* 4.2 List<AngleMarker> : AngleMarkerList : List of AngleMarkers (Order of markers follow Left-Right,Top-Bottom)
-
-> HTML Attribute
-* AngleMarkerList
-
-> Input Structure
-```
-<angleMarkerList>
-  <angleMarker>
-    <id>2</id>
-    <title>x</title>
-  </angleMarker>
-  <angleMarker>
-    <id>3</id>
-    <title>y</title>
-  </angleMarker>
-</angleMarkerList>
-```
 ### AngleElement : DiagramElement
 > Attributes:-
 * 7.1 Point : CommonPoint : Common Endpoint(default:'',(0,0))
