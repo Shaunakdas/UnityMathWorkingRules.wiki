@@ -55,10 +55,12 @@
 > Input Structure
 ```
 <angleMarkerList>
-  <angleMarker id=2>
+  <angleMarker>
+    <id>2</id>
     <title>x</title>
   </angleMarker>
-  <angleMarker id=3>
+  <angleMarker>
+    <id>3</id>
     <title>y</title>
   </angleMarker>
 </angleMarkerList>
