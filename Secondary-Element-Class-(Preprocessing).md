@@ -45,6 +45,39 @@
 * intersectLineAttr = pointAttr(commonPoint);lineIndex(i);line_attr(i)
 * shortIntersectLineAttr = pointAttr(commonPoint);lineIndex(i);shortLineAttr(i)
 
+### AngleElement : DiagramElement
+> Attributes:-
+* 7.1 Point : CommonPoint : Common Endpoint(default:'',(0,0))
+* 7.2 Ray : LeftRay : Left Ray (startPoint: commonEndpoint, pointCount: 1, pointList: (1;leftPointAttr) , angle: leftAngle)
+* 7.3 Ray : RightRay : Right Ray (startPoint: commonEndpoint, pointCount: 1, pointList: (2;leftPointAttr), angle: rightAngle)
+* 7.4 AngleMarker : Marker
+
+> Properties:-
+* measureType {acute, right, obtuse, straight, reflex, complete}
+
+> HTML Attribute
+* commonPoint
+* leftRay
+* rightRay
+* angleMarker
+
+> Structure
+```
+<angleElement>
+  <commonPoint></commonPoint>
+  <leftRay></leftRay>
+  <rightRay></rightRay>
+  <angleMarker></angleMarker>
+</angleElement>
+```
+
+> Methods:
+* calcFields()
+```
+leftRay.startLocation = commonEndPoint
+rightRay.startLocation = commonEndPoint
+```
+
 ### Polygon : DiagramElement
 > Attributes:-
 * 8.1 List<Point> : PointList: point list in the correct order
@@ -152,4 +185,11 @@
 ### Graph : DiagramElement
 ### Clock : DiagramElement
 ### Direction : DiagramElement
-### Transversal : DiagramElement
+### TransversalSet : DiagramElement
+> Structure:-
+```
+<transversalSet>
+  <transversalLine></transversalLine>
+  <lineSet></lineSet>
+</transversalSet>
+```
