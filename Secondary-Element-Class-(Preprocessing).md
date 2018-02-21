@@ -63,6 +63,9 @@
 ```
 
 ### Triangle : Polygon
+> Attributes:-
+* angleType : {acute,right,obtuse}
+* sideType : {scalene,isosceles,equilateral}
 
 > Structure
 ```
