@@ -161,12 +161,11 @@ Title.Location = DiagramMethods.calcLineSegmentTitleLocation(StartPoint.Location
 
 ### Ray : LineSegment
 > Attributes:-
-* 1.0 List<Point> : PointList : Point List (pointIndex;shortPointAttr)
 * 1.1 ArrowHead : EndArrowHead : Ending Arrow
 
 > HTML Attribute
-* startLocation
-* endLocation
+* startPoint
+* endPoint
 * angleX
 * length
 * pointList
@@ -175,17 +174,13 @@ Title.Location = DiagramMethods.calcLineSegmentTitleLocation(StartPoint.Location
 ```
 <ray>
   <title></title>
-  <pointList>
-    <point></point>
-    <point></point>
-  </pointList>
+  <startPoint></startPoint>
+  <endPoint></endPoint>
 </ray>
 ```
 > Methods:
 * calcFields()
 ```
-StartLocation = PointList[0].Location
-EndLocation = PointList[-1].Location
 calcDistance()
 calcSlope()
 //Calculating EndArrow Location and AngleX
@@ -216,21 +211,15 @@ EndArrowHead = DiagramMethods.calcEndArrowLocation(PointList[-1].Location,AngleX
 > Structure
 ```
 <line>
-  <startLocation></startLocation>
-  <endLocation></endLocation>
+  <startPoint></startPoint>
+  <endPoint></endPoint>
   <title></title>
-  <pointList>
-    <point></point>
-    <point></point>
-  </pointList>
 </line>
 ```
 
 > Methods:
 * calcFields()
 ```
-StartLocation = PointList[0].Location
-EndLocation = PointList[-1].Location
 calcDistance()
 calcSlope()
 calcEndArrowLocation()
@@ -240,7 +229,7 @@ calcTitleLocation()
 * calcStartArrowLocation()
 ```
 StartArrowHead.AngleX = AngleX
-StartArrowHead = DiagramMethods.calcStartArrowLocation(PointList[0].Location,AngleX)
+StartArrowHead = DiagramMethods.calcStartArrowLocation(StartPoint.Location,AngleX)
 ```
 * calcTitleLocation()
 ```
@@ -250,32 +239,6 @@ Title.Location = DiagramMethods.calcLineTitleLocation(StartPoint.Location,EndPoi
 > Ref HTML Attribute
 * lineAttr = label;pointCount;pointIndex(i);pointAttr(i)
 * shortLineAttr = angle;label;pointCount;pointIndex(i);shortPointAttr(i)
-
-
-### Intersecting Lines : DiagramElement
-> Attributes:-
-* 4.1 Point: CommonPoint
-* 4.2 List<Line> : LineList : List of lines with common intersection point
-
-> HTML Attribute
-* commonPoint
-* lineList
-
-> Structure
-```
-<line>
-  <commonPoint></commonPoint>
-  <lineList>
-    <line></line>
-    <line></line>
-  </lineList>
-</line>
-```
-
-> Ref HTML Attribute
-* intersectLineAttr = pointAttr(commonPoint);lineIndex(i);line_attr(i)
-* shortIntersectLineAttr = pointAttr(commonPoint);lineIndex(i);shortLineAttr(i)
-
 
 ### Opposite Rays 
 > Attributes:-
