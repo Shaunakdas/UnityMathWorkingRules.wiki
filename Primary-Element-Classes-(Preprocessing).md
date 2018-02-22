@@ -78,7 +78,7 @@
 > Structure
 ```
 <point>
-  <label></label>
+  <title></title>
   <location></location>
 </point>
 ```
@@ -102,7 +102,7 @@
   <startPoint></startPoint>
   <endPoint></endPoint>
   <location></location>
-  <label></label>
+  <title></title>
 </lineSegment>
 ```
 ```
@@ -111,7 +111,7 @@
   <angleX></angleX>
   <length></length>
   <location></location>
-  <label></label>
+  <title></title>
 </lineSegment>
 ```
 > Methods:
@@ -174,7 +174,7 @@ Title.Location = DiagramMethods.calcLineSegmentTitleLocation(StartPoint.Location
 > Structure
 ```
 <ray>
-  <label></label>
+  <title></title>
   <pointList>
     <point></point>
     <point></point>
@@ -218,7 +218,7 @@ EndArrowHead = DiagramMethods.calcEndArrowLocation(PointList[-1].Location,AngleX
 <line>
   <startLocation></startLocation>
   <endLocation></endLocation>
-  <label></label>
+  <title></title>
   <pointList>
     <point></point>
     <point></point>
