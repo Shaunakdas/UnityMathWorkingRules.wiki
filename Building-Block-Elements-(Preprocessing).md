@@ -84,9 +84,9 @@
 > Input Structure
 ```
 <arcList>
-  <arc startAngle="0" endAngle="360" centerLocation="0.5,1.3,5.6" title="l" type="fullCircle|halfCircle|quarterCircle"/>
-  <arc startAngle="0" title="m" type="fullCircle"/>
-  <arc startAngle="0" endAngle="180" location="0,1,5.6"/>
+  <arc startAngle="0" endAngle="360" centerLocation="0.5,1.3,5.6" title="l" centerPointId="2" type="fullCircle|halfCircle|quarterCircle"/>
+  <arc startAngle="0" title="m" type="fullCircle" centerPointId="3"/>
+  <arc startAngle="0" endAngle="180" location="0,1,5.6"  centerPointId="1"/>
 </arcList>
 ```
 
@@ -95,6 +95,9 @@
 <arcList>
   <arc>
     <title>l</title>
+    <centerPoint>
+      <id>2</id>
+    </centerPoint>
     <centerLocation>0.5,1.3,5.6</centerLocation>
     <startAngle>
       <id>0</id>
