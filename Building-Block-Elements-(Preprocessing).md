@@ -74,6 +74,79 @@
 </lineSegmentList>
 ```
 
+
+### RayList : DiagramElement
+> Attributes:-
+* 4.2 List<Point> : RayList : List of Rays (Order of Lines follow is based on Points)
+
+> HTML Attribute
+* PointList
+
+> Input Structure
+```
+<RayList>
+  <Ray startPointId="1" endPointId="3" centerLocation="0.5,1.3,5.6" title="l" />
+  <Ray startPointId="2" endPointId="3" title="m" />
+  <Ray startPointId="1" endPointId="3" location="0,1,5.6"/>
+</RayList>
+```
+
+> Output Structure
+```
+<RayList>
+  <Ray>
+    <title>l</title>
+    <centerLocation>0.5,1.3,5.6</centerLocation>
+    <startPoint>
+      <id>1</id>
+    </startPoint>
+    <endPoint>
+      <id>3</id>
+    </endPoint>
+  </Ray>
+  <Ray>
+    ..
+  </Ray>
+  ..
+</RayList>
+```
+
+### LineList : DiagramElement
+> Attributes:-
+* 4.2 List<Point> : LineList : List of Lines (Order of Lines follow is based on Points)
+
+> HTML Attribute
+* PointList
+
+> Input Structure
+```
+<lineList>
+  <line startPointId="1" endPointId="3" centerLocation="0.5,1.3,5.6" title="l" />
+  <line startPointId="2" endPointId="3" title="m" />
+  <line startPointId="1" endPointId="3" location="0,1,5.6"/>
+</lineList>
+```
+
+> Output Structure
+```
+<lineList>
+  <line>
+    <title>l</title>
+    <centerLocation>0.5,1.3,5.6</centerLocation>
+    <startPoint>
+      <id>1</id>
+    </startPoint>
+    <endPoint>
+      <id>3</id>
+    </endPoint>
+  </line>
+  <line>
+    ..
+  </line>
+  ..
+</lineList>
+```
+
 ### AngleMarkerList : DiagramElement
 > Attributes:-
 * 4.2 List<AngleMarker> : AngleMarkerList : List of AngleMarkers (Order of markers follow Left-Right,Top-Bottom)
