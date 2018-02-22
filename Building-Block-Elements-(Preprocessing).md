@@ -77,7 +77,7 @@
 
 ### RayList : DiagramElement
 > Attributes:-
-* 4.2 List<Point> : RayList : List of Rays (Order of Lines follow is based on Points)
+* 4.2 List<Point> : RayList : List of Rays (ids of Rays is based on order in this list)
 
 > HTML Attribute
 * PointList
@@ -113,7 +113,7 @@
 
 ### LineList : DiagramElement
 > Attributes:-
-* 4.2 List<Point> : LineList : List of Lines (Order of Lines follow is based on Points)
+* 4.2 List<Point> : LineList : List of Lines (ids of Lines is based on order in this list)
 
 > HTML Attribute
 * PointList
