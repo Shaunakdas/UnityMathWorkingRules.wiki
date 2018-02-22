@@ -74,6 +74,42 @@
 </lineSegmentList>
 ```
 
+### ArcList : DiagramElement
+> Attributes:-
+* 4.2 List<Arc> : ArcList : List of Arcs (id of Arcs is based on its serial)
+
+> HTML Attribute
+* PointList
+
+> Input Structure
+```
+<arcList>
+  <arc startAngle="0" endAngle="360" centerLocation="0.5,1.3,5.6" title="l" type="fullCircle|halfCircle|quarterCircle"/>
+  <arc startAngle="0" title="m" type="fullCircle"/>
+  <arc startAngle="0" endAngle="180" location="0,1,5.6"/>
+</arcList>
+```
+
+> Output Structure
+```
+<arcList>
+  <arc>
+    <title>l</title>
+    <centerLocation>0.5,1.3,5.6</centerLocation>
+    <startAngle>
+      <id>0</id>
+    </startAngle>
+    <endAngle>
+      <id>360</id>
+    </endAngle>
+  </arc>
+  <arc>
+    ..
+  </arc>
+  ..
+</arcList>
+```
+
 
 ### AngleMarkerList : DiagramElement
 > Attributes:-
