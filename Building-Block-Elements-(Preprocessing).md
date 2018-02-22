@@ -47,32 +47,31 @@
 
 > Input Structure
 ```
-<lineSegment>
-  <startPoint></startPoint>
-  <endPoint></endPoint>
-  <location></location>
-  <title></title>
-</lineSegment>
+<lineSegmentList>
+  <lineSegment startPointId="1" endPointId="3" centerLocation="0.5,1.3,5.6" title="l" />
+  <lineSegment startPointId="2" endPointId="3" title="m" />
+  <lineSegment startPointId="1" endPointId="3" location="0,1,5.6"/>
+</lineSegmentList>
 ```
 
 > Output Structure
 ```
-<pointList>
-  <point>
-    <id>1</id>
-    <title>A</title>
-    <centerLocation>1,2,3</centerLocation>
-  </point>
-  <point>
-    <id>2</id>
-    <title>B</title>
-    <centerLocation>2,3</centerLocation>
-  </point>
-  <point>
-    <id>3</id>
-    <centerLocation>0,1</centerLocation>
-  </point>
-</pointList>
+<lineSegmentList>
+  <lineSegment>
+    <title>l</title>
+    <centerLocation>0.5,1.3,5.6</centerLocation>
+    <startPoint>
+      <id>1</id>
+    </startPoint>
+    <endPoint>
+      <id>3</id>
+    </endPoint>
+  </lineSegment>
+  <lineSegment>
+    ..
+  </lineSegment>
+  ..
+</lineSegmentList>
 ```
 
 ### AngleMarkerList : DiagramElement
