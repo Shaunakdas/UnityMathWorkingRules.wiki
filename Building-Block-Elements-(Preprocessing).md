@@ -38,6 +38,43 @@
 </pointList>
 ```
 
+### LineSegmentList : DiagramElement
+> Attributes:-
+* 4.2 List<Point> : LineSegmentList : List of LineSegments (Order of Lines follow is based on Points)
+
+> HTML Attribute
+* PointList
+
+> Input Structure
+```
+<lineSegment>
+  <startPoint></startPoint>
+  <endPoint></endPoint>
+  <location></location>
+  <title></title>
+</lineSegment>
+```
+
+> Output Structure
+```
+<pointList>
+  <point>
+    <id>1</id>
+    <title>A</title>
+    <centerLocation>1,2,3</centerLocation>
+  </point>
+  <point>
+    <id>2</id>
+    <title>B</title>
+    <centerLocation>2,3</centerLocation>
+  </point>
+  <point>
+    <id>3</id>
+    <centerLocation>0,1</centerLocation>
+  </point>
+</pointList>
+```
+
 ### AngleMarkerList : DiagramElement
 > Attributes:-
 * 4.2 List<AngleMarker> : AngleMarkerList : List of AngleMarkers (Order of markers follow Left-Right,Top-Bottom)
