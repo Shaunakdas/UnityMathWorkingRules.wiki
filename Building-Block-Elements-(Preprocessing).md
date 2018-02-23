@@ -117,22 +117,24 @@
 ### AngleMarkerList : DiagramElement
 > Attributes:-
 * 4.2 List<AngleMarker> : AngleMarkerList : List of AngleMarkers (Order of markers follow Left-Right,Top-Bottom)
-
+* StartAngle and EndAngles will be calculated based on slope of referring lines
 > HTML Attribute
 * AngleMarkerList
 
 > Input Structure
 ```
 <angleMarkerList>
-  <angleMarker id="2" title="x" />
-  <angleMarker id="3" title="y" />
+  <angleMarker centerPointId="2" startLineId="2" endLineId="3" title="x" />
+  <angleMarker centerPointId="3" startLineId="1" endLineId="2" title="y" />
 </angleMarkerList>
 ```
 > Output Structure
 ```
 <angleMarkerList>
   <angleMarker>
-    <id>2</id>
+    <centerPoint>
+      <id>2</id>
+    </centerPoint>
     <title>x</title>
   </angleMarker>
   <angleMarker>
