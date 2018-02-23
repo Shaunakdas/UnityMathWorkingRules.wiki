@@ -61,6 +61,7 @@
 * 0.2 Vector2 : Scale(default:(1,1,1))
 * 0.3 Location : CentreLocation(default:(0,0,0))
 * 0.4 float : Width(default: 1f)
+* 0.5 string : ElementName(default:'')
 
 ###  Point : DiagramElement
 > Attributes
