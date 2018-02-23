@@ -11,6 +11,10 @@
 * [AngleElement](https://github.com/Shaunakdas/UnityMathWorkingRules/wiki/Primary-Element-Classes-(Preprocessing)#angleelement--diagramelement)
 * [LineSegment Marker](https://github.com/Shaunakdas/UnityMathWorkingRules/wiki/Primary-Element-Classes-(Preprocessing)#line-segment-marker)
 
+### SecondaryElement : DiagramElement
+> Attributes:-
+* 4.1 String: Name
+
 ### Intersecting Lines : DiagramElement
 > Attributes:-
 * 4.1 Point: CommonPoint
@@ -45,7 +49,7 @@
 * intersectLineAttr = pointAttr(commonPoint);lineIndex(i);line_attr(i)
 * shortIntersectLineAttr = pointAttr(commonPoint);lineIndex(i);shortLineAttr(i)
 
-### AngleElement : DiagramElement
+### AngleElement : SecondaryElement
 > Attributes:-
 * 7.1 Point : CommonPoint : Common Endpoint(default:'',(0,0))
 * 7.2 Ray : LeftRay : Left Ray (startPoint: commonEndpoint, pointCount: 1, pointList: (1;leftPointAttr) , angle: leftAngle)
@@ -148,23 +152,32 @@ rightRay.startLocation = commonEndPoint
 > Attributes:-
 * 8.1 LineSegment : StartLineSegment
 * 8.1 LineSegment : EndLineSegment
+* 8.2 Arc : ChildArc
 
-> Structure:-
+> InputStructure
 ```
-<segment>
-  <centrePoint></centrePoint>
-  <startAngle></startAngle>
-  <endAngle></endAngle>
-  <radius></radius>
-</segment>
+<sector childArcId="1" startLineSegmentId="5" endLineSegmentId="4" />
 ```
 
+> Output Structure:-
+```
+<sector>
+  <arc><id>1</id></arc>
+  <startLineSegment><id>5</id></startLineSegment>
+  <endLineSegment><id>4</id></endLineSegment>
+</sector>
+```
 ### Circle : Arc
 > Attributes:-
 * 8.1 Float[-180,180] : StartAngle : 0f
 * 8.1 Float[-180,180] : EndAngle : -180f
 
-> Structure:-
+> InputStructure
+```
+<circle arcId="1" />
+```
+
+> Output Structure:-
 ```
 <circle>
   <centrePoint></centrePoint>
