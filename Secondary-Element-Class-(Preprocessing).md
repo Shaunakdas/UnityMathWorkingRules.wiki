@@ -93,6 +93,7 @@ rightRay.startLocation = commonEndPoint
 > InputStructure
 ```
 <polygon pointIdList="1,2,4" lineSegmentIdList="5,6,7" />
+<polygon pointIdList="1,2,4" lineSegmentIdList="5,6,7" angleMarkerIdList="3"/>
 ```
 
 > OutputStructure
@@ -116,24 +117,14 @@ rightRay.startLocation = commonEndPoint
 * angleType : {acute,right,obtuse}
 * sideType : {scalene,isosceles,equilateral}
 
-> Structure
+> InputStructure
 ```
-<triangle>
-  <pointList>
-    <point></point>
-    <point></point>
-  </pointList>
-</triangle>
+<triangle pointIdList="1,2,4" lineSegmentIdList="5,6,7" angleMarkerIdList="3,4,7"/>
 ```
 ### Quadrilateral : Polygon
-> Structure
+> InputStructure
 ```
-<quadrilateral>
-  <pointList>
-    <point></point>
-    <point></point>
-  </pointList>
-</quadrilateral>
+<quadrilateral pointIdList="1,2,4,5" lineSegmentIdList="5,6,7,8" angleMarkerIdList="3,4,7"/>
 ```
 
 ### Sector : Arc
