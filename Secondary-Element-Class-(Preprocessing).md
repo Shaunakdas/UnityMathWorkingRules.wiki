@@ -234,11 +234,23 @@ rightRay.startLocation = commonEndPoint
 > Properties:-
 * lineSetType {parallel, nonParallel, intersecting}
 
+> InputStructure
+```
+<transversalSet transversalLineId="4" lintSegmentIdList="2,3" angleMarkerIdList="1,4" />
+```
+
 > Structure:-
 ```
-<transversalSet>
+<secondaryElement>
+  <elementName>TransversalSet</elementName>
   <transversalLine></transversalLine>
-  <lineList></lineList>
-  <angleMarkerList></angleMarkerList>
-</transversalSet>
+  <lineSegmentList>
+    <lineSegment><id>2</id></lineSegment>
+    <lineSegment><id>3/id></lineSegment>
+  </lineSegmentList>
+  <angleMarkerList>
+    <angleMarker><id>1</id></angleMarker>
+    <angleMarker><id>4</id></angleMarker>
+  </angleMarkerList>
+</secondaryElement>
 ```
