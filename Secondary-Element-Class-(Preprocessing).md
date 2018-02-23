@@ -127,17 +127,20 @@ rightRay.startLocation = commonEndPoint
 <quadrilateral pointIdList="1,2,4,5" lineSegmentIdList="5,6,7,8" angleMarkerIdList="3,4,7"/>
 ```
 
-### Sector : Arc
+### Sector : DiagramElement
 > Attributes:-
 * 8.1 LineSegment : JoiningLineSegment: 1 Line segment
+* 8.2 Arc : ChildArc
+> InputStructure
+```
+<sector childArcId="1" joiningLineSegmentId="5"/>
+```
 
-> Structure:-
+> Output Structure:-
 ```
 <sector>
-  <centrePoint></centrePoint>
-  <startAngle></startAngle>
-  <endAngle></endAngle>
-  <radius></radius>
+  <arc><id>1</id></arc>
+  <lineSegment><id>5</id></lineSegment>
 </sector>
 ```
 
