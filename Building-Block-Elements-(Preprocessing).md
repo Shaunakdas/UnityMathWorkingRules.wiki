@@ -116,8 +116,9 @@
 
 ### AngleMarkerList : DiagramElement
 > Attributes:-
-* 4.2 List<AngleMarker> : AngleMarkerList : List of AngleMarkers (Order of markers follow Left-Right,Top-Bottom)
+* 4.2 List<AngleMarker> : AngleMarkerList : List of AngleMarkers (id of Arcs is based on its serial)
 * StartAngle and EndAngles will be calculated based on slope of referring lines
+
 > HTML Attribute
 * AngleMarkerList
 
