@@ -135,11 +135,17 @@
     <centerPoint>
       <id>2</id>
     </centerPoint>
+    <startAngle>50</startAngle>
+    <endAngle>150</endAngle>
     <title>x</title>
   </angleMarker>
   <angleMarker>
-    <id>3</id>
-    <title>y</title>
+    <centerPoint>
+      <id>2</id>
+    </centerPoint>
+    <startAngle>50</startAngle>
+    <endAngle>150</endAngle>
+    <title>x</title>
   </angleMarker>
 </angleMarkerList>
 ```
