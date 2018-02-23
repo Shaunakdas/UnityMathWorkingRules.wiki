@@ -206,6 +206,20 @@ rightRay.startLocation = commonEndPoint
 
 ### Diameter : Radius
 
+> InputStructure
+```
+<diameter lineSegmentId="4" centerPointId="2"/>
+```
+
+> OutputStructure:-
+```
+<secondaryElement>
+  <elementName>Diameter</elementName>
+  <lineSegment><id>4</id></lineSegment>
+  <centerPoint><id>4</id></centerPoint>
+</secondaryElement>
+```
+
 
 ### Graph : DiagramElement
 ### Clock : DiagramElement
