@@ -187,19 +187,19 @@ rightRay.startLocation = commonEndPoint
 ```
 
 
-### Radius : LineSegment
+### Radius : SecondaryElement
 > Attributes:-
-* 8.1 float : Radius
-* 8.1 Float[-180,180] : AngleX : 0f
-* 8.3 Point : CentrePoint
+* 8.1 LineSegment : Radius
+> InputStructure
+```
+<radius lineSegmentId="4" />
+```
 
-> Structure:-
+> OutputStructure:-
 ```
 <secondaryElement>
   <elementName>Radius</elementName>
-  <radius></radius>
-  <angleX></angleX>
-  <centerPoint></centerPoint>
+  <lineSegment><id>4</id></lineSegment>
 </secondaryElement>
 ```
 
