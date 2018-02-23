@@ -30,7 +30,8 @@
 ```
 > Output Structure
 ```
-<intersectingLines>
+<secondaryElement>
+  <elementName>IntersectingLines</elementName>
   <commonPoint>
     <id>1</id>
   </commonPoint>
@@ -42,7 +43,7 @@
       <id>3</id>
     </line>
   </lineList>
-</intersectingLines>
+</secondaryElement>
 ```
 
 > Ref HTML Attribute
@@ -72,12 +73,12 @@
 
 > OutputStructure
 ```
-<angleElement>
-  <commonPoint><id>1</id></commonPoint>
+<secondaryElement>
+  <elementName>Polygon</elementName>
   <leftRay><id>2</id></leftRay>
   <rightRay><id>3</id></rightRay>
   <angleMarker><id>2</id></angleMarker>
-</angleElement>
+</secondaryElement>
 ```
 
 > Methods:
@@ -87,7 +88,7 @@ leftRay.startLocation = commonEndPoint
 rightRay.startLocation = commonEndPoint
 ```
 
-### Polygon : DiagramElement
+### Polygon : SecondaryElement
 > Attributes:-
 * 8.1 List<Point> : PointList: point list in the correct order
 
@@ -102,8 +103,8 @@ rightRay.startLocation = commonEndPoint
 
 > OutputStructure
 ```
-<polygon>
-  <pointList>
+<secondaryElement>
+  <elementName>AngleElement</elementName>
     <point><id>1</id></point>
     <point><id>2</id></point>
     <point><id>4</id></point>
@@ -131,7 +132,7 @@ rightRay.startLocation = commonEndPoint
 <quadrilateral pointIdList="1,2,4,5" lineSegmentIdList="5,6,7,8" angleMarkerIdList="3,4,7"/>
 ```
 
-### Sector : DiagramElement
+### Sector : SecondaryElement
 > Attributes:-
 * 8.1 LineSegment : JoiningLineSegment: 1 Line segment
 * 8.2 Arc : ChildArc
@@ -148,7 +149,7 @@ rightRay.startLocation = commonEndPoint
 </sector>
 ```
 
-### Segment : Arc
+### Segment : SecondaryElement
 > Attributes:-
 * 8.1 LineSegment : StartLineSegment
 * 8.1 LineSegment : EndLineSegment
@@ -161,16 +162,16 @@ rightRay.startLocation = commonEndPoint
 
 > Output Structure:-
 ```
-<sector>
+<secondaryElement>
+  <elementName>Sector</elementName>
   <arc><id>1</id></arc>
   <startLineSegment><id>5</id></startLineSegment>
   <endLineSegment><id>4</id></endLineSegment>
-</sector>
+</secondaryElement>
 ```
-### Circle : Arc
+### Circle : SecondaryElement
 > Attributes:-
-* 8.1 Float[-180,180] : StartAngle : 0f
-* 8.1 Float[-180,180] : EndAngle : -180f
+* 8.1 Arc : Arc
 
 > InputStructure
 ```
@@ -179,10 +180,10 @@ rightRay.startLocation = commonEndPoint
 
 > Output Structure:-
 ```
-<circle>
-  <centrePoint></centrePoint>
-  <radius></radius>
-</circle>
+<secondaryElement>
+  <elementName>Circle</elementName>
+  <arc><id>3</id></arc>
+</secondaryElement>
 ```
 
 
@@ -194,11 +195,12 @@ rightRay.startLocation = commonEndPoint
 
 > Structure:-
 ```
-<radius>
+<secondaryElement>
+  <elementName>Radius</elementName>
   <radius></radius>
   <angleX></angleX>
   <centerPoint></centerPoint>
-</radius>
+</secondaryElement>
 ```
 
 
