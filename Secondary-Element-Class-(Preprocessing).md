@@ -22,21 +22,21 @@
 
 > Input Structure
 ```
-<intersectingLines>
-  <commonPoint></commonPoint>
-  <lineList>
-    <line></line>
-    <line></line>
-  </lineList>
-</intersectingLines>
+<intersectingLines lineIdList="1,3" commonPointId="2" />
 ```
 > Output Structure
 ```
 <intersectingLines>
-  <commonPoint></commonPoint>
+  <commonPoint>
+    <id>1</id>
+  </commonPoint>
   <lineList>
-    <line></line>
-    <line></line>
+    <line>
+      <id>1</id>
+    </line>
+    <line>
+      <id>3</id>
+    </line>
   </lineList>
 </intersectingLines>
 ```
@@ -61,13 +61,18 @@
 * rightRay
 * angleMarker
 
-> Structure
+> InputStructure
+```
+<angleElement commonPointId="1" leftLineSegmentId="2" rightSegmentId="3" angleMarkerId="2" />
+```
+
+> OutputStructure
 ```
 <angleElement>
-  <commonPoint></commonPoint>
-  <leftRay></leftRay>
-  <rightRay></rightRay>
-  <angleMarker></angleMarker>
+  <commonPoint><id>1</id></commonPoint>
+  <leftRay><id>2</id></leftRay>
+  <rightRay><id>3</id></rightRay>
+  <angleMarker><id>2</id></angleMarker>
 </angleElement>
 ```
 
@@ -85,13 +90,24 @@ rightRay.startLocation = commonEndPoint
 > HTML Attributes:-
 * pointList
 
-> Structure
+> InputStructure
+```
+<polygon pointIdList="1,2,4" lineSegmentIdList="5,6,7" />
+```
+
+> OutputStructure
 ```
 <polygon>
   <pointList>
-    <point></point>
-    <point></point>
+    <point><id>1</id></point>
+    <point><id>2</id></point>
+    <point><id>4</id></point>
   </pointList>
+  <lineSegmentList>
+    <lineSegment><id>5</id></lineSegment>
+    <lineSegment><id>6</id></lineSegment>
+    <lineSegment><id>7</id></lineSegment>
+  </lineSegmentList>
 </polygon>
 ```
 
