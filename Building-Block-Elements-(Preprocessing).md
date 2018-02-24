@@ -1,6 +1,7 @@
 ## Building Blocks
-* Order of Building block PointList -> LineSegmentList -> RayList -> LineList -> ArcList -> AngleMarkerList
+* Order of **Independent Building block** PointList -> LineSegmentList -> RayList -> LineList -> ArcList -> AngleMarkerList
 * Every Building block will refer to all the building blocks built before it by id. ``eg. LineList will refer to Points in PointList``
+* **Dependent Building block** can be introduced after any independent building block. 
 
 ### PointList : DiagramElement
 > Attributes:-
@@ -36,6 +37,40 @@
     <centerLocation>0,1</centerLocation>
   </point>
 </pointList>
+```
+
+### (Dependent) Point : DiagramElement
+> Summary:-
+* This point can be dependent on line segment, arc or any independent building block. That independent building block can be used to calculate position of this dependent building block. 
+
+> Attributes:-
+
+> HTML Attribute
+* Point
+
+> Input Structure based on line segment
+```
+//position will be calculated from start to end of line segment considering percentage
+<point title="A" lineSegmentIdList="1" percentagePosition="75" />
+```
+
+> Output Structure based on line segment
+```
+<point>
+  <id>8</id>
+  <title>
+    <text>A</text>
+    <location>-1,-1</location>
+  </title>
+  <centerLocation>1,2,3</centerLocation>
+</point>
+<lineSegment>
+  ..
+  ..
+  <associatedPointList>
+    <point><id>8</id></point>
+  </associatedPointList>
+</lineSegment>
 ```
 
 ### LineSegmentList : DiagramElement
