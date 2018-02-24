@@ -65,12 +65,39 @@
   <centerLocation>1,2,3</centerLocation>
 </point>
 <lineSegment>
+  <id>1</id>
   ..
   ..
   <associatedPointList>
     <point><id>8</id></point>
   </associatedPointList>
 </lineSegment>
+```
+
+> Input Structure based on arc
+```
+//position will be calculated from start to end of arc considering angle
+<point title="B" titlePosition="outer|inner" arcIdList="2" anglePosition="75" />
+```
+
+> Output Structure based on arc
+```
+<point>
+  <id>9</id>
+  <title>
+    <text>B</text>
+    <location>2,-1</location>
+  </title>
+  <centerLocation>4,5</centerLocation>
+</point>
+<arc>
+  <id>1</id>
+  ..
+  ..
+  <associatedPointList>
+    <point><id>8</id></point>
+  </associatedPointList>
+</arc>
 ```
 
 ### LineSegmentList : DiagramElement
