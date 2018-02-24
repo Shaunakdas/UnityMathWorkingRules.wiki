@@ -68,9 +68,9 @@
   <id>1</id>
   ..
   ..
-  <associatedPointList>
+  <associatedElementList>
     <point><id>8</id></point>
-  </associatedPointList>
+  </associatedElementList>
 </lineSegment>
 ```
 
@@ -94,9 +94,9 @@
   <id>1</id>
   ..
   ..
-  <associatedPointList>
+  <associatedElementList>
     <point><id>8</id></point>
-  </associatedPointList>
+  </associatedElementList>
 </arc>
 ```
 
@@ -135,6 +135,46 @@
   ..
 </lineSegmentList>
 ```
+#### (Dependent) LineSegment : DiagramElement
+
+> Input Structure based on arc
+```
+//position will be calculated from start to end of arc considering angle
+<lineSegment title="B" dependentType="joining|bisector|tangent" length="5" arcIdList="2" />
+```
+
+> Output Structure based on arc
+```
+<point>
+  <id>10</id>
+  <centerLocation>4,5</centerLocation>
+</point>
+<point>
+  <id>11</id>
+  <centerLocation>-4,5</centerLocation>
+</point>
+<lineSegment>
+  <id>5</id>
+  <title>l</title>
+  <startPoint>
+    <id>10</id>
+  </startPoint>
+  <endPoint>
+    <id>11</id>
+  </endPoint>
+</lineSegment>
+<arc>
+  <id>1</id>
+  ..
+  ..
+  <associatedElementList>
+    <point><id>10</id></point>
+    <point><id>11</id></point>
+    <lineSegement><id>5</id></lineSegment>
+  </associatedElementList>
+</arc>
+```
+
 
 ### ArcList : DiagramElement
 > Attributes:-
