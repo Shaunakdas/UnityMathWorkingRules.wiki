@@ -16,9 +16,10 @@
 ### Drawing Board
 * Class to hold all the info regarding drawing board at any point in time.
 * will have corresponding HTML representation 
+
 ### Diagram Processor
 * will be used in mobile directly
-* will be used to draw diagram elements in mobile canvas
+* will be used to draw diagram elements in drawing board based on starting drawing board
 * [Documentation](https://github.com/Shaunakdas/UnityMathWorkingRules/wiki/Diagram-Element-Classes-(Mobile))
 
 ### Drawing Processor
