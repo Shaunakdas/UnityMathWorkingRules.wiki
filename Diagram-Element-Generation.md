@@ -16,14 +16,15 @@
 ### Drawing Board
 * Class to hold all the info regarding drawing board at any point in time.
 * will have corresponding HTML representation 
+* States:-
+1. Diagram Processor : To create starting diagrams based on given html structure
+2. Drawing Processor : Based on user input, more diagrams will be added and hence will be stored a html. 
 
 ### Diagram Processor
-* will be used in mobile directly
 * will be used to draw diagram elements in drawing board based on starting drawing board
 * [Documentation](https://github.com/Shaunakdas/UnityMathWorkingRules/wiki/Diagram-Element-Classes-(Mobile))
 
 ### Drawing Processor
-* will be used in mobile directly
 * will be used to draw elements based on user input.
 * [Documentation]()
 
