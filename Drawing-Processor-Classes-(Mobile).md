@@ -7,8 +7,9 @@
 2. inside/on/outside curve/polygon/circle
 3. In exterior/interior of angle
 4. On the intersection of 2 line segments by id.(Multiple Options)
-5. On the intersection of line segment and arc by id.(Multiple Options)
-5. On the center of circle
+5. On the intersection of 2 arcs by id.(Multiple Options)
+6. On the intersection of line segment and arc by id.(Multiple Options)
+7. On the center of circle
 ### CreateLine Joining Points
 ### CreateLine
 * type : { Line, LineSegment, Ray}
