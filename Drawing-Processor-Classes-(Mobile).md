@@ -10,9 +10,13 @@
 5. On the intersection of 2 arcs by id.(Multiple Options)
 6. On the intersection of line segment and arc by id.(Multiple Options)
 7. On the center of circle
-### CreateLine Joining Points
 ### CreateLine
 * type : { Line, LineSegment, Ray}
+* Count
+* intersectionType : for Count> 1 : { Intersecting, Parallel, Non-parallel } wrt earlier all 
+* Possibilities of create line:-
+1. Draw freehand with no start or end.
+2. Draw freehand considering intersectonType. 
 ### CreateCurve
 * type : { close,open }
 ### CreateCircle
