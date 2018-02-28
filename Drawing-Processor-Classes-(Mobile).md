@@ -15,7 +15,7 @@
 ### DragDrop Figure
 
 ## SELECT
-### Selectable Curve
-### Seletable Line
+### Select Curve
+### Select Line
 * type : { Line, LineSegment, Ray}
-### Selectable Point
+### Select Point
