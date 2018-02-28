@@ -2,6 +2,13 @@
 * Following classes are used to handle elements in **drawing board**
 ## CREATE
 ### CreatePoint
+* Possibilities of create point:-
+1. On a line segment by id
+2. inside/on/outside curve/polygon/circle
+3. In exterior/interior of angle
+4. On the intersection of 2 line segments by id.(Multiple Options)
+5. On the intersection of line segment and arc by id.(Multiple Options)
+5. On the center of circle
 ### CreateLine Joining Points
 ### CreateLine
 * type : { Line, LineSegment, Ray}
