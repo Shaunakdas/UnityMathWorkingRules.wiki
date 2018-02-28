@@ -12,6 +12,12 @@
 * Will calculate attributes of primary elements in the output element
 * [Documentation](https://github.com/Shaunakdas/UnityMathWorkingRules/wiki/Secondary-Element-Class-(Preprocessing))
 
+### Drawing Element Classes
+* Examples: `CreatePoint`, `SelectableLine` , `SideBisector`
+* Will be used by users to write Drawing Elements in concise form.
+* Will calculate attributes of primary drawing elements.
+* [Documentation]()
+
 ## Processing Screenplays in Mobile
 ### Drawing Board
 * Class to hold all the info regarding drawing board at any point in time.
@@ -26,7 +32,7 @@
 
 ### Drawing Processor
 * will be used to draw elements based on user input.
-* [Documentation]()
+* [Documentation](https://github.com/Shaunakdas/UnityMathWorkingRules/wiki/Drawing-Processor-Classes-(Mobile))
 
 ### Post-processing
 * will be used after drawing processing is finished
