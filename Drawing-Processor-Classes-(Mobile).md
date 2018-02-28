@@ -2,21 +2,28 @@
 * Following classes are used to handle elements in **drawing board**
 ## CREATE
 ### CreatePoint
-### CreateCurve
-* type : { close,open }
-### CreateCircle
 ### CreateLine Joining Points
 ### CreateLine
 * type : { Line, LineSegment, Ray}
+### CreateCurve
+* type : { close,open }
+### CreateCircle
 
 ## DRAG
 ### DragDrop Letter
 * type : { id, integer, prime, letters}
 ### DragDrop Figure
+### Drag Scale
+### Drag Protractor
 
 ## SELECT
-### Select Curve
+### Select Point
 ### Select Line
 * type : { Line, LineSegment, Ray}
-### Select Point
+### Select Curve
 ### Select Region
+* Notes:-
+1. Will also handle SelectShape
+
+## HIGHLIGHT
+### HighlightSquare
