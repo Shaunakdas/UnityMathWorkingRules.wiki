@@ -13,6 +13,9 @@
 * [Documentation](https://github.com/Shaunakdas/UnityMathWorkingRules/wiki/Secondary-Element-Class-(Preprocessing))
 
 ## Processing Screenplays in Mobile
+### Drawing Board
+* Class to hold all the info regarding drawing board at any point in time.
+* will have corresponding HTML representation 
 ### Diagram Processor
 * will be used in mobile directly
 * will be used to draw diagram elements in mobile canvas
