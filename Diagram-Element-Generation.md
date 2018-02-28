@@ -13,12 +13,18 @@
 * [Documentation](https://github.com/Shaunakdas/UnityMathWorkingRules/wiki/Secondary-Element-Class-(Preprocessing))
 
 ## Processing Screenplays in Mobile
+### Diagram Processor
+* will be used in mobile directly
+* will be used to draw diagram elements in mobile canvas
+* [Documentation](https://github.com/Shaunakdas/UnityMathWorkingRules/wiki/Diagram-Element-Classes-(Mobile))
+
 ### Drawing Processor
 * will be used in mobile directly
-* will be used to draw elements in mobile canvas
-* [Documentation](https://github.com/Shaunakdas/UnityMathWorkingRules/wiki/Diagram-Element-Classes-(Mobile))
+* will be used to draw elements based on user input.
+* [Documentation]()
 
 ### Post-processing
 * will be used after drawing processing is finished
 * Will be used to count all the primary elements created in drawing processing.
 * [Documentation](https://github.com/Shaunakdas/UnityMathWorkingRules/wiki/Mobile-Screenplays-Post-processing)
+
