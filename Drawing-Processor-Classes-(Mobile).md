@@ -2,8 +2,6 @@
 * Following classes are used to handle elements in **drawing board**
 ## CREATE
 ### CreatePoint
-### DragDrop Letter
-* type : { id, integer, prime, letters}
 ### CreateCurve
 * type : { close,open }
 ### CreateCircle
@@ -12,6 +10,9 @@
 * type : { Line, LineSegment, Ray}
 
 ## DRAG
+### DragDrop Letter
+* type : { id, integer, prime, letters}
+### DragDrop Figure
 
 ## SELECT
 ### Selectable Curve
