@@ -1,4 +1,6 @@
-## Following classes are used to draw elements in **drawing board**
+# Element Handling
+* Following classes are used to handle elements in **drawing board**
+## CREATE
 ### CreatePoint
 ### DragDrop Letter
 * type : { id, integer, prime, letters}
@@ -9,7 +11,9 @@
 ### CreateLine
 * type : { Line, LineSegment, Ray}
 
-## Following classes are used to select elements in **drawing board**
+## DRAG
+
+## SELECT
 ### Selectable Curve
 ### Seletable Line
 * type : { Line, LineSegment, Ray}
