@@ -20,6 +20,8 @@
 ### Select Point
 ### Select Line
 * type : { Line, LineSegment, Ray}
+* Count : { to handle if user wants to select matching pair }
+### Select Angle
 ### Select Curve
 ### Select Region
 * Notes:-
