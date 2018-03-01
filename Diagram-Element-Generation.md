@@ -12,6 +12,11 @@
 * Will calculate attributes of primary elements in the output element
 * [Documentation](https://github.com/Shaunakdas/UnityMathWorkingRules/wiki/Secondary-Element-Class-(Preprocessing))
 
+### Building Block Element Classes
+* Examples: ``PointList``, ``ArcList``
+* is generated/written to act as the building block for all secondary element. Every Secondary Element is written referencing all these elements by id only.
+* [Documentation](https://github.com/Shaunakdas/UnityMathWorkingRules/wiki/Building-Block-Elements-(Preprocessing))
+
 ### Drawing Element Classes
 * Examples: `CreatePoint`, `SelectableLine` , `SideBisector`
 * Will be used by users to write Drawing Elements in concise form.
