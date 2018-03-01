@@ -4,6 +4,7 @@ This wiki is divided into following parts:-
 * Diagram Line [Reqs](https://github.com/Shaunakdas/UnityMathWorkingRules/wiki/Product-Requirements-for-Diagram-Line)
 ### HTML Parsing and Creation of Element C# Objects
 * HTML [Parsing](https://github.com/Shaunakdas/UnityMathWorkingRules/wiki/Parsing-HTML-to-create-BaseElement-Objects)
+* Diagram Element [Generation](https://github.com/Shaunakdas/UnityMathWorkingRules/wiki/Diagram-Element-Generation)
 ### Creation of Element Game Object
 * Element GO [Creation](https://github.com/Shaunakdas/UnityMathWorkingRules/wiki/Generation-of-Element-GameObjects)
 ### Setting up of Correct Check
