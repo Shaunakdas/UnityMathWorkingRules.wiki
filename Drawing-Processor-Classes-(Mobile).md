@@ -15,8 +15,12 @@
 * Count
 * intersectionType : for Count> 1 : { Intersecting, Parallel, Non-parallel } wrt earlier all 
 * Possibilities of create line:-
-1. Draw freehand with no start or end.
-2. Draw freehand considering intersectonType. 
+1. Freehand with no start or end.
+2. Freehand considering intersectonType.
+3. Joining 2 points(using id)
+4. Freehand with given length
+### CreatePolygon
+* sideCount 
 ### CreateCurve
 * type : { close,open }
 ### CreateCircle
