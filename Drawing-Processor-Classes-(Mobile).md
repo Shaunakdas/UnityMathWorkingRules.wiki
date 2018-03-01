@@ -58,5 +58,8 @@
 
 ## HIGHLIGHT
 ### HighlightSquare
+* Will need pre processing
+* Possibilities
+1. Highlight multiple polygons(by id)
 
 ## CUT
