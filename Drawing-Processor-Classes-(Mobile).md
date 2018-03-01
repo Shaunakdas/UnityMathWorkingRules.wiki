@@ -34,8 +34,16 @@
 ### DragDrop Letter
 * type : { id, integer, prime, letters}
 ### DragDrop Figure
+* Possibilities
+1. Drag figure(ref by id in option list) and drop it at target figure(ref by id)
+2. Drag figure such that point(ref by id) is near another point(ref by id)
 ### Drag Scale
+* targetElement { circleRadius, lineLength}
+* Possibilities
+1. Drag Scale such that starting point(ref by id) is on target point(ref by id). Calculate Length of line segment or circle depending on targetElement.
 ### Drag Protractor
+* Possibilities
+1. Drag Scale such that center point(ref by id) of protactor is on target point(ref by id)
 
 ## SELECT
 ### Select Point
