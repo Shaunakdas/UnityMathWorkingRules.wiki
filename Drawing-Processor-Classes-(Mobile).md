@@ -41,6 +41,8 @@
 2. inside/on/outside curve/polygon/circle
 > Attributes
 * type : targetCurve
+* locationType : inside/on/outside
+* targetElementCurve : curve/polygon/circle
 > HTML Structure
 ```
 <createPoint>
