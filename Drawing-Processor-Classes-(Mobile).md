@@ -2,15 +2,19 @@
 * Following classes are used to handle elements in **drawing board**
 ## CREATE
 ### CreatePoint
+> Attributes
+* type : will define the type of possibility
 #### Possibilities of create point:-
 1. On a line segment by id
 > Attributes
+* type : targetLineSegment
 * pointId : Id of point generated in this step.
 * pointTitle :  Title of point generated in this step
 * targetLineSegmentId : Id of target Line Segment on which point should be generated
 > HTML Structure
 ```
 <createPoint>
+  <type>targetLineSegment</type>
   <pointTitle>D</pointTitle>
   <pointId>3</pointId>
   <lineSegmentId>5</lineSegmentId>
@@ -35,8 +39,35 @@
 </lineSegment>
 ```
 2. inside/on/outside curve/polygon/circle
+> Attributes
+* type : targetCurve
+> HTML Structure
+```
+<createPoint>
+  <type>targetLineSegment</type>
+</createPoint>
+```
+> Update to Drawing Board
 3. In exterior/interior of angle
+> Attributes
+* 
+> HTML Structure
+```
+<createPoint>
+  <type>targetLineSegment</type>
+</createPoint>
+```
+> Update to Drawing Board
 4. On the intersection of 2 line segments by id.(Multiple Options)
+> Attributes
+* 
+> HTML Structure
+```
+<createPoint>
+  <type>targetLineSegment</type>
+</createPoint>
+```
+> Update to Drawing Board
 5. On the intersection of 2 arcs by id.(Multiple Options)
 6. On the intersection of line segment and arc by id.(Multiple Options)
 7. On the center of circle
