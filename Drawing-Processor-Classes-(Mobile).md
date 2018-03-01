@@ -24,7 +24,12 @@
 ### CreateCurve
 * type : { close,open }
 ### CreateCircle
-
+* Possibilities:-
+1. Freehand of given radius
+2. Touch starting at center(point ref by id) and radius equal to given radius
+3. Touch starting at center(point ref by id) and drag as much radius as you want
+4. Touch starting at center(point ref by id) and radius copied from earlier selection. Selection can be circle(to copy radius of circle) or a line segment(to make radius equal to its length)
+5. Touch starting at center(point ref by id) and cutting another line segment(ref by id)
 ## DRAG
 ### DragDrop Letter
 * type : { id, integer, prime, letters}
