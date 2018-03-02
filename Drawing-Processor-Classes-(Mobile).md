@@ -138,6 +138,17 @@
 </createPoint>
 ```
 > Update to Drawing Board
+* [Addition] to AssociatedElementList of target LineSegment
+```
+<angleElement>
+  <id>5</id>
+  ..
+  <associatedElementList>
+    ..
+    <point><id>3</id></point>*
+  </associatedElementList>
+</angleElement>
+```
 5. On the intersection of 2 line segments by id.(Multiple Options)
 > Attributes
 * type : lineSegmentListIntersection
@@ -165,6 +176,27 @@
 </createPoint>
 ```
 > Update to Drawing Board
+* [Addition] to AssociatedElementList of both target LineSegments
+```
+<lineSegment>
+  <id>5</id>
+  ..
+  <associatedElementList>
+    ..
+    <point><id>3</id></point>*
+  </associatedElementList>
+</lineSegment>
+```
+```
+<lineSegment>
+  <id>6</id>
+  ..
+  <associatedElementList>
+    ..
+    <point><id>4</id></point>*
+  </associatedElementList>
+</lineSegment>
+```
 6. On the intersection of 2 arcs by id.(Multiple Options)
 > Attributes
 * type : arcListIntersection
@@ -196,6 +228,27 @@
 </createPoint>
 ```
 > Update to Drawing Board
+* [Addition] to AssociatedElementList of both target arcs
+```
+<arc>
+  <id>5</id>
+  ..
+  <associatedElementList>
+    ..
+    <point><id>3</id></point>*
+  </associatedElementList>
+</arc>
+```
+```
+<arc>
+  <id>6</id>
+  ..
+  <associatedElementList>
+    ..
+    <point><id>3</id></point>*
+  </associatedElementList>
+</arc>
+```
 7. On the intersection of line segment and arc by id.(Multiple Options)
 > Attributes
 * 
