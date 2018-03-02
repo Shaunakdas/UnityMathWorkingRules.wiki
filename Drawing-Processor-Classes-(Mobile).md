@@ -83,6 +83,52 @@
 > Update to Drawing Board
 4. On the intersection of 2 line segments by id.(Multiple Options)
 > Attributes
+* type : lineSegmentListIntersection
+* locationType : intersection
+* 
+> HTML Structure
+```
+<createPoint>
+  <pointTitle>D</pointTitle>
+  <pointId>3</pointId>
+  <type>lineSegmentIntersection</type>
+  <locationType>intersection</locationType>
+  <targetElementList>
+    <lineSegment>
+      <id>4</id>
+    </lineSegment>
+    <lineSegment>
+      <id>5</id>
+    </lineSegment>
+  </targetElementList>
+</createPoint>
+```
+> Update to Drawing Board
+5. On the intersection of 2 arcs by id.(Multiple Options)
+> Attributes
+* type : arcListIntersection
+* locationType : intersection
+* 
+> HTML Structure
+```
+<createPoint>
+  <pointTitle>D</pointTitle>
+  <pointId>3</pointId>
+  <type>arcListIntersection</type>
+  <locationType>intersection</locationType>
+  <targetElementList>
+    <arc>
+      <id>4</id>
+    </arc>
+    <arc>
+      <id>5</id>
+    </arc>
+  </targetElementList>
+</createPoint>
+```
+> Update to Drawing Board
+6. On the intersection of line segment and arc by id.(Multiple Options)
+> Attributes
 * 
 > HTML Structure
 ```
@@ -97,8 +143,6 @@
 </createPoint>
 ```
 > Update to Drawing Board
-5. On the intersection of 2 arcs by id.(Multiple Options)
-6. On the intersection of line segment and arc by id.(Multiple Options)
 7. On the center of circle
 ### CreateLine
 * type : { Line, LineSegment, Ray}
