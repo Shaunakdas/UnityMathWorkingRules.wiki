@@ -24,6 +24,12 @@
 ```
 <createPoint>
   <type>targetLineSegment</type>
+  <targetPointList>
+    <point>
+      <id>3</id>
+      <title>D</title>
+    </point>
+  </targetPointList>
   <pointTitle>D</pointTitle>
   <pointId>3</pointId>
   <targetElement>
@@ -52,8 +58,12 @@
 ```
 <createPoint>
   <type>targetPolygon</type>
-  <pointTitle>D</pointTitle>
-  <pointId>3</pointId>
+  <targetPointList>
+    <point>
+      <id>3</id>
+      <title>D</title>
+    </point>
+  </targetPointList>
   <locationType>inside</locationType>
   <targetElement>
     <type>polygon</type>
@@ -71,8 +81,12 @@
 ```
 <createPoint>
   <pointTitle>D</pointTitle>
-  <pointId>3</pointId>
-  <type>targetAngle</type>
+  <targetPointList>
+    <point>
+      <id>3</id>
+      <title>D</title>
+    </point>
+  </targetPointList>
   <locationType>interior</locationType>
   <targetElement>
     <type>angle</type>
@@ -89,8 +103,12 @@
 > HTML Structure
 ```
 <createPoint>
-  <pointTitle>D</pointTitle>
-  <pointId>3</pointId>
+  <targetPointList>
+    <point>
+      <id>3</id>
+      <title>D</title>
+    </point>
+  </targetPointList>
   <type>lineSegmentIntersection</type>
   <locationType>intersection</locationType>
   <targetElementList>
@@ -112,8 +130,16 @@
 > HTML Structure
 ```
 <createPoint>
-  <pointTitle>D</pointTitle>
-  <pointId>3</pointId>
+  <targetPointList>
+    <point>
+      <id>3</id>
+      <title>D</title>
+    </point>
+    <point>
+      <id>4</id>
+      <title>E</title>
+    </point>
+  </targetPointList>
   <type>arcListIntersection</type>
   <locationType>intersection</locationType>
   <targetElementList>
@@ -133,13 +159,27 @@
 > HTML Structure
 ```
 <createPoint>
-  <pointTitle>D</pointTitle>
-  <pointId>3</pointId>
-  <type>targetLineSegment</type>
-  <targetElement>
-    <type>angle</type>
-    <id>4</id>
-  </targetElement>
+  
+  <targetPointList>
+    <point>
+      <id>3</id>
+      <title>D</title>
+    </point>
+    <point>
+      <id>4</id>
+      <title>E</title>
+    </point>
+  </targetPointList>
+  <type>arcLineSegmentIntersection</type>
+  <locationType>intersection</locationType>
+  <targetElementList>
+    <arc>
+      <id>4</id>
+    </arc>
+    <lineSegment>
+      <id>5</id>
+    </lineSegment>
+  </targetElementList>
 </createPoint>
 ```
 > Update to Drawing Board
