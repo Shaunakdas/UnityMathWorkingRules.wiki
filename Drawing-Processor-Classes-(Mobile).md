@@ -5,7 +5,7 @@
 > Attributes
 * type : will define the type of possibility
 * targetPointList : Details of points to be generated in this diagram step
-* targetElement : Info needed for target Element [id,type]
+* targetElementList : Details of target Element [id,type] List
 > Update to Drawing Board
 * [Addition]Point Created
 ```
@@ -227,6 +227,26 @@
 ```
 > Update to Drawing Board
 8. On the center of circle
+> Attributes
+* type : targetCenter
+> HTML Structure
+```
+<createPoint>
+  <type>targetCenter</type>
+  <targetPointList>
+    <point>
+      <id>3</id>
+      <title>D</title>
+    </point>
+  </targetPointList>
+  <targetElementList>
+    <arc>
+      <id>5</id>
+    </arc>
+  </targetElementList>
+</createPoint>
+```
+> Update to Drawing Board
 ### CreateLine
 * type : { Line, LineSegment, Ray}
 * Count
