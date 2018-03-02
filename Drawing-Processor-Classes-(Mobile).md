@@ -300,10 +300,43 @@
 </createPoint>
 ```
 > Update to Drawing Board
-### CreateLine
+### CreateLineSegment
 * type : { Line, LineSegment, Ray}
 * Count
 * intersectionType : for Count> 1 : { Intersecting, Parallel, Non-parallel } wrt earlier all 
+
+* type : will define the type of possibility
+* targetLineSegmentList : Details of line segments to be generated in this diagram step
+* targetElementList : Details of target Element [id,type] List
+> Update to Drawing Board
+* [Addition]Points Created
+```
+<point>
+  <id>3</id>
+  <title>D</title>
+  <centerLocation>1,2,3</centerLocation>
+</point>
+```
+```
+<point>
+  <id>4</id>
+  <title>E</title>
+  <centerLocation>4,5,6</centerLocation>
+</point>
+```
+* [Addition]Line Segment Created
+```
+<lineSegment>
+  <title>l</title>
+  <centerLocation>0.5,1.3,5.6</centerLocation>
+  <startPoint>
+    <id>1</id>
+  </startPoint>
+  <endPoint>
+    <id>3</id>
+  </endPoint>
+</lineSegment>
+```
 * Possibilities of create line:-
 1. Freehand with no start or end.
 2. Freehand considering intersectonType.
