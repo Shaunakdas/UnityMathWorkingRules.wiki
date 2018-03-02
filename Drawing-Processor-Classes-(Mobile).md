@@ -426,17 +426,138 @@
   ..
 </createLineSegment>
 ```
-### CreatePolygon
+### CreatePolygon ??
 * sideCount 
-### CreateCurve
+### CreateCurve ??
 * type : { close,open }
 ### CreateCircle
+* type : will define the type of possibility
+* targetPointList : Details of points(center) to be generated in this diagram step
+* targetArcList : Details of target Element [id,type] List
+> HTML structure
+```
+<createCircle>
+  <type>targetLineSegment</type>
+  <targetPointList>
+    <point>
+      <id>3</id>
+      <title>D</title>
+    </point>
+  </targetPointList>
+  <targetArcList>
+    <arc>
+      <id>5</id>
+    </arc>
+    ..
+  </targetArcList>
+</createCircle>
+```
+> Update to Drawing Board
+* [Addition]Point Created
+```
+<point>
+  <id>7</id>
+  <title>E</title>
+  <centerLocation>4,5,6</centerLocation>
+</point>
+```
+* [Addition]Arc Created
+```
+<arc>
+  <title>l</title>
+  <centerPoint>
+    <id>7</id>
+  </centerPoint>
+  <centerLocation>0.5,1.3,5.6</centerLocation>
+  <startAngle>
+    <id>0</id>
+  </startAngle>
+  <endAngle>
+    <id>360</id>
+  </endAngle>
+</arc>
+```
 * Possibilities:-
 1. Freehand of given radius
+* radius : required radius of circle
+> HTML Structure
+```
+<createCircle>
+  <type>freehandFixedRadius</type>
+  <radius>5</radius>
+  ..
+</createCircle>
+```
 2. Touch starting at center(point ref by id) and radius equal to given radius
+* radius : required radius of circle
+> HTML Structure
+```
+<createCircle>
+  <type>fixedCenterFixedRadius</type>
+  <radius>5</radius>
+  <targetPointList>
+    <point>
+      <id>3</id>
+    </point>
+  </targetPointList>
+  ..
+</createCircle>
+```
 3. Touch starting at center(point ref by id) and drag as much radius as you want
+> HTML Structure
+```
+<createCircle>
+  <type>fixedCenter</type>
+  <targetPointList>
+    <point>
+      <id>3</id>
+    </point>
+  </targetPointList>
+  ..
+</createCircle>
+```
 4. Touch starting at center(point ref by id) and radius copied from earlier selection. Selection can be circle(to copy radius of circle) or a line segment(to make radius equal to its length)
+> HTML Structure
+```
+<createCircle>
+  <type>fixedCenterCopyRadius</type>
+  <targetPointList>
+    <point>
+      <id>3</id>
+    </point>
+  </targetPointList>
+  ..
+</createCircle>
+```
 5. Touch starting at center(point ref by id) and cutting another line segment(ref by id)
+* targetPointList : first point is referring to existing point. next 2 points are to be created on the line segment.
+* targetLineSegmentList : lineSegment
+
+> HTML Structure
+```
+<createCircle>
+  <type>fixedCenterLineSegmentCutter</type>
+  <targetPointList>
+    <point>
+      <id>3</id>
+    </point>
+    <point>
+      <id>4</id>
+      <title>T</title>
+    </point>
+    <point>
+      <id>3</id>
+      <title>T</title>
+    </point>
+  </targetPointList>
+  <targetLineSegmentList>
+    <lineSegment>
+      <id>4</id>
+    </lineSegment>
+  </targetLineSegmentList>
+  ..
+</createCircle>
+```
 ## DRAG
 ### DragDrop Letter
 * type : { id, integer, prime, letters}
