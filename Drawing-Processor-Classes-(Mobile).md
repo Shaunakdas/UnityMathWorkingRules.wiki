@@ -401,7 +401,8 @@
     ..
   </targetElementList>
 </createLineSegment>
-```> Update to Drawing Board
+```
+> Update to Drawing Board
 * [Addition] No Points are Created
 * [Addition]Line Segment Created
 ```
@@ -416,6 +417,15 @@
 </lineSegment>
 ```
 4. Freehand with given length
+* type : freehandFixedLength
+* length : desired length of line segment(in cms)
+```
+<createLineSegment>
+  <type>freehandFixedLength</type>
+  <length>5</length>
+  ..
+</createLineSegment>
+```
 ### CreatePolygon
 * sideCount 
 ### CreateCurve
