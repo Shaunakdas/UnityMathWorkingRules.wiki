@@ -4,12 +4,12 @@
 ### CreatePoint
 > Attributes
 * type : will define the type of possibility
+* pointId : Id of point generated in this step.
+* pointTitle :  Title of point generated in this step
 #### Possibilities of create point:-
 1. On a line segment by id
 > Attributes
 * type : targetLineSegment
-* pointId : Id of point generated in this step.
-* pointTitle :  Title of point generated in this step
 * targetLineSegmentId : Id of target Line Segment on which point should be generated
 > HTML Structure
 ```
@@ -40,13 +40,19 @@
 ```
 2. inside/on/outside curve/polygon/circle
 > Attributes
-* type : targetCurve
+* type : {targetCurve??|targetPolygon|targetArc}
 * locationType : inside/on/outside
-* targetElementCurve : curve/polygon/circle
+* targetElement : Info needed for target Element
 > HTML Structure
 ```
 <createPoint>
-  <type>targetLineSegment</type>
+  <type>targetPolygon</type>
+  <pointTitle>D</pointTitle>
+  <pointId>3</pointId>
+  <locationType>inside</locationType>
+  <targetElement>
+    <id>4</id>
+  </targetElement>
 </createPoint>
 ```
 > Update to Drawing Board
