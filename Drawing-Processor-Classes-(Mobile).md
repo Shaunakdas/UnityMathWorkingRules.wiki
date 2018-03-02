@@ -4,8 +4,7 @@
 ### CreatePoint
 > Attributes
 * type : will define the type of possibility
-* pointId : Id of point generated in this step.
-* pointTitle :  Title of point generated in this step
+* targetPointList : Details of points to be generated in this diagram step
 * targetElement : Info needed for target Element [id,type]
 > Update to Drawing Board
 * [Addition]Point Created
