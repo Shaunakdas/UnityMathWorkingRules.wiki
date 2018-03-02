@@ -30,12 +30,11 @@
       <title>D</title>
     </point>
   </targetPointList>
-  <pointTitle>D</pointTitle>
-  <pointId>3</pointId>
-  <targetElement>
-    <type>lineSegment</type>
-    <id>5</id>
-  </targetElement>
+  <targetElementList>
+    <lineSegment>
+      <id>5</id>
+    </lineSegment>
+  </targetElementList>
 </createPoint>
 ```
 > Update to Drawing Board
@@ -50,7 +49,39 @@
   </associatedElementList>
 </lineSegment>
 ```
-2. inside/on/outside curve/polygon/circle
+2. On an arc by id
+> Attributes
+* type : targetArc
+> HTML Structure
+```
+<createPoint>
+  <type>targetArc</type>
+  <targetPointList>
+    <point>
+      <id>3</id>
+      <title>D</title>
+    </point>
+  </targetPointList>
+  <targetElementList>
+    <arc>
+      <id>4</id>
+    </arc>
+  </targetElementList>
+</createPoint>
+```
+> Update to Drawing Board
+* [Addition] to AssociatedElementList of target arc
+```
+<arc>
+  <id>5</id>
+  ..
+  <associatedElementList>
+    ..
+    <point><id>3</id></point>*
+  </associatedElementList>
+</arc>
+```
+3. inside/on/outside curve/polygon/circle
 > Attributes
 * type : {targetCurve??|targetPolygon|targetArc}
 * locationType : inside/on/outside
@@ -65,14 +96,26 @@
     </point>
   </targetPointList>
   <locationType>inside</locationType>
-  <targetElement>
-    <type>polygon</type>
-    <id>4</id>
-  </targetElement>
+  <targetElementList>
+    <polygon>
+      <id>4</id>
+    </polygon>
+  </targetElementList>
 </createPoint>
 ```
 > Update to Drawing Board
-3. In exterior/interior of angle
+* [Addition] to AssociatedElementList of target polygon
+```
+<polygon>
+  <id>5</id>
+  ..
+  <associatedElementList>
+    ..
+    <point><id>3</id></point>*
+  </associatedElementList>
+</polygon>
+```
+4. In exterior/interior of angle
 > Attributes
 * type : targetAngle
 * locationType : interior|exterior
@@ -88,14 +131,15 @@
     </point>
   </targetPointList>
   <locationType>interior</locationType>
-  <targetElement>
-    <type>angle</type>
-    <id>4</id>
-  </targetElement>
+  <targetElementList>
+    <angleElement>
+      <id>4</id>
+    </angleElement>
+  </targetElementList>
 </createPoint>
 ```
 > Update to Drawing Board
-4. On the intersection of 2 line segments by id.(Multiple Options)
+5. On the intersection of 2 line segments by id.(Multiple Options)
 > Attributes
 * type : lineSegmentListIntersection
 * locationType : intersection
@@ -122,7 +166,7 @@
 </createPoint>
 ```
 > Update to Drawing Board
-5. On the intersection of 2 arcs by id.(Multiple Options)
+6. On the intersection of 2 arcs by id.(Multiple Options)
 > Attributes
 * type : arcListIntersection
 * locationType : intersection
@@ -153,7 +197,7 @@
 </createPoint>
 ```
 > Update to Drawing Board
-6. On the intersection of line segment and arc by id.(Multiple Options)
+7. On the intersection of line segment and arc by id.(Multiple Options)
 > Attributes
 * 
 > HTML Structure
@@ -183,7 +227,7 @@
 </createPoint>
 ```
 > Update to Drawing Board
-7. On the center of circle
+8. On the center of circle
 ### CreateLine
 * type : { Line, LineSegment, Ray}
 * Count
