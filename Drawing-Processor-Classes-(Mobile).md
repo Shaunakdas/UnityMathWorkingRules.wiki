@@ -303,7 +303,6 @@
 ### CreateLineSegment
 * type : { Line, LineSegment, Ray}
 * Count
-* intersectionType : for Count> 1 : { Intersecting, Parallel, Non-parallel } wrt earlier all 
 
 * type : will define the type of possibility
 * targetLineSegmentList : Details of line segments to be generated in this diagram step
@@ -329,7 +328,7 @@
     </lineSegment>
     ..
   </targetElementList>
-</createPoint>
+</createLineSegment>
 ```
 > Update to Drawing Board
 * [Addition]Points Created
@@ -362,8 +361,60 @@
 ```
 * Possibilities of create line:-
 1. Freehand with no start or end.
+* type : freehand
+> HTML structure
+```
+<createLineSegment>
+  <type>freehand</type>
+</createPoint>
+```
 2. Freehand considering intersectonType.
+* intersectionType : for Count> 1 : { intersecting|parallel|non-parallel } wrt earlier all 
+* type : freehandCombination
+> HTML structure
+```
+<createLineSegment>
+  <type>freehandCombination</type>
+  <count>2</count>
+  <ntersectionType>intersecting</intersectionType>
+</createPoint>
+```
 3. Joining 2 points(using id)
+* type : joiningPoints
+> HTML structure
+```
+<createLineSegment>
+  <type>joiningPoints</type>
+  <targetPointList>
+    <point>
+      <id>3</id>
+    </point>
+    <point>
+      <id>4</id>
+    </point>
+    ..
+  </targetPointList>
+  <targetElementList>
+    <lineSegment>
+      <id>5</id>
+    </lineSegment>
+    ..
+  </targetElementList>
+</createLineSegment>
+```> Update to Drawing Board
+* [Addition] No Points are Created
+* [Addition]Line Segment Created
+```
+<lineSegment>
+  <title>l</title>
+  <startPoint>
+    <id>3</id>
+  </startPoint>
+  <endPoint>
+    <id>4</id>
+  </endPoint>
+</lineSegment>
+```
 4. Freehand with given length
 ### CreatePolygon
 * sideCount 
