@@ -308,6 +308,29 @@
 * type : will define the type of possibility
 * targetLineSegmentList : Details of line segments to be generated in this diagram step
 * targetElementList : Details of target Element [id,type] List
+> HTML structure
+```
+<createLineSegment>
+  <type>targetLineSegment</type>
+  <targetPointList>
+    <point>
+      <id>3</id>
+      <title>D</title>
+    </point>
+    <point>
+      <id>4</id>
+      <title>E</title>
+    </point>
+    ..
+  </targetPointList>
+  <targetElementList>
+    <lineSegment>
+      <id>5</id>
+    </lineSegment>
+    ..
+  </targetElementList>
+</createPoint>
+```
 > Update to Drawing Board
 * [Addition]Points Created
 ```
