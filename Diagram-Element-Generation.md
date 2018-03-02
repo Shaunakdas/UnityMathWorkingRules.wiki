@@ -44,3 +44,5 @@
 * Will be used to count all the primary elements created in drawing processing.
 * [Documentation](https://github.com/Shaunakdas/UnityMathWorkingRules/wiki/Mobile-Screenplays-Post-processing)
 
+### Links to be used
+* [Link](https://gamedev.stackexchange.com/questions/118880/recognize-hand-drawn-shape/118897) to check if user drew shape same as given shape.
