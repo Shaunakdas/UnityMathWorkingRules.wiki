@@ -6,20 +6,7 @@
 * type : will define the type of possibility
 * pointId : Id of point generated in this step.
 * pointTitle :  Title of point generated in this step
-#### Possibilities of create point:-
-1. On a line segment by id
-> Attributes
-* type : targetLineSegment
-* targetLineSegmentId : Id of target Line Segment on which point should be generated
-> HTML Structure
-```
-<createPoint>
-  <type>targetLineSegment</type>
-  <pointTitle>D</pointTitle>
-  <pointId>3</pointId>
-  <lineSegmentId>5</lineSegmentId>
-</createPoint>
-```
+* targetElement : Info needed for target Element [id,type]
 > Update to Drawing Board
 * [Addition]Point Created
 ```
@@ -29,12 +16,31 @@
   <centerLocation>1,2,3</centerLocation>
 </point>
 ```
+#### Possibilities of create point:-
+1. On a line segment by id
+> Attributes
+* type : targetLineSegment
+> HTML Structure
+```
+<createPoint>
+  <type>targetLineSegment</type>
+  <pointTitle>D</pointTitle>
+  <pointId>3</pointId>
+  <targetElement>
+    <type>lineSegment</type>
+    <id>5</id>
+  </targetElement>
+</createPoint>
+```
+> Update to Drawing Board
 * [Addition] to AssociatedElementList of target LineSegment
 ```
 <lineSegment>
   <id>5</id>
+  ..
   <associatedElementList>
-    <point><id>3</id></point>
+    ..
+    <point><id>3</id></point>*
   </associatedElementList>
 </lineSegment>
 ```
@@ -42,7 +48,6 @@
 > Attributes
 * type : {targetCurve??|targetPolygon|targetArc}
 * locationType : inside/on/outside
-* targetElement : Info needed for target Element
 > HTML Structure
 ```
 <createPoint>
@@ -51,6 +56,7 @@
   <pointId>3</pointId>
   <locationType>inside</locationType>
   <targetElement>
+    <type>polygon</type>
     <id>4</id>
   </targetElement>
 </createPoint>
@@ -58,11 +64,20 @@
 > Update to Drawing Board
 3. In exterior/interior of angle
 > Attributes
+* type : targetAngle
+* locationType : interior|exterior
 * 
 > HTML Structure
 ```
 <createPoint>
-  <type>targetLineSegment</type>
+  <pointTitle>D</pointTitle>
+  <pointId>3</pointId>
+  <type>targetAngle</type>
+  <locationType>interior</locationType>
+  <targetElement>
+    <type>angle</type>
+    <id>4</id>
+  </targetElement>
 </createPoint>
 ```
 > Update to Drawing Board
@@ -72,7 +87,13 @@
 > HTML Structure
 ```
 <createPoint>
+  <pointTitle>D</pointTitle>
+  <pointId>3</pointId>
   <type>targetLineSegment</type>
+  <targetElement>
+    <type>angle</type>
+    <id>4</id>
+  </targetElement>
 </createPoint>
 ```
 > Update to Drawing Board
