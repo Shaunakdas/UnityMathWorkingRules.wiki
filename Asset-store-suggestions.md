@@ -1,6 +1,8 @@
 ## Animation
 ## Audio
 ## GUI
+### NGUI supported
+* Cartoon GUI [Example](https://assetstore.unity.com/packages/2d/gui/mobile-cartoon-gui-3-19157) ![Preview](https://d2ujflorbtfzji.cloudfront.net/key-image/d511c5bf-0691-4bcb-9e47-a83dad066a88.jpg)
 ## Input Management
 ## Integration
 ## Level Design
@@ -18,3 +20,4 @@
 2. [Beach Example](https://assetstore.unity.com/packages/2d/environments/free-2d-adventure-beach-background-82090)
 * Background with all separate sprite element [Example](https://assetstore.unity.com/packages/2d/environments/669-hq-backgrounds-hand-painted-bundle-81256) 
 * [Parallax Example](https://assetstore.unity.com/packages/2d/environments/2d-background-parallax-pack-53677)
+* [Day and night System](https://assetstore.unity.com/packages/2d/textures-materials/day-and-night-2d-environment-endless-land-94924)
