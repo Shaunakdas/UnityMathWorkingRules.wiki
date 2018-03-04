@@ -18,6 +18,7 @@
 * Cartoon GUI [Example](https://assetstore.unity.com/packages/2d/gui/mobile-cartoon-gui-3-19157) ![Preview](https://d2ujflorbtfzji.cloudfront.net/key-image/d511c5bf-0691-4bcb-9e47-a83dad066a88.jpg)
 ## Input Management
 * Touch Gesture [Example](https://assetstore.unity.com/packages/tools/input-management/fingers-touch-gestures-for-unity-41076)
+* Lean Touch+ [Example](https://assetstore.unity.com/packages/tools/input-management/lean-touch-72356)
 ## Integration
 ## Level Design
 ## Localization
