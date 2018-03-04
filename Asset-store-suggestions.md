@@ -17,6 +17,7 @@
 ## GUI
 * Graph Maker [Example](https://assetstore.unity.com/packages/tools/gui/graph-maker-11782)
 * Icon based health bar [Example](https://assetstore.unity.com/packages/tools/gui/icon-based-health-bars-49292)
+* Spiritual Power Meter [Example](https://assetstore.unity.com/packages/tools/gui/health-and-spiritual-power-meter-for-ngui-3-x-35984)
 ### NGUI supported
 * Cartoon GUI [Example](https://assetstore.unity.com/packages/2d/gui/mobile-cartoon-gui-3-19157) ![Preview](https://d2ujflorbtfzji.cloudfront.net/key-image/d511c5bf-0691-4bcb-9e47-a83dad066a88.jpg)
 ## Input Management
