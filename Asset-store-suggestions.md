@@ -4,6 +4,9 @@
 * Medieval Hero with indian music [example](https://assetstore.unity.com/packages/audio/ambient/fantasy/medieval-hero-fantasy-15904)
 * Ambient Music [example](https://assetstore.unity.com/packages/audio/ambient/fantasy/authentic-early-medieval-ages-ambient-34405)
 * Atmosphere Music Loop [Example](https://assetstore.unity.com/packages/audio/ambient/nature/atmospheric-sounds-pack-86358) 
+### Foley
+* Wood [Example](https://assetstore.unity.com/packages/audio/sound-fx/foley/wood-sound-effects-pack-2-106418)
+* Metal [Example](https://assetstore.unity.com/packages/audio/sound-fx/foley/metal-sound-effects-pack-2-106407)
 ## Character
 * Fantasy Heroes: Character Editor [Example](https://assetstore.unity.com/packages/2d/characters/fantasy-heroes-character-editor-pro-90592) ![Preview](https://d2ujflorbtfzji.cloudfront.net/key-image/1b3c9623-c59c-4f54-9462-d127d89fd2a8.jpg)
 ## GUI
