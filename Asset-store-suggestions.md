@@ -31,3 +31,8 @@
 * Background with all separate sprite element [Example](https://assetstore.unity.com/packages/2d/environments/669-hq-backgrounds-hand-painted-bundle-81256) 
 * [Parallax Example](https://assetstore.unity.com/packages/2d/environments/2d-background-parallax-pack-53677)
 * [Day and night System](https://assetstore.unity.com/packages/2d/textures-materials/day-and-night-2d-environment-endless-land-94924) ![Preview](https://d2ujflorbtfzji.cloudfront.net/key-image/8826eb11-d2d2-4755-817c-ffb32e139665.jpg)
+
+
+# Game Packs
+### Geometry Helpers
+* Connecting the dots [Example](https://assetstore.unity.com/packages/templates/packs/connect-the-dots-for-kids-21725)
