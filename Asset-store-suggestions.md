@@ -1,6 +1,8 @@
 ## Animation
 ## Audio
 * Village [Example](https://assetstore.unity.com/packages/audio/ambient/fantasy/in-the-village-music-pack-16253)
+* Medieval Hero with indian music [example](https://assetstore.unity.com/packages/audio/ambient/fantasy/medieval-hero-fantasy-15904)
+* Ambient Music [example](https://assetstore.unity.com/packages/audio/ambient/fantasy/authentic-early-medieval-ages-ambient-34405)
 ## GUI
 ### NGUI supported
 * Cartoon GUI [Example](https://assetstore.unity.com/packages/2d/gui/mobile-cartoon-gui-3-19157) ![Preview](https://d2ujflorbtfzji.cloudfront.net/key-image/d511c5bf-0691-4bcb-9e47-a83dad066a88.jpg)
