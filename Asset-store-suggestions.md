@@ -10,4 +10,4 @@
 ## Sprite Management
 ## Utilities
 ## Fonts
-* NGUI Font [Example](https://assetstore.unity.com/packages/2d/fonts/14ngui-fonts-9908)
+* NGUI Font [Example](https://assetstore.unity.com/packages/2d/fonts/14ngui-fonts-9908) . Look in Recommendations section on this link.
