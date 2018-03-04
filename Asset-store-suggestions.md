@@ -1,6 +1,6 @@
 ## Animation
 * 2D Follow Path [Example](https://assetstore.unity.com/packages/tools/animation/2d-follow-path-22355)
-
+* Free 2D Follow Path [Example](https://assetstore.unity.com/packages/tools/animation/node-follow-107587)
 ## Audio
 * Village [Example](https://assetstore.unity.com/packages/audio/ambient/fantasy/in-the-village-music-pack-16253)
 * Medieval Hero with indian music [example](https://assetstore.unity.com/packages/audio/ambient/fantasy/medieval-hero-fantasy-15904)
