@@ -3,9 +3,9 @@
 * Village [Example](https://assetstore.unity.com/packages/audio/ambient/fantasy/in-the-village-music-pack-16253)
 * Medieval Hero with indian music [example](https://assetstore.unity.com/packages/audio/ambient/fantasy/medieval-hero-fantasy-15904)
 * Ambient Music [example](https://assetstore.unity.com/packages/audio/ambient/fantasy/authentic-early-medieval-ages-ambient-34405)
-* Atmosphere Music Loop [Example](https://assetstore.unity.com/packages/audio/ambient/nature/atmospheric-sounds-pack-86358) ![Preview](https://d2ujflorbtfzji.cloudfront.net/key-image/1b3c9623-c59c-4f54-9462-d127d89fd2a8.jpg)
+* Atmosphere Music Loop [Example](https://assetstore.unity.com/packages/audio/ambient/nature/atmospheric-sounds-pack-86358) 
+* Fantasy Heroes: Character Editor [Example](https://assetstore.unity.com/packages/2d/characters/fantasy-heroes-character-editor-pro-90592) ![Preview](https://d2ujflorbtfzji.cloudfront.net/key-image/1b3c9623-c59c-4f54-9462-d127d89fd2a8.jpg)
 ## Character
-* Fantasy Heroes: Character Editor [Example](https://assetstore.unity.com/packages/2d/characters/fantasy-heroes-character-editor-pro-90592)
 ## GUI
 ### NGUI supported
 * Cartoon GUI [Example](https://assetstore.unity.com/packages/2d/gui/mobile-cartoon-gui-3-19157) ![Preview](https://d2ujflorbtfzji.cloudfront.net/key-image/d511c5bf-0691-4bcb-9e47-a83dad066a88.jpg)
