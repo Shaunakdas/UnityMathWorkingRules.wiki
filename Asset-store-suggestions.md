@@ -16,6 +16,7 @@
 * Fantasy Heroes: Character Editor [Example](https://assetstore.unity.com/packages/2d/characters/fantasy-heroes-character-editor-pro-90592) ![Preview](https://d2ujflorbtfzji.cloudfront.net/key-image/1b3c9623-c59c-4f54-9462-d127d89fd2a8.jpg)
 ## GUI
 * Graph Maker [Example](https://assetstore.unity.com/packages/tools/gui/graph-maker-11782)
+* Icon based health bar [Example](https://assetstore.unity.com/packages/tools/gui/icon-based-health-bars-49292)
 ### NGUI supported
 * Cartoon GUI [Example](https://assetstore.unity.com/packages/2d/gui/mobile-cartoon-gui-3-19157) ![Preview](https://d2ujflorbtfzji.cloudfront.net/key-image/d511c5bf-0691-4bcb-9e47-a83dad066a88.jpg)
 ## Input Management
