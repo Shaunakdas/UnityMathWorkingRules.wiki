@@ -3,3 +3,4 @@
 ## Elevate
 ## Peak
 ## Candy Crush Saga
+## Lumosity
