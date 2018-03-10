@@ -52,7 +52,10 @@ _ | _ | 3 | Closing | _ | 1,1 | 0,0 | 5 | Position
 _ | _ | 2 | Shaking | 26 | 1,1 | 1,1 | 3 | AngleX
 _ | _ | 3 | Closing | _ | 1,1 | 1,1 | 3 | Scale + Position
 
-
+##### Enemy
+##### Tutorial Finger
+* Arrow to help user click on button
+* Finger gesture to help user drag or free hand click.
 
 ### Audio
 #### Short Audio trigger
