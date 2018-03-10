@@ -35,7 +35,23 @@
 > Colour : Green
 
 > Loading Bar : Straight Line
+* Left ScoreBoard : Settings
 #### Foreground
-* Logo
+##### Tutor Girl
+* Animation
+* Animation Sequence
+1. Shadow comes up
 ### Audio
-1. Start : 3 sec
+#### Short Audio trigger
+1. Start : 1 sec
+2. Button Press
+3. Tutor pop-up 0.5 sec
+4. Enemy pop-up 0.5 sec
+5. Chat Pop-up 0.5 sec
+#### Long Audio trigger
+1. During normal standing
+> Content: chill music(folk) - flute,etc
+2. During defending
+> Content : low music and stressful tone. Lots of drums
+3. During attack
+> Content : high music and stressful tone. 
