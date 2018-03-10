@@ -20,9 +20,12 @@
 ## Tutorial Screen
 ### Visual
 #### Background
-* Game Playground.
+* Game Playground.Field which can be mnoved around. Isometric View.
 #### UI
-* 
+* Right ScoreBoard
+1. Coin (Out of 750)
+> Colour : Yellow
+> Loaidng Bar : Straight Line
 #### Foreground
 * Logo
 ### Audio
