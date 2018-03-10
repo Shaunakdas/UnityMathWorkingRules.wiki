@@ -38,7 +38,7 @@
 * Left ScoreBoard : Settings
 #### Foreground
 ##### Tutor Girl
-* Animation
+* Image description
 * Animation Sequence
 1. Shadow comes up
 ### Audio
