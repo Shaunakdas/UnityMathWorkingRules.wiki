@@ -39,3 +39,6 @@ This wiki is divided into following parts:-
 5. Setup Score Values
 4. Post Trigger Correct/Incorrect Check
 5. Animation
+
+## Research on famous Games
+* [Link](https://github.com/Shaunakdas/UnityMathWorkingRules/wiki/Games-Research-List)
