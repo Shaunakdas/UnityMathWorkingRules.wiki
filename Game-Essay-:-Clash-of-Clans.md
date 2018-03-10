@@ -40,7 +40,14 @@
 ##### Tutor Girl
 * Image description
 * Animation Sequence
-1. Shadow comes up
+
+No. | Title | State# | State Title | Start Buffer | Start Pos | End Pos | Time
+--- | --- | --- | --- | --- | --- | --- | --- |
+1 | Shadow | 1 | Rise | 0 | 0,0 | 1,1 | 3 |
+_  |  - | 2 | Shaking | 3 | 1,1 | 1,1 | 15 |
+1 | 2 | 3 | 
+
+
 ### Audio
 #### Short Audio trigger
 1. Start : 1 sec
