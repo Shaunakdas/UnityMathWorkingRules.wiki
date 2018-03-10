@@ -1,5 +1,8 @@
+## Game Template
+* [Link for summary](https://github.com/Shaunakdas/UnityMathWorkingRules/wiki/Game-Essay-Template)
 ## Clash of Clans
 * [Link](https://play.google.com/store/apps/details?id=com.supercell.clashofclans&hl=en)
+* [Summary](https://github.com/Shaunakdas/UnityMathWorkingRules/wiki/Game-Essay-:-Clash-of-Clans)
 ## Clash Royale
 * [Link](https://play.google.com/store/apps/details?id=com.supercell.clashroyale&hl=en)
 ## Elevate
