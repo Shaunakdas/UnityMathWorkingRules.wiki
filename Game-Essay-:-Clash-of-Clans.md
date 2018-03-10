@@ -20,12 +20,21 @@
 ## Tutorial Screen
 ### Visual
 #### Background
-* Game Playground.Field which can be mnoved around. Isometric View.
+* Game Playground.Field which can be moved around. Isometric View.
 #### UI
 * Right ScoreBoard
 1. Coin (Out of 750)
 > Colour : Yellow
-> Loaidng Bar : Straight Line
+
+> Loading Bar : Straight Line
+2. Elixir (Out of 750)
+> Colour : Blue
+
+> Loading Bar : Straight Line
+2. Diamond (Out of 500)
+> Colour : Green
+
+> Loading Bar : Straight Line
 #### Foreground
 * Logo
 ### Audio
