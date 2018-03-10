@@ -41,12 +41,15 @@
 * Image description
 * Animation Sequence
 
-No. | Title | State# | State Title | Start Buffer | Start Pos | End Pos | Time
---- | --- | --- | --- | --- | --- | --- | --- |
-1 | Shadow | 1 | Rise | 0 | 0,0 | 1,1 | 3 |
-_ | _ | 2 | Shaking | 3 | 1,1 | 1,1 | 15 |
-2 | Girl | 1 | Rise | 2 | 0,0 | 1,1 | 3 |
-_ | _ | 2 | Shaking | 3 | 1,1 | 1,1 | 15 |
+No. | Title | State# | State Title | Start Buffer | Start Pos | End Pos | Time | Type
+--- | --- | --- | --- | --- | --- | --- | --- | --- |
+1 | Shadow | 1 | Rise | 0 | 0,0 | 1,1 | 3 | Position
+_ | _ | 2 | Shaking | 3 | 1,1 | 1,1 | 15 | AngleX
+2 | Girl | 1 | Rise | 2 | 0,0 | 1,1 | 5 | Position
+_ | _ | 2 | Shaking | 7 | 1,1 | 1,1 | 10 | AngleX
+3 | Chat Popup | 1 | Rise | 17 | Mouth | 1,1 | 9 | Scale + Position
+_ | _ | 2 | Shaking | 26 | 1,1 | 1,1 | 3 | AngleX
+
 
 
 ### Audio
