@@ -10,6 +10,7 @@
 ## Peak
 * [Link](https://play.google.com/store/apps/details?id=com.brainbow.peak.app&hl=en)
 ## Candy Crush Saga
+* [Edit](https://github.com/Shaunakdas/UnityMathWorkingRules/wiki/Game-Essay-:-Candy-Crush-Saga)
 * [Link](https://play.google.com/store/apps/details?id=com.king.candycrushsaga&hl=en)
 ## Lumosity
 * [Link](https://play.google.com/store/apps/details?id=com.lumoslabs.lumosity&hl=en)
