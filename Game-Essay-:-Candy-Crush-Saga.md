@@ -2,17 +2,37 @@
 ## Splash Screen
 ### Visual
 #### Background
+* Color: Orange
 #### Foreground
+* Logo (King)
 ### Audio
-1. Start : 3 sec
+1. None
 ## Loading Screen
 ### Visual
 #### Background
+* color: blue
+#### Foreground
+1. Logo with Name hanging from a rope
+2. Loading Text
+3. Pink Badge with a general fact regarding the game(Did you know?) and cartoon character.
+### Audio
+1. None
+## Start Page
+### Visual
+#### Background
+* Cartoon image of a mountain landscape filled with cadies
 #### Foreground
 1. Logo with Name
-* Animation: Loading Animation
+> StartAnimation: Coming down from top
+2. Play Button : pink
+> IdleAnimation: Size Scale (up and down)
+3. Login(with fb) Button: Blue
+> IdleAnimation: Size Scale (up and down)
+4. Girl Cartoon at the bottom
+> IdleAnimation: Hands moving
+5. Settings Button 
 ### Audio
-1. Start : 1 sec
+1. Normal music (& low)
 ## Tutorial Screen
 ### Visual
 #### Background
