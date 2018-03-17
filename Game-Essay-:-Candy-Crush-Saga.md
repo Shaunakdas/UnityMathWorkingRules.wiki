@@ -36,7 +36,11 @@
 ## Tutorial Screen
 ### Visual
 #### Background
-* Game Playground.Field which can be moved around. Isometric View.
+* Home Landscape
+#### Candy Board
+* Translucent background : Blue
+* Candy Grid
+> Tutorial: required candies are given light blue background.
 #### UI
 * Right ScoreBoard
 1. Coin (Out of 750)
