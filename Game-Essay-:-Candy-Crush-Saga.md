@@ -49,13 +49,17 @@
 > Loading Bar : Straight Line
 
 #### Foreground
-##### Tutor Girl
+##### Tutor Boy
 * Image description
+> Boy in suit: hands fixed at one hinge, other end moving on desired points.
+> White screen filter: full screen
 * Animation Sequence
 
 No. | Title | State# | State Title | Start Buffer | Start Pos | End Pos | Time | Type
 --- | --- | --- | --- | --- | --- | --- | --- | --- |
-1 | Shadow | 1 | Rise | 0 | 0,0 | 1,1 | 3 | Position
+1 | Boy | 1 | Arrive | 0 | 0,0 | 1,1 | 12 | Position
+_ | _ | 2 | Shake | 13 | 0,0 | 1,1 | 40 | Position
+_ | _ | 3 | Going back | _ | 0,0 | 1,1 | 17 | Position
 
 ##### Enemy
 ##### Tutorial Finger
