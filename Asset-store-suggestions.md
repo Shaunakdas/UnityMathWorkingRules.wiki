@@ -46,4 +46,4 @@
 ### Geometry Helpers
 * Connecting the dots [Example](https://assetstore.unity.com/packages/templates/packs/connect-the-dots-for-kids-21725)
 ### Candy Crush 
-* Jelly Garden [3 Match Game](https://assetstore.unity.com/packages/templates/packs/match-3-jelly-garden-complete-project-43260)
+* Jelly Garden [3 Match Game](https://assetstore.unity.com/packages/templates/packs/match-3-jelly-garden-complete-project-43260) [Download Link](https://magnetdl.unblocked.mx/file/2144525/unity-asset-jelly-garden-match-3-complete-project-editor-akd/)
