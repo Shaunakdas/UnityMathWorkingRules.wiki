@@ -3,9 +3,14 @@
 ### Menu Play
 * Before starting any game, this comes up.
 #### Design Changes
-* Background image changes: Boost section removal and Taret section for text height increase.
+* Background image changes: Boost section removal and Target section for text height increase.
+#### Coding Changes
+1. Trigger Point
+2. Level Count
+3. Play Button event
+4. Target Description Text
 ### Menu Complete
-* After game is finished, this comes up.
+* After the game is finished, this comes up.
 #### Design Changes
 #### Coding Changes
 1. Trigger Point
