@@ -59,6 +59,9 @@
 ### Lower ScoreHead(Level/Canvas/BottomPanel)
 #### Coding Changes
 1. Level
+### Game Background(Level/CanvasBack)
+#### Design Changes
+1. Background
 ### 
 
 # Resources to study
