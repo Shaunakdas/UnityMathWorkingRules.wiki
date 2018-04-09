@@ -42,6 +42,10 @@
 #### Coding Changes
 1. Text
 2. Trigger
+### Good Exclaimations(Level/Canvas/gratzWord2)
+#### Design Changes
+#### Coding Changes
+1. Trigger
 ## During Game(Level/)
 ### Upper ScoreHead(Level/Canvas/Panel)
 #### Coding Changes
