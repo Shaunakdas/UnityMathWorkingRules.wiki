@@ -18,3 +18,15 @@
 3. Level Count
 4. Score and Best Score
 5. Next Button event
+### Menu Pause
+#### Coding Changes
+1. Trigger Point
+### Menu Failed
+#### Coding Changes
+1. Trigger Point
+2. Again Point
+3. star Count
+4. Score and Best Score
+5. Next Button event
+6. Target Description(2)
+7. Target Check Flags(2)
