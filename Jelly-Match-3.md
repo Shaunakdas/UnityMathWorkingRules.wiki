@@ -30,8 +30,28 @@
 5. Next Button event
 6. Target Description(2)
 7. Target Check Flags(2)
+### Pre Play(Level/Canvas/PrePlay)
+#### Design Changes
+1. Cloud
+#### Coding Changes
+1. Target Description
+2. Trigger
+### Pre Complete Banner(Level/Canvas/PreCompleteBanner)
+#### Design Changes
+1. Image -> Text
+#### Coding Changes
+1. Text
+2. Trigger
 ## During Game(Level/)
-### Upper 
+### Upper ScoreHead(Level/Canvas/Panel)
+#### Coding Changes
+1. Score and Total Score
+2. Lives Count
+3. star Count
+### Lower ScoreHead(Level/Canvas/BottomPanel)
+#### Coding Changes
+1. Level
+### 
 
 # Resources to study
 * Canvas
