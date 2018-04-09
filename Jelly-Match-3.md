@@ -42,6 +42,10 @@
 #### Coding Changes
 1. Text
 2. Trigger
+### Score Pop-up(Level/CanvasScore/PopupScores)
+#### Design Changes
+#### Coding Changes
+1. Trigger
 ### Good Exclaimations(Level/Canvas/gratzWord2)
 #### Design Changes
 #### Coding Changes
