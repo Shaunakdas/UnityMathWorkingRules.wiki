@@ -1,5 +1,5 @@
 # Elements
-## Pop-ups
+## Pop-ups(CanvasGlobal/)
 ### Menu Play
 * Before starting any game, this comes up.
 #### Design Changes
@@ -30,3 +30,10 @@
 5. Next Button event
 6. Target Description(2)
 7. Target Check Flags(2)
+## During Game(Level/)
+### Upper 
+
+# Resources to study
+* Canvas
+* Canvas Scaler
+* Graphic Raycaster
