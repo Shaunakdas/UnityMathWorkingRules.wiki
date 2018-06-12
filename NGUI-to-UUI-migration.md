@@ -16,6 +16,11 @@
 4.2.4.2 Writing replacement for EventDelegate(UIButton.click)
 4.2.5 method_4.1("CenterContentScrollViewPF")
 4.2.6 Updating Line.generateElementGO
+4.2.6.1 method_4.1("LatexTextLinePF")
+4.2.6.2.1 Replacement of GetComponent<UILabel>
+4.2.6.2.2 Replacement of GetComponent<TEXDrawNGUI>
+4.2.6.2.3 Modification of BasicGOOperation.setText
+4.2.6.2 method_4.1("TableLinePF")
 ```
 ## Test ScreenPlay
 ```
