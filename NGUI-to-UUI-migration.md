@@ -21,6 +21,7 @@
 4.2.6.2.2 Replacement of GetComponent<TEXDrawNGUI>
 4.2.6.2.3 Modification of BasicGOOperation.setText
 4.2.6.2 method_4.1("TableLinePF")
+4.2.6.2 method_4.1("SelectBtnCellPF")
 ```
 ## Test ScreenPlay
 ```
