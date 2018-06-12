@@ -17,3 +17,22 @@
 4.2.5 method_4.1("CenterContentScrollViewPF")
 4.2.6 Updating Line.generateElementGO
 ```
+## Test ScreenPlay
+```
+<body code='working-rule-for-comparing-multiple-numbers'>
+    <!-- 04 comparing-numbers -->
+    <p type='comprehension' align='vertical'>
+      <line type='text' locationType='top'> Compare following numbers \n 250115, 2496, 255006 </line>
+    </p>
+    <p type='question_step' align='vertical' correctType='single_correct'>
+      <line type='text' locationType='top'>In the remaining 2 numbers, find the largest digit where 2 numbers differ</line>
+      <line type='post_submit_text'>Now we know digit at the thousands place of 255006 is greater than 250105</line>
+      <line type='text'>250105 and 255006</line>
+      <line type='table'>
+        <trow>
+          <tcell type='selectable_button' answer='0'>2</tcell>
+        </trow>
+      </line>
+    </p>
+  </body>
+```
