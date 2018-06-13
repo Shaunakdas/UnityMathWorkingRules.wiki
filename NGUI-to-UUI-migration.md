@@ -44,9 +44,13 @@
 ```
 
 # Steps to integrate NGUI and UUI
-1. Jelly 3 unityPackage addition to git
-2. NGUI Background Images Removal/Transparent setting
-3. NGUI Screen size fitting
-4. NGUI and Canvas Layer UI Layer Ordering
-5. Animation Sequencing
-6. Jelly Animation Triggers Class
+### Jelly 3 unityPackage addition to git
+### NGUI Background Images Removal/Transparent setting
+* Prefabs List
+1. ComprehensionBodyPF : `self` and `self->BG - Stripes`
+2. ComprehensionParaPF : `self` and `self->BG - Stripes`
+3. QuestionStepParaPF : `self` and `self->BG - Stripes`
+### NGUI Screen size fitting
+### NGUI and Canvas Layer UI Layer Ordering
+### Animation Sequencing
+### Jelly Animation Triggers Class
