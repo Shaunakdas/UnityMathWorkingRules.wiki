@@ -48,4 +48,5 @@
 2. NGUI Background Images Removal/Transparent setting
 3. NGUI Screen size fitting
 4. NGUI and Canvas Layer UI Layer Ordering
-5. Animation Trigger
+5. Animation Sequencing
+6. Jelly Animation Triggers Class
