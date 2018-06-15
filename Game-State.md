@@ -37,6 +37,9 @@
 ### OpenLevel
 #### Arguments: 
 #### StateChanges: 
+* score -> 0
+* lives -> 0
+* stars -> 0
 * optionIndex -> 0
 * stepIndex -> 0
 * sectionIndex -> 0
