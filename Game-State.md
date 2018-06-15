@@ -12,9 +12,9 @@
 * optionTime, maxOptionTime
 * sectionTime, maxSectionTime
 * levelTime, maxLevelTime
-* 
-* 
-* 
+* option
+* step
+* section
 * 
 * 
 * 
@@ -36,3 +36,14 @@
 * NextLevel
 * LevelFailed
 * 
+## Screens
+* GameMap
+* Level
+* MenuPlay
+* MenuPause
+* MenuComplete
+* MenuFail
+* CorrectAnimation
+* IncorrectAnimation
+* CorrectionAnimation
+* SectionComplete
