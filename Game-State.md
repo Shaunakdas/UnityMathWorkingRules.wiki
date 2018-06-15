@@ -19,22 +19,34 @@
 * 
 * 
 ## Actions
-* OpenMenuPlay
-* CloseMenuPlay
-* ExitLevel
-* OpenLevel
-* ClosePause
-* OpenPause
-* OptionAnsweredCorrectly
-* OptionAnsweredIncorrectly
-* ContinueLevel
-* SectionCompleted
-* NextSection
-* DisplayCorrection
-* ContinueLevel
-* LevelCompleted
-* NextLevel
-* LevelFailed
+### OpenMenuPlay
+#### Arguments: 
+* int levelId
+#### StateChanges: 
+* dialog -> MENU_PLAY
+* level -> levelId
+#### Triggers: 
+* setDialog()
+### CloseMenuPlay
+#### StateChanges: 
+* level -> null
+* dialog -> null
+#### Triggers: 
+* setDialog()
+### ExitLevel
+### OpenLevel
+### ClosePause
+### OpenPause
+### OptionAnsweredCorrectly
+### OptionAnsweredIncorrectly
+### ContinueLevel
+### SectionCompleted
+### NextSection
+### DisplayCorrection
+### ContinueLevel
+### LevelCompleted
+### NextLevel
+### LevelFailed
 * 
 ## Screens
 * GameMap
