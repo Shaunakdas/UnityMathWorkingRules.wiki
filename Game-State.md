@@ -51,8 +51,15 @@
 > screen -> LEVEL
 * setDialog(null)
 > dialog -> null
-### ClosePause
 ### OpenPause
+#### StateChanges:
+#### Triggers: 
+* pause(optionTime)
+* pause(sectionTime)
+* pause(levelTime)
+* setDialog(MENU_PAUSE)
+> dialog -> MENU_PAUSE
+### ClosePause
 ### OptionAnsweredCorrectly
 ### OptionAnsweredIncorrectly
 ### ContinueLevel
