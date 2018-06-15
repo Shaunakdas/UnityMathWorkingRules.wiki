@@ -12,9 +12,9 @@
 * optionTime, maxOptionTime
 * sectionTime, maxSectionTime
 * levelTime, maxLevelTime
-* option
-* step
-* section
+* optionIndex
+* stepIndex
+* sectionIndex
 * 
 * 
 * 
@@ -37,13 +37,17 @@
 ### OpenLevel
 #### Arguments: 
 #### StateChanges: 
-* level -> levelId
+* optionIndex -> 0
+* stepIndex -> 0
+* sectionIndex -> 0
 #### Triggers: 
 * start(optionTime)
 * start(sectionTime)
 * start(levelTime)
-* setDialog(MENU_PLAY)
-> dialog -> MENU_PLAY
+* setScreen(LEVEL)
+> screen -> LEVEL
+* setDialog(null)
+> dialog -> null
 ### ClosePause
 ### OpenPause
 ### OptionAnsweredCorrectly
