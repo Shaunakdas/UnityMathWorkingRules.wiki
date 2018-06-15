@@ -23,16 +23,16 @@
 #### Arguments: 
 * int levelId
 #### StateChanges: 
-* dialog -> MENU_PLAY
 * level -> levelId
 #### Triggers: 
-* setDialog()
+* setDialog(MENU_PLAY)
+> dialog -> MENU_PLAY
 ### CloseMenuPlay
 #### StateChanges: 
 * level -> null
-* dialog -> null
 #### Triggers: 
-* setDialog()
+* setDialog(null)
+> dialog -> null
 ### ExitLevel
 ### OpenLevel
 ### ClosePause
