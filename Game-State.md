@@ -35,6 +35,15 @@
 > dialog -> null
 ### ExitLevel
 ### OpenLevel
+#### Arguments: 
+#### StateChanges: 
+* level -> levelId
+#### Triggers: 
+* start(optionTime)
+* start(sectionTime)
+* start(levelTime)
+* setDialog(MENU_PLAY)
+> dialog -> MENU_PLAY
 ### ClosePause
 ### OpenPause
 ### OptionAnsweredCorrectly
