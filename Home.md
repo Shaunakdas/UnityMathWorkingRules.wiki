@@ -42,3 +42,9 @@ This wiki is divided into following parts:-
 
 ## Research on famous Games
 * [Link](https://github.com/Shaunakdas/UnityMathWorkingRules/wiki/Games-Research-List)
+
+## NGUI to UUI Integration
+* [Link](https://github.com/Shaunakdas/UnityMathWorkingRules/wiki/NGUI-to-UUI-migration)
+
+## Event Flow
+* [State and Actions]
