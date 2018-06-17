@@ -103,13 +103,15 @@
 #### Triggers: 
 * setScoreDisplay()
 * animateScoreChange(livesLoss, optionLocation)
-### ContinueLevel
+### NextStep
 #### StateChanges:
 * optionIndex -> null
 * optiontime -> 0
+* stepTime -> 0
 * stepIndex -> stepIndex+1
 #### Triggers: 
 * resume(optionTime)
+* resume(stepTime)
 ### SectionCompleted
 #### StateChanges:
 * optiontime -> 0
@@ -119,13 +121,51 @@
 #### Triggers: 
 * pause(optionTime)
 * pause(sectionTime)
+* pause(stepTime)
 ### NextSection
+#### StateChanges:
+* optiontime -> 0
+* stepTime -> 0
+* sectionTime -> 0
+* optionIndex -> 0
+* stepIndex -> 0
+* sectionIndex = sectionIndex+1
+#### Triggers: 
+* resume(optionTime)
+* resume(stepTime)
+* resume(sectionTime)
 ### DisplayCorrection
-### ContinueLevel
 ### LevelCompleted
+#### StateChanges: 
+* score -> 0
+* lives -> 0
+* stars -> 0
+* optionIndex -> 0
+* stepIndex -> 0
+* sectionIndex -> 0
+#### Triggers: 
+* setScreen(null)
+> screen -> null
+* setDialog(MENU_COMPLETE)
+> dialog -> MENU_COMPLETE
+* pause(optionTime)
+* pause(sectionTime)
+* pause(levelTime)
+* triggerServerCall()
 ### NextLevel
 ### LevelFailed
-* 
+#### StateChanges: 
+* lives -> null
+* optionIndex -> null
+* stepIndex -> null
+* sectionIndex -> null
+#### Triggers: 
+* setDialog(MENU_FAILED)
+> dialog -> MENU_FAILED
+* pause(optionTime)
+* pause(sectionTime)
+* pause(levelTime)
+* triggerServerCall()
 ## Screens
 * GameMap
 * Level
