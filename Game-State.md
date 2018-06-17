@@ -55,8 +55,13 @@
 * optionIndex -> 0
 * stepIndex -> 0
 * sectionIndex -> 0
+* optionTime -> 0
+* stepTime -> 0
+* sectionTime -> 0
+* levelTime -> 0
 #### Triggers: 
 * resume(optionTime)
+* resume(stepTime)
 * resume(sectionTime)
 * resume(levelTime)
 * setScreen(LEVEL)
@@ -68,6 +73,7 @@
 #### Triggers: 
 * pause(optionTime)
 * pause(sectionTime)
+* pause(stepTime)
 * pause(levelTime)
 * setDialog(MENU_PAUSE)
 > dialog -> MENU_PAUSE
@@ -77,6 +83,7 @@
 * resume(optionTime)
 * resume(sectionTime)
 * resume(levelTime)
+* resume(stepTime)
 * setDialog(null)
 > dialog -> null
 ### OptionAnsweredCorrectly
