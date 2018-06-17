@@ -55,9 +55,9 @@
 * stepIndex -> 0
 * sectionIndex -> 0
 #### Triggers: 
-* start(optionTime)
-* start(sectionTime)
-* start(levelTime)
+* resume(optionTime)
+* resume(sectionTime)
+* resume(levelTime)
 * setScreen(LEVEL)
 > screen -> LEVEL
 * setDialog(null)
@@ -71,7 +71,21 @@
 * setDialog(MENU_PAUSE)
 > dialog -> MENU_PAUSE
 ### ClosePause
+#### StateChanges:
+#### Triggers: 
+* resume(optionTime)
+* resume(sectionTime)
+* resume(levelTime)
+* setDialog(null)
+> dialog -> null
 ### OptionAnsweredCorrectly
+#### Arguments: 
+* vetor2: optionLocation
+* int: scoreChange
+> Think of method to trigger with scoreChange as argument
+#### Triggers: 
+* setScoreDisplay()
+* animateScoreChange(scoreChange, optionLocation)
 ### OptionAnsweredIncorrectly
 ### ContinueLevel
 ### SectionCompleted
