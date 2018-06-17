@@ -3,6 +3,7 @@
 * action
 * dialog
 * level
+* nextLevel
 * score,maxScore
 * target
 * lives
@@ -152,6 +153,7 @@
 * pause(sectionTime)
 * pause(levelTime)
 * triggerServerCall()
+> get nextLevel in return
 ### NextLevel
 ### LevelFailed
 #### StateChanges: 
@@ -166,6 +168,7 @@
 * pause(sectionTime)
 * pause(levelTime)
 * triggerServerCall()
+> get nextLevel in return
 ## Screens
 * GameMap
 * Level
