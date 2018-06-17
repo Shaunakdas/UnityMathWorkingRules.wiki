@@ -29,11 +29,22 @@
 > dialog -> MENU_PLAY
 ### CloseMenuPlay
 #### StateChanges: 
-* level -> null
 #### Triggers: 
+* setLevel(null)
+> level -> null
+### ExitLevel
+#### StateChanges: 
+* score -> 0
+* lives -> 0
+* stars -> 0
+* optionIndex -> 0
+* stepIndex -> 0
+* sectionIndex -> 0
+#### Triggers: 
+* setScreen(null)
+> screen -> null
 * setDialog(null)
 > dialog -> null
-### ExitLevel
 ### OpenLevel
 #### Arguments: 
 #### StateChanges: 
