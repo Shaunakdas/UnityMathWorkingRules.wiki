@@ -79,16 +79,46 @@
 * setDialog(null)
 > dialog -> null
 ### OptionAnsweredCorrectly
+#### StateChanges:
+* score -> score+scoreChange
+* optionIndex -> attemptedOptionIndex
 #### Arguments: 
+* int: attemptedOptionIndex
 * vetor2: optionLocation
 * int: scoreChange
 > Think of method to trigger with scoreChange as argument
 #### Triggers: 
 * setScoreDisplay()
 * animateScoreChange(scoreChange, optionLocation)
+* setStar()
+> set star based on score.
 ### OptionAnsweredIncorrectly
+#### StateChanges:
+* lives -> lives - livesLoss
+* optionIndex -> attemptedOptionIndex
+#### Arguments: 
+* int: attemptedOptionIndex
+* vetor2: optionLocation
+* int: livesLoss
+#### Triggers: 
+* setScoreDisplay()
+* animateScoreChange(livesLoss, optionLocation)
 ### ContinueLevel
+#### StateChanges:
+* optionIndex -> null
+* optiontime -> 0
+* stepIndex -> stepIndex+1
+#### Triggers: 
+* resume(optionTime)
 ### SectionCompleted
+#### StateChanges:
+* optiontime -> 0
+* stepTime -> 0
+* optionIndex -> null
+* stepIndex -> null
+#### Triggers: 
+* pause(optionTime)
+* pause(sectionTime)
 ### NextSection
 ### DisplayCorrection
 ### ContinueLevel
@@ -107,3 +137,11 @@
 * IncorrectAnimation
 * CorrectionAnimation
 * SectionComplete
+
+## Methods 
+* bool nextStepPresent()
+> return (step < Data.getSection(section).getStepCount())
+* bool nextSectionPresent()
+> return (section < Data.getSectionCount())
+* bool levelFailed()
+> lives <= 0 
