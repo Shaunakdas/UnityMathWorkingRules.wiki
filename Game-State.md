@@ -162,6 +162,8 @@
 * triggerServerCall()
 > get nextLevel in return
 ### NextLevel
+#### StateChanges: 
+* levelTime -> null
 ### LevelFailed
 #### StateChanges: 
 * lives -> null
