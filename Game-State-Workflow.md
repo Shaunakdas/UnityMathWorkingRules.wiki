@@ -22,3 +22,5 @@
 * Check if we need to keep 2 copies of score.
 * Check where to keep correct animation trigger
 * How to increase score display
+## Audio Trigger
+* All audio Trigger
