@@ -1,4 +1,6 @@
 # Commits Logs
+## Logs
+* Log Flags
 ## Dialogs
 * write trigger methods for all dialogs
 * Check for existing dialog components change triggering methods
@@ -9,6 +11,7 @@
 * Action Methods(public)
 * Where to place Action Methods trigger in HTMLParser
 * Bind action methods to each buttons in dialog
+* Log in action methods
 ## API Call
 * Updating Data based on server response GetAPI(level)
 * Get nextLevel based on PostAttempt()
