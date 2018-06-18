@@ -1,6 +1,9 @@
 # Commits Logs
 ## Logs
 * Log Flags
+> File Name, timestamp(datetime), 
+> Filtering
+* [Link](https://gist.github.com/koldev/d439741099a6a120a261)
 ## Dialogs
 * write trigger methods for all dialogs
 * Check for existing dialog components change triggering methods
