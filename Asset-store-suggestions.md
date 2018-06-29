@@ -3,6 +3,7 @@
 * Free 2D Follow Path [Example](https://assetstore.unity.com/packages/tools/animation/node-follow-107587)
 * Camera Shake [Example](https://assetstore.unity.com/packages/tools/animation/camera-shake-3563)
 * free Camera Shake [Example](https://assetstore.unity.com/packages/tools/camera/ez-camera-shake-33148)
+* 2d arrow 
 ## Audio
 * Village [Example](https://assetstore.unity.com/packages/audio/ambient/fantasy/in-the-village-music-pack-16253)
 * Medieval Hero with indian music [example](https://assetstore.unity.com/packages/audio/ambient/fantasy/medieval-hero-fantasy-15904)
@@ -47,3 +48,4 @@
 * Connecting the dots [Example](https://assetstore.unity.com/packages/templates/packs/connect-the-dots-for-kids-21725)
 ### Candy Crush 
 * Jelly Garden [3 Match Game](https://assetstore.unity.com/packages/templates/packs/match-3-jelly-garden-complete-project-43260) [Download Link](https://magnetdl.unblocked.mx/file/2144525/unity-asset-jelly-garden-match-3-complete-project-editor-akd/)
+* 2d arrow pack [Archery](https://assetstore.unity.com/packages/templates/systems/2d-archery-102225)
