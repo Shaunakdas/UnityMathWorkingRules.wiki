@@ -39,6 +39,25 @@ CamFollow.SetFollowing(true);
 character.Running(true);
 ```
 > Start Character walking using StartRunning() method. This triggers isRunning Animation in Character and starts walking with "velocity" parameter as speed
+### RandomSpawner.Start ()
+* Start Spawning Recusive Method
+```
+[Tooltip("Object variants that will spawned")]
+public GameObject[] Object;
+[Tooltip("Spawn point where object spawned")]
+public Transform SpawnPoint;
+[Tooltip("Interval each spawn")]
+public float Interval;
+[Tooltip("Y offset minimum (bottom) for the object that spawned")]
+public Vector2 OffsetMin;
+[Tooltip("Y offset maximum (up) for the object that spawned")]
+public Vector2 OffsetMax;
+```
+> Variables and their meaning
+```
+IEnumerator Spawning()
+```
+> Spawn randomly
 ### GameController.StopSpawning()
 * Stop Spawning objects
 ### GameController.ClearGame()
