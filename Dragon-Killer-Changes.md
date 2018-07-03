@@ -1,4 +1,5 @@
 ## Timeline
+### GameController.Awake()
 ### GameController.UpdatePlayer()
 ### GameController.StartGame()
 ### GameController.StopSpawning()
