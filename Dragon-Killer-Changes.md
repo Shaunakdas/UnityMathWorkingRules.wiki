@@ -78,6 +78,10 @@ GameController.Instance.Character.Running(false)
 * Programmatically fix user's angle of sending
 * Programmatically fix entry of dragon
 * Programmatically fix the position of the dragon
+```
+Enemy.StartRunning()
+Enemy.StopRunning()
+```
 * Prevent dragon to breath fire
 * 
 ## Triggering Methods requirement
