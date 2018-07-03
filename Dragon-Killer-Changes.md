@@ -90,6 +90,9 @@ Enemy.StopRunning()
 ## Triggering Methods requirement
 * Dragon Breath fire
 * Decouple Camera from Player
+```
+ GameController.Instance.CamFollow.SetFollowing(true);
+```
 * Do not kill on perfect hit
 * Kill Dragon Animation
 ```
