@@ -3,6 +3,15 @@
 * `InfinitySpawner spwnr = (InfinitySpawner)FindObjectOfType(typeof(InfinitySpawner));`
 > We want to know how much variants of environment and randomized it. We store the random value in `iLevelVariation`
 ### GameController.UpdatePlayer()
+```
+Player = GameObject.FindGameObjectWithTag("Player");
+character = Player.GetComponent<Character>();
+```
+> Set Character Component which holds reference to all the child component of Player Gameobject
+```
+CamFollow.enabled = true;
+```
+> Set CameraFollow singleton to enabled
 ### GameController.StartGame()
 ### GameController.StopSpawning()
 * Stop Spawning objects
