@@ -12,6 +12,7 @@
 ### GameController.PlayerAttack()
 ### GameController.GetLevelVariationIndex()
 ## Changes Tasks
+
 * Stop User
 * Programmatically send spear to a fixed location
 * Programmatically fix user's angle of sending
