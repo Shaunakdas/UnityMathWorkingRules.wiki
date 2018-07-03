@@ -1,6 +1,7 @@
 ## Timeline
 ### GameController.Awake()
-* `InfinitySpawner spwnr = (InfinitySpawner)FindObjectOfType(typeof(InfinitySpawner));`
+> `InfinitySpawner spwnr = (InfinitySpawner)FindObjectOfType(typeof(InfinitySpawner));`
+
 ### GameController.UpdatePlayer()
 ### GameController.StartGame()
 ### GameController.StopSpawning()
