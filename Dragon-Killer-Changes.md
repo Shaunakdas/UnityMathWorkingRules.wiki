@@ -1,7 +1,7 @@
 ## Timeline
 ### GameController.Awake()
-> `InfinitySpawner spwnr = (InfinitySpawner)FindObjectOfType(typeof(InfinitySpawner));`
-
+* `InfinitySpawner spwnr = (InfinitySpawner)FindObjectOfType(typeof(InfinitySpawner));`
+> We want to know how much variants of environment and randomized it. We store the random value in `iLevelVariation`
 ### GameController.UpdatePlayer()
 ### GameController.StartGame()
 ### GameController.StopSpawning()
