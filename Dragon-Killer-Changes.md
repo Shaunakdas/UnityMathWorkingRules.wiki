@@ -77,6 +77,9 @@ GameController.Instance.Character.Running(false)
 * Programmatically send spear to a fixed location
 * Programmatically fix user's angle of sending
 * Programmatically fix entry of dragon
+```
+Main Camera -> Dragon Spawn Point -> Transform
+```
 * Programmatically fix the position of the dragon
 ```
 Enemy.StartRunning()
