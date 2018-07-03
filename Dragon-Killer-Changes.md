@@ -89,6 +89,13 @@ Enemy.StopRunning()
 * 
 ## Triggering Methods requirement
 * Dragon Breath fire
+```
+//EnemyAttack
+ Methods in this script is called in animation.
+When the dragon ready to attack, this will start StartAttack.
+After a while, the dragon launch the attack and MoveAttack will started.
+If dragon is killed when getting ready to attack before it launch the attack, it will destroy it attack and cancel the attack
+```
 * Decouple Camera from Player
 ```
  GameController.Instance.CamFollow.SetFollowing(true);
