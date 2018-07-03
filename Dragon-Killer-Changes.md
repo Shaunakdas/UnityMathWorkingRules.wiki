@@ -91,4 +91,15 @@ Enemy.StopRunning()
 * Dragon Breath fire
 * Decouple Camera from Player
 * Do not kill on perfect hit
-* 
+* Kill Dragon Animation
+```
+// Kill Dragons in Game Controller
+		public void KillDragons()
+		{
+			GameObject[] TempStuff = GameObject.FindGameObjectsWithTag("Enemy");
+			foreach (GameObject stuff in TempStuff)
+			{
+				stuff.GetComponent<Enemy>().WeakShooted();
+			}
+		}
+```
