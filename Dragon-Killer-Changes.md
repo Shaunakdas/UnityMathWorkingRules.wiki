@@ -17,6 +17,7 @@
 * Programmatically fix user's angle of sending
 * Programmatically fix entry of dragon
 * Programmatically fix the position of the dragon
+* Prevent dragon to breath fire
 * 
 ## Triggering Methods requirement
 * Dragon Breath fire
