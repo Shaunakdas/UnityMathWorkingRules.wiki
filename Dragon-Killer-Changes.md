@@ -76,6 +76,10 @@ GameController.Instance.Character.Running(false)
 
 * Programmatically send spear to a fixed location
 * Programmatically fix user's angle of sending
+```
+//Wait till fixed rotation is reached in Duplicating() method.
+ReleaseAim()
+```
 * Programmatically fix entry of dragon
 ```
 Main Camera -> Dragon Spawn Point -> Transform
