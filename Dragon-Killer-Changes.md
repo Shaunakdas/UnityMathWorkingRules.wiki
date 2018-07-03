@@ -19,6 +19,26 @@ foreach(RandomSpawner spwn in Spawner){
 ```
 > Disable Dragon spawner and cloud spawner
 ### GameController.StartGame()
+```
+AdsManager.Instance.ShowBanner();
+```
+> Show Banner
+```
+PlayerPrefs.SetInt("Playing", 0);
+```
+> store PlayerPrefs as "Playing"
+```
+Time.timeScale = 1.0f;
+```
+> Set timescale to 1 just in case level loaded after pause
+```
+CamFollow.SetFollowing(true);
+```
+> Start Following player which is triggered with a flag and subsequently Update() method
+```
+character.Running(true);
+```
+> Start Character walking using StartRunning() method. This triggers isRunning Animation in Character and starts walking with "velocity" parameter as speed
 ### GameController.StopSpawning()
 * Stop Spawning objects
 ### GameController.ClearGame()
