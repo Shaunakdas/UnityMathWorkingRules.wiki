@@ -1,3 +1,16 @@
+## Timeline
+### GameController.UpdatePlayer()
+### GameController.StartGame()
+### GameController.StopSpawning()
+* Stop Spawning objects
+### GameController.ClearGame()
+* We want to clear enemies and projectiles after player resume game
+### GameController.ResumeGame()
+* Make enemies run after paused
+### GameController.RevivePlayer()
+### GameController.PlayerAim()
+### GameController.PlayerAttack()
+### GameController.GetLevelVariationIndex()
 ## Changes Tasks
 * Stop User
 * Programmatically send spear to a fixed location
