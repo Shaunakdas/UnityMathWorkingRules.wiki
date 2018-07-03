@@ -12,6 +12,12 @@ character = Player.GetComponent<Character>();
 CamFollow.enabled = true;
 ```
 > Set CameraFollow singleton to enabled
+```
+foreach(RandomSpawner spwn in Spawner){
+   spwn.enabled = false;
+}
+```
+> Disable Dragon spawner and cloud spawner
 ### GameController.StartGame()
 ### GameController.StopSpawning()
 * Stop Spawning objects
