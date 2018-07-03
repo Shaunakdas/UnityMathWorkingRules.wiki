@@ -94,12 +94,12 @@ Enemy.StopRunning()
 * Kill Dragon Animation
 ```
 // Kill Dragons in Game Controller
-		public void KillDragons()
-		{
-			GameObject[] TempStuff = GameObject.FindGameObjectsWithTag("Enemy");
-			foreach (GameObject stuff in TempStuff)
-			{
-				stuff.GetComponent<Enemy>().WeakShooted();
-			}
-		}
+public void KillDragons()
+{
+	GameObject[] TempStuff = GameObject.FindGameObjectsWithTag("Enemy");
+	foreach (GameObject stuff in TempStuff)
+	{
+		stuff.GetComponent<Enemy>().WeakShooted();
+	}
+}
 ```
