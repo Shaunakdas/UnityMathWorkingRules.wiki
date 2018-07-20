@@ -1,4 +1,9 @@
 ## Timeline
+### Button Triggers
+#### Event Triggers:-
+1. `GameController.GameStart` by `Dragon/GUI/Main Menu Panel/Start Button`
+2. `GameController.PlayerAim` by `Dragon/GUI/Shoot Button` on Pointer Down
+2. `GameController.PlayerAttack` by `Dragon/GUI/Shoot Button` on Pointer Up
 ### GameController.Awake()
 * `InfinitySpawner spwnr = (InfinitySpawner)FindObjectOfType(typeof(InfinitySpawner));`
 > We want to know how much variants of environment and randomized it. We store the random value in `iLevelVariation`
