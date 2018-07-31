@@ -126,3 +126,12 @@ public void KillDragons()
 ## Location Starter
 * Dragon Spawn Point 4,1,15 To set dragon at the right screen end top.
 * Cloud Spawn Point same as above.
+
+## Location Follower
+### isReaching
+* bool isReaching
+* EventDelegaqte callback isReached
+* 
+### isFollowing
+* isFolllowing
+### 
