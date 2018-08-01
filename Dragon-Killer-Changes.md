@@ -134,8 +134,10 @@ public void KillDragons()
 * bool isReachingGameobject
 * Gameobject isReachingGameobjectTarget
 * enum targetGUIType
-* void tryReachingGameobject()
 * EventDelegate callback hasReachedGameobject
+* void tryReachingGameobject()
+* void setReachingGameobject(Gameobject _targetGo, GUIType _targetGUIType)
+* void stopReachingGameobject()
 ### isReachingLocation
 * bool isReachingLocation
 * Vector3 isReachingLocationTarget
