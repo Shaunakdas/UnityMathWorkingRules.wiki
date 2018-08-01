@@ -129,6 +129,7 @@ public void KillDragons()
 
 ## Location Follower
 * currentGameObject
+* currentGUIType
 ### isReaching
 * bool isReaching
 * Gameobject isReachingTarget
