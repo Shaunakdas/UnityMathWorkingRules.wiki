@@ -128,6 +128,7 @@ public void KillDragons()
 * Cloud Spawn Point same as above.
 
 ## Location Follower
+* currentGameObject
 ### isReaching
 * bool isReaching
 * Gameobject isReachingTarget
