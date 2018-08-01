@@ -142,12 +142,17 @@ public void KillDragons()
 * bool isReachingLocation
 * Vector3 isReachingLocationTarget
 * enum targetGUIType
-* void tryReachingLocation()
 * EventDelegate callback hasReachedLocation
+* void tryReachingLocation()
+* void setReachingLocation(Gameobject _targetGo, GUIType _targetGUIType)
+* void stopReachingLocation()
 * 
 ### isFollowing
 * bool isFollowingGameobject
 * Gameobject isFollowingTargetGameobject
 * enum targetGUIType
 * void tryFollowingGameobject()
+* void tryReachingGameobject()
+* void setReachingGameobject(Gameobject _targetGo, GUIType _targetGUIType)
+* void stopReachingGameobject()
 ### 
