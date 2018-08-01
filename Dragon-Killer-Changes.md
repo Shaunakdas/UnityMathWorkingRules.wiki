@@ -130,16 +130,22 @@ public void KillDragons()
 ## Location Follower
 * currentGameObject
 * currentGUIType
-### isReaching
-* bool isReaching
-* Gameobject isReachingTarget
+### isReachingGameobject
+* bool isReachingGameobject
+* Gameobject isReachingGameobjectTarget
 * enum targetGUIType
-* void tryReaching()
-* EventDelegate callback isReached
+* void tryReachingGameobject()
+* EventDelegate callback hasReachedGameobject
+### isReachingLocation
+* bool isReachingLocation
+* Vector3 isReachingLocationTarget
+* enum targetGUIType
+* void tryReachingLocation()
+* EventDelegate callback hasReachedLocation
 * 
 ### isFollowing
-* bool isFollowing
-* Gameobject isFollowingTarget
+* bool isFollowingGameobject
+* Gameobject isFollowingTargetGameobject
 * enum targetGUIType
-* void tryFollowing()
+* void tryFollowingGameobject()
 ### 
